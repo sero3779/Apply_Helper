@@ -1,0 +1,827 @@
+{
+  "version": 1,
+  "defaults": {
+    "targetTypes": [
+      "GENERAL",
+      "UNIVERSITY_GRADUATE"
+    ],
+    "excludedTargets": [
+      "VETERAN",
+      "DISABILITY",
+      "HIGH_SCHOOL_GRADUATE",
+      "SPECIAL_POSITION"
+    ],
+    "excludedEvents": [
+      "COVER_LETTER_SUBMISSION",
+      "MEDICAL_EXAM",
+      "EMPLOYMENT_START"
+    ]
+  },
+  "postings": [
+    {
+      "status": "IMPORTED",
+      "institutionCode": "C0183",
+      "institutionName": "한국도로공사",
+      "title": "2026년 하반기 한국도로공사 일반직 신입(인턴)사원 채용 공고",
+      "sourceUrl": "https://ex.cairos.co.kr/ex/1459/Recruit/RecruitView.aspx",
+      "publishedDate": null,
+      "jobCategories": [
+        {
+          "name": "경영",
+          "recruitmentCount": 10
+        },
+        {
+          "name": "법정",
+          "recruitmentCount": 7
+        },
+        {
+          "name": "AI인재",
+          "recruitmentCount": 6
+        },
+        {
+          "name": "토목-일반",
+          "recruitmentCount": 10
+        },
+        {
+          "name": "토목-교통",
+          "recruitmentCount": 8
+        },
+        {
+          "name": "전기",
+          "recruitmentCount": 5
+        },
+        {
+          "name": "기계",
+          "recruitmentCount": 3
+        },
+        {
+          "name": "설비",
+          "recruitmentCount": 2
+        },
+        {
+          "name": "전산(AI인재)",
+          "recruitmentCount": 3
+        },
+        {
+          "name": "전자",
+          "recruitmentCount": 2
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "원서접수",
+          "startDate": "2026-09-15",
+          "startTime": "10:00",
+          "endDate": "2026-09-22",
+          "endTime": "15:00"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류전형 합격자 발표",
+          "startDate": "2026-10-08"
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "필기전형",
+          "startDate": "2026-10-24"
+        },
+        {
+          "eventType": "WRITTEN_RESULT",
+          "stageName": "필기전형 합격자 발표",
+          "startDate": "2026-11-02"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "면접전형",
+          "startDate": "2026-11-11",
+          "endDate": "2026-11-13"
+        },
+        {
+          "eventType": "FINAL_RESULT",
+          "stageName": "최종합격자 발표",
+          "startDate": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "status": "IMPORTED",
+      "institutionCode": "C0248",
+      "institutionName": "한국전력기술주식회사",
+      "title": "2026년도 하반기 정규직(대졸수준) 채용",
+      "sourceUrl": "https://kepco-enc.cairos.co.kr/kepco-enc/1464/Recruit/RecruitView.aspx",
+      "publishedDate": "2026-09-07",
+      "jobCategories": [
+        {
+          "name": "사무",
+          "recruitmentCount": 6
+        },
+        {
+          "name": "기계",
+          "recruitmentCount": 21
+        },
+        {
+          "name": "전기",
+          "recruitmentCount": 17
+        },
+        {
+          "name": "토목",
+          "recruitmentCount": 9
+        },
+        {
+          "name": "계측",
+          "recruitmentCount": 7
+        },
+        {
+          "name": "원자력",
+          "recruitmentCount": 7
+        },
+        {
+          "name": "산업공학",
+          "recruitmentCount": 7
+        },
+        {
+          "name": "건축",
+          "recruitmentCount": 6
+        },
+        {
+          "name": "전산",
+          "recruitmentCount": 6
+        },
+        {
+          "name": "문헌정보",
+          "recruitmentCount": 1
+        },
+        {
+          "name": "화공",
+          "recruitmentCount": 1
+        },
+        {
+          "name": "인간공학",
+          "recruitmentCount": 1
+        },
+        {
+          "name": "지질",
+          "recruitmentCount": 1
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "입사지원서 접수",
+          "startDate": "2026-09-14",
+          "endDate": "2026-09-22",
+          "reviewNote": "접수 종료시각 확인 필요: 공고 게시 행에는 11시까지로 표기"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류전형 합격자 발표",
+          "startDate": "2026-10-14"
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "필기전형",
+          "startDate": "2026-10-24"
+        },
+        {
+          "eventType": "WRITTEN_RESULT",
+          "stageName": "필기전형 합격자 발표",
+          "startDate": "2026-11-05"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "면접전형",
+          "startDate": "2026-11-16",
+          "endDate": "2026-11-20"
+        },
+        {
+          "eventType": "FINAL_RESULT",
+          "stageName": "최종합격자 발표",
+          "startDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "status": "IMPORTED_WITH_PENDING_DATES",
+      "institutionCode": null,
+      "institutionName": "(주)코스콤",
+      "institutionMatchStatus": "NOT_FOUND_IN_ALIO_INSTITUTIONS",
+      "title": "2026년 하반기 신입직원 채용 공고",
+      "sourceUrl": "https://koscom.applyin.co.kr/jobs/23175",
+      "publishedDate": null,
+      "jobCategories": [
+        {
+          "name": "IT",
+          "recruitmentCount": null,
+          "rawCount": "00명"
+        },
+        {
+          "name": "경영",
+          "recruitmentCount": null,
+          "rawCount": "0명"
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "지원서 접수",
+          "startDate": "2026-09-07",
+          "endDate": "2026-09-21"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류전형 합격자 발표",
+          "startDate": "2026-10-16"
+        },
+        {
+          "eventType": "PERSONALITY_TEST",
+          "stageName": "온라인 인성검사",
+          "startDate": "2026-10-16",
+          "endDate": "2026-10-24"
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "온라인 전공필기시험",
+          "startDate": "2026-10-24"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "1차 면접전형",
+          "dateText": "2026년 11월",
+          "needsExactDate": true
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "2차 면접전형",
+          "dateText": "2026년 12월",
+          "needsExactDate": true
+        }
+      ],
+      "reviewNotes": [
+        "면접 정확한 날짜 확인 필요",
+        "직무별 인원은 원문 표현만 보존"
+      ]
+    },
+    {
+      "status": "IMPORTED_WITH_PENDING_DATES",
+      "institutionCode": "C0091",
+      "institutionName": "신용보증기금",
+      "title": "2026년도 하반기 신용보증기금 신입직원 채용",
+      "sourceUrl": "https://kodit.saramin.co.kr/service/kodit/3936/applicant/apply/recruit_default.asp",
+      "publishedDate": null,
+      "jobCategories": [
+        {
+          "name": "상경계",
+          "recruitmentCount": 30
+        },
+        {
+          "name": "비상경계",
+          "recruitmentCount": 6
+        },
+        {
+          "name": "인공지능",
+          "recruitmentCount": 6
+        },
+        {
+          "name": "ICT",
+          "recruitmentCount": 9
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "원서접수",
+          "startDate": "2026-09-02",
+          "endDate": "2026-09-16",
+          "endTime": "16:00"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류전형 합격자 발표",
+          "startDate": "2026-10-02"
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "필기전형",
+          "startDate": "2026-10-17"
+        },
+        {
+          "eventType": "WRITTEN_RESULT",
+          "stageName": "필기전형 합격자 발표",
+          "startDate": "2026-10-30"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "면접전형",
+          "startDate": "2026-11-16",
+          "endDate": "2026-11-27"
+        },
+        {
+          "eventType": "INTERVIEW_RESULT",
+          "stageName": "면접전형 합격자 발표",
+          "dateText": "2026년 12월",
+          "needsExactDate": true
+        }
+      ],
+      "reviewNotes": [
+        "보훈 9명과 6급 고졸 17명 제외",
+        "면접 합격자 발표의 정확한 날짜 확인 필요"
+      ]
+    },
+    {
+      "status": "IMPORTED",
+      "institutionCode": "C0147",
+      "institutionName": "한국가스공사",
+      "title": "2026년 하반기 일반직 신입 채용 공고문",
+      "sourceUrl": "https://kogas.incruit.com/hire/viewhire.asp?projectid=107",
+      "publishedDate": null,
+      "jobCategories": [
+        {
+          "name": "경영",
+          "recruitmentCount": 13
+        },
+        {
+          "name": "경제",
+          "recruitmentCount": 2
+        },
+        {
+          "name": "회계",
+          "recruitmentCount": 6
+        },
+        {
+          "name": "기계",
+          "recruitmentCount": 46
+        },
+        {
+          "name": "전기",
+          "recruitmentCount": 32
+        },
+        {
+          "name": "화공",
+          "recruitmentCount": 16
+        },
+        {
+          "name": "토목",
+          "recruitmentCount": 7
+        },
+        {
+          "name": "건축",
+          "recruitmentCount": 2
+        },
+        {
+          "name": "전산",
+          "recruitmentCount": 4
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "지원서 접수",
+          "startDate": "2026-09-08",
+          "startTime": "17:00",
+          "endDate": "2026-09-15",
+          "endTime": "17:00"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류전형 합격자 발표",
+          "startDate": "2026-10-02",
+          "startTime": "17:00"
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "필기전형",
+          "startDate": "2026-10-18"
+        },
+        {
+          "eventType": "WRITTEN_RESULT",
+          "stageName": "필기전형 합격자 발표",
+          "startDate": "2026-10-26",
+          "startTime": "17:00"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "면접전형",
+          "startDate": "2026-11-10",
+          "endDate": "2026-11-12",
+          "reviewNote": "기간 중 1일"
+        },
+        {
+          "eventType": "INTERVIEW_RESULT",
+          "stageName": "면접전형 합격자 발표",
+          "startDate": "2026-11-20",
+          "startTime": "17:00"
+        }
+      ]
+    },
+    {
+      "status": "IMPORTED",
+      "institutionCode": "C0415",
+      "institutionName": "한국장학재단",
+      "title": "한국장학재단 2026년 하반기 종합직 채용",
+      "sourceUrl": "https://kosaf.scout.co.kr/jobinfo/jobinfo_view.asp?ID=1041",
+      "publishedDate": "2026-09-01",
+      "jobCategories": [
+        {
+          "name": "일반행정",
+          "recruitmentCount": 8
+        },
+        {
+          "name": "IT 개발운영",
+          "recruitmentCount": 4
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "지원서 접수",
+          "startDate": "2026-09-01",
+          "endDate": "2026-09-15",
+          "endTime": "17:00"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류전형 합격자 발표",
+          "startDate": "2026-10-02"
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "필기전형",
+          "startDate": "2026-10-18"
+        },
+        {
+          "eventType": "PERSONALITY_TEST",
+          "stageName": "온라인 인성검사",
+          "startDate": "2026-10-20",
+          "endDate": "2026-10-22",
+          "endTime": "17:00"
+        },
+        {
+          "eventType": "WRITTEN_RESULT",
+          "stageName": "필기전형 합격자 발표",
+          "startDate": "2026-10-30"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "실무면접",
+          "startDate": "2026-11-09",
+          "endDate": "2026-11-10"
+        },
+        {
+          "eventType": "INTERVIEW_RESULT",
+          "stageName": "실무면접 합격자 발표",
+          "startDate": "2026-11-20"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "심층면접",
+          "startDate": "2026-11-25"
+        },
+        {
+          "eventType": "FINAL_RESULT",
+          "stageName": "최종합격자 발표",
+          "startDate": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "status": "IMPORTED",
+      "institutionCode": "C0105",
+      "institutionName": "인천국제공항공사",
+      "title": "인천국제공항공사 2026년 신입직원 채용공고",
+      "sourceUrl": "https://airport.incruit.com/hire/viewhire.asp?projectid=102",
+      "publishedDate": "2026-09-01",
+      "jobCategories": [
+        {
+          "name": "사무",
+          "recruitmentCount": 7
+        },
+        {
+          "name": "건축",
+          "recruitmentCount": 2
+        },
+        {
+          "name": "기계",
+          "recruitmentCount": 5
+        },
+        {
+          "name": "전기",
+          "recruitmentCount": 4
+        },
+        {
+          "name": "전산",
+          "recruitmentCount": 2
+        },
+        {
+          "name": "통신",
+          "recruitmentCount": 7
+        },
+        {
+          "name": "토목",
+          "recruitmentCount": 1
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "입사지원서 접수",
+          "startDate": "2026-09-08",
+          "endDate": "2026-09-15",
+          "endTime": "10:00"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류전형 합격자 발표(예정)",
+          "startDate": "2026-09-23"
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "필기전형",
+          "startDate": "2026-10-04"
+        },
+        {
+          "eventType": "WRITTEN_RESULT",
+          "stageName": "필기전형 합격자 발표(예정)",
+          "startDate": "2026-10-07"
+        },
+        {
+          "eventType": "PERSONALITY_TEST",
+          "stageName": "온라인 인성검사",
+          "startDate": "2026-10-07",
+          "endDate": "2026-10-13",
+          "endTime": "14:00"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "1차 면접전형",
+          "startDate": "2026-10-20",
+          "endDate": "2026-10-23"
+        },
+        {
+          "eventType": "INTERVIEW_RESULT",
+          "stageName": "1차 면접전형 합격자 발표(예정)",
+          "startDate": "2026-10-28"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "2차 면접전형(예정)",
+          "startDate": "2026-11-03"
+        },
+        {
+          "eventType": "FINAL_RESULT",
+          "stageName": "최종합격자 발표(예정)",
+          "startDate": "2026-11-05"
+        }
+      ]
+    },
+    {
+      "status": "IMPORTED_WITH_PENDING_DATES",
+      "institutionCode": "C0210",
+      "institutionName": "한국산업은행",
+      "title": "한국산업은행 2027년 5급 신입행원(일반) 채용공고",
+      "sourceUrl": "https://kdb.incruit.com",
+      "publishedDate": null,
+      "jobCategories": [
+        {
+          "name": "경영",
+          "recruitmentCount": 35
+        },
+        {
+          "name": "경제",
+          "recruitmentCount": 27
+        },
+        {
+          "name": "IT",
+          "recruitmentCount": 10
+        },
+        {
+          "name": "AI",
+          "recruitmentCount": 8
+        },
+        {
+          "name": "로봇-기계",
+          "recruitmentCount": 4
+        },
+        {
+          "name": "토목-건축",
+          "recruitmentCount": 3
+        },
+        {
+          "name": "바이오",
+          "recruitmentCount": 3
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "지원서 접수",
+          "startDate": "2026-08-31",
+          "startTime": "17:00",
+          "endDate": "2026-09-14",
+          "endTime": "16:00"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류심사 합격자 발표",
+          "startDate": "2026-09-29"
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "필기시험",
+          "startDate": "2026-10-24"
+        },
+        {
+          "eventType": "WRITTEN_RESULT",
+          "stageName": "필기시험 합격자 발표",
+          "startDate": "2026-10-30"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "1차 면접",
+          "dateText": "2026년 11월 초중순",
+          "needsExactDate": true
+        },
+        {
+          "eventType": "INTERVIEW_RESULT",
+          "stageName": "1차 면접 합격자 발표",
+          "startDate": "2026-11-17"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "2차 면접",
+          "dateText": "2026년 11월 하순",
+          "needsExactDate": true
+        },
+        {
+          "eventType": "FINAL_RESULT",
+          "stageName": "채용예정자 발표",
+          "startDate": "2026-12-02"
+        }
+      ],
+      "reviewNotes": [
+        "1차 및 2차 면접의 정확한 날짜 확인 필요"
+      ]
+    },
+    {
+      "status": "IMPORTED_WITH_PENDING_DATES",
+      "institutionCode": "C0127",
+      "institutionName": "중소기업은행",
+      "title": "IBK 기업은행 2026년 하반기 신입행원 채용공고",
+      "sourceUrl": null,
+      "publishedDate": null,
+      "jobCategories": [
+        {
+          "name": "일반",
+          "recruitmentCount": 95
+        },
+        {
+          "name": "디지털",
+          "recruitmentCount": 5
+        },
+        {
+          "name": "IT",
+          "recruitmentCount": 25
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "지원서 접수",
+          "startDate": "2026-08-28",
+          "endDate": "2026-09-14",
+          "endTime": "10:00"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류전형 합격자 발표",
+          "dateText": "2026년 9월 말",
+          "needsExactDate": true
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "필기전형",
+          "startDate": "2026-10-17"
+        },
+        {
+          "eventType": "WRITTEN_RESULT",
+          "stageName": "필기전형 합격자 발표",
+          "dateText": "2026년 10월 중순",
+          "needsExactDate": true,
+          "reviewNote": "필기시험일 이후 날짜인지 확인 필요"
+        },
+        {
+          "eventType": "PRACTICAL_TEST",
+          "stageName": "실기시험",
+          "dateText": "2026년 10월 말~11월 초",
+          "needsExactDate": true
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "면접전형",
+          "dateText": "2026년 11월 중하순",
+          "needsExactDate": true
+        }
+      ],
+      "reviewNotes": [
+        "원문 링크 확인 필요",
+        "서류발표·필기발표·실기·면접의 정확한 날짜 확인 필요"
+      ]
+    },
+    {
+      "status": "IMPORTED",
+      "institutionCode": "C0130",
+      "institutionName": "중소벤처기업진흥공단",
+      "title": "2026년 하반기 중소벤처기업진흥공단 채용 공고",
+      "sourceUrl": null,
+      "publishedDate": "2026-08-26",
+      "jobCategories": [
+        {
+          "name": "경영기획",
+          "recruitmentCount": 12
+        },
+        {
+          "name": "기업평가(경영)",
+          "recruitmentCount": 8
+        },
+        {
+          "name": "기업평가(기술)",
+          "recruitmentCount": 11
+        },
+        {
+          "name": "글로벌",
+          "recruitmentCount": 3
+        },
+        {
+          "name": "채권관리·준법지원",
+          "recruitmentCount": 4
+        },
+        {
+          "name": "통계금융공학",
+          "recruitmentCount": 2
+        },
+        {
+          "name": "IT전산",
+          "recruitmentCount": 5
+        },
+        {
+          "name": "빅데이터·AI",
+          "recruitmentCount": 2
+        }
+      ],
+      "recruitmentEvents": [
+        {
+          "eventType": "APPLICATION",
+          "stageName": "원서접수",
+          "startDate": "2026-08-28",
+          "startTime": "10:00",
+          "endDate": "2026-09-10",
+          "endTime": "17:00"
+        },
+        {
+          "eventType": "DOCUMENT_RESULT",
+          "stageName": "서류전형 합격자 발표",
+          "startDate": "2026-10-02"
+        },
+        {
+          "eventType": "WRITTEN_EXAM",
+          "stageName": "필기전형",
+          "startDate": "2026-10-10",
+          "startTime": "14:00"
+        },
+        {
+          "eventType": "WRITTEN_RESULT",
+          "stageName": "필기전형 합격자 발표",
+          "startDate": "2026-10-15"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "1차 실무면접",
+          "startDate": "2026-10-26",
+          "endDate": "2026-10-28"
+        },
+        {
+          "eventType": "INTERVIEW_RESULT",
+          "stageName": "1차 실무면접 합격자 발표",
+          "startDate": "2026-11-05"
+        },
+        {
+          "eventType": "INTERVIEW",
+          "stageName": "2차 임원면접",
+          "startDate": "2026-11-24",
+          "endDate": "2026-11-27"
+        },
+        {
+          "eventType": "FINAL_RESULT",
+          "stageName": "최종합격자 발표",
+          "startDate": "2026-12-18"
+        }
+      ],
+      "reviewNotes": [
+        "공개경쟁 대졸 일반만 포함하여 지역별 인원을 직무별로 합산",
+        "경력직·보훈·임용·신체검사 제외",
+        "원문 링크 확인 필요"
+      ]
+    }
+  ],
+  "lastImportedAt": "2026-09-11"
+}

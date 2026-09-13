@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Apply Helper · 채용공고 등록</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --blue: #2563eb;
+            --blue-soft: #eff6ff;
+            --ink: #17213a;
+            --muted: #667085;
+            --line: #d9e0ea;
+            --surface: #ffffff;
+            --background: #f3f6fb;
+            font-family: Inter, Pretendard, "Noto Sans KR", system-ui, sans-serif;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; color: var(--ink); background: var(--background); }
+        button, input, select { font: inherit; }
+        .wrap { width: min(1180px, calc(100% - 32px)); margin: 38px auto 80px; }
+        header { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
+        h1 { margin: 6px 0 0; font-size: clamp(28px, 4vw, 42px); letter-spacing: -.04em; }
+        .eyebrow { color: var(--blue); font-size: 13px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+        .local-badge { padding: 9px 13px; border: 1px solid #b9d1ff; border-radius: 999px; color: #1d4ed8; background: var(--blue-soft); font-size: 13px; font-weight: 700; }
+        form { display: grid; gap: 18px; }
+        section { padding: 26px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: 0 12px 35px rgba(23,33,58,.05); }
+        h2 { margin: 0 0 20px; font-size: 20px; }
+        .hint { margin: -10px 0 20px; color: var(--muted); font-size: 13px; }
+        .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+        .field { display: grid; gap: 7px; }
+        .field.full { grid-column: 1 / -1; }
+        label, legend { font-size: 13px; font-weight: 750; }
+        input, select { width: 100%; min-height: 44px; padding: 10px 12px; border: 1px solid #cfd7e3; border-radius: 10px; color: var(--ink); background: #fff; outline: none; }
+        input:focus, select:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37,99,235,.12); }
+        fieldset { margin: 18px 0 0; padding: 0; border: 0; }
+        .checks { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 9px; }
+        .check { display: flex; align-items: center; gap: 7px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 999px; font-weight: 650; cursor: pointer; }
+        .check input { width: 16px; min-height: auto; margin: 0; }
+        .section-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 16px; }
+        .section-head h2 { margin: 0; }
+        .add, .remove { border: 0; cursor: pointer; font-weight: 750; }
+        .add { padding: 9px 13px; border-radius: 9px; color: #1d4ed8; background: var(--blue-soft); }
+        .remove { padding: 7px 9px; color: #b42318; background: #fff1f0; border-radius: 8px; }
+        .category-row { display: grid; grid-template-columns: minmax(180px, 1fr) 180px auto; gap: 10px; margin-top: 10px; }
+        .event-list { display: grid; gap: 12px; }
+        .event-row { display: grid; grid-template-columns: 150px 80px minmax(210px, 1.4fr) 150px 120px 150px 120px auto; gap: 9px; align-items: end; padding: 14px; border: 1px solid #e1e7f0; border-radius: 13px; background: #fbfcfe; }
+        .event-row .field { gap: 5px; }
+        .event-row label { color: var(--muted); font-size: 11px; }
+        .event-row input, .event-row select { min-height: 40px; padding: 8px 9px; }
+        .actions { position: sticky; bottom: 16px; display: flex; align-items: center; justify-content: flex-end; gap: 14px; padding: 15px 18px; border: 1px solid var(--line); border-radius: 15px; background: rgba(255,255,255,.94); box-shadow: 0 10px 35px rgba(23,33,58,.12); backdrop-filter: blur(12px); }
+        #status { margin-right: auto; font-size: 14px; font-weight: 650; }
+        #status.error { color: #b42318; }
+        #status.success { color: #087443; }
+        #submit { min-width: 150px; padding: 12px 18px; border: 0; border-radius: 10px; color: #fff; background: var(--blue); font-weight: 800; cursor: pointer; }
+        #submit:disabled { opacity: .55; cursor: wait; }
+        #result-link { color: var(--blue); font-weight: 750; }
+        @media (max-width: 900px) {
+            .event-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .event-row .stage-name { grid-column: 1 / -1; }
+        }
+        @media (max-width: 620px) {
+            .wrap { width: min(100% - 20px, 1180px); margin-top: 24px; }
+            header { align-items: flex-start; flex-direction: column; }
+            section { padding: 18px; }
+            .grid, .category-row, .event-row { grid-template-columns: 1fr; }
+            .field.full, .event-row .stage-name { grid-column: auto; }
+            .actions { align-items: stretch; flex-direction: column; }
+            #submit { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+<main class="wrap">
+    <header>
+        <div>
+            <div class="eyebrow">Apply Helper Admin</div>
+            <h1>채용공고 등록</h1>
+        </div>
+        <span class="local-badge">로컬 전용</span>
+    </header>
+
+    <form id="posting-form">
+        <section>
+            <h2>기본 정보</h2>
+            <div class="grid">
+                <div class="field">
+                    <label for="institution">기관</label>
+                    <input id="institution" list="institution-options" autocomplete="off" placeholder="기관명을 검색하세요" required>
+                    <datalist id="institution-options"></datalist>
+                </div>
+                <div class="field full">
+                    <label for="title">공고 제목</label>
+                    <input id="title" maxlength="255" placeholder="예: 2026년도 신입사원 채용공고" required>
+                </div>
+                <div class="field">
+                    <label for="source-url">ALIO 공고 링크</label>
+                    <input id="source-url" type="url" placeholder="https://alio.go.kr/...">
+                </div>
+                <div class="field">
+                    <label for="application-url">지원 사이트 링크</label>
+                    <input id="application-url" type="url" placeholder="https://recruit.example.com/...">
+                </div>
+            </div>
+
+            <p class="hint" style="margin:18px 0 0">MVP에서는 일반 대졸 채용공고만 등록합니다.</p>
+        </section>
+
+        <section>
+            <div class="section-head">
+                <h2>모집 직무</h2>
+                <button class="add" id="add-category" type="button">+ 직무 추가</button>
+            </div>
+            <p class="hint">인원수가 정해지지 않았으면 비워 두셔도 됩니다.</p>
+            <datalist id="category-options"></datalist>
+            <div id="category-list"></div>
+        </section>
+
+        <section>
+            <div class="section-head">
+                <h2>채용 일정</h2>
+                <button class="add" id="add-event" type="button">+ 일정 추가</button>
+            </div>
+            <p class="hint">위에서 아래 순서대로 상세 화면과 Google Calendar에 표시됩니다.</p>
+            <div class="event-list" id="event-list"></div>
+        </section>
+
+        <div class="actions">
+            <span id="status" role="status"></span>
+            <a id="result-link" hidden target="_blank">등록 결과 보기</a>
+            <button id="submit" type="submit">공고 등록</button>
+        </div>
+    </form>
+</main>
+
+<template id="category-template">
+    <div class="category-row">
+        <input class="category-name" list="category-options" maxlength="100" placeholder="직무명 (예: ICT)" required>
+        <input class="category-count" type="number" min="0" placeholder="모집 인원">
+        <button class="remove" type="button">삭제</button>
+    </div>
+</template>
+
+<template id="event-template">
+    <div class="event-row">
+        <div class="field">
+            <label>종류</label>
+            <select class="event-type" required></select>
+        </div>
+        <div class="field">
+            <label>전형 차수</label>
+            <input class="stage-number" type="number" min="1" placeholder="선택">
+        </div>
+        <div class="field stage-name">
+            <label>일정 이름</label>
+            <input class="stage-name-input" maxlength="255" required>
+        </div>
+        <div class="field">
+            <label>시작일</label>
+            <input class="start-date" type="date" required>
+        </div>
+        <div class="field">
+            <label>시작 시간</label>
+            <input class="start-time" type="time">
+        </div>
+        <div class="field">
+            <label>종료일</label>
+            <input class="end-date" type="date">
+        </div>
+        <div class="field">
+            <label>종료 시간</label>
+            <input class="end-time" type="time">
+        </div>
+        <button class="remove" type="button">삭제</button>
+    </div>
+</template>
+
+<script>
+    const eventTypes = [
+        ["APPLICATION", "지원서 접수"],
+        ["DOCUMENT_RESULT", "서류 발표"],
+        ["WRITTEN_EXAM", "필기전형"],
+        ["WRITTEN_RESULT", "필기 발표"],
+        ["INTERVIEW", "면접전형"],
+        ["INTERVIEW_RESULT", "면접 발표"],
+        ["FINAL_RESULT", "최종 발표"]
+    ];
+    const defaults = [
+        ["APPLICATION", "", "지원서 접수"],
+        ["DOCUMENT_RESULT", "1", "서류전형 합격자 발표(예정)"],
+        ["WRITTEN_EXAM", "2", "필기전형"],
+        ["WRITTEN_RESULT", "2", "필기전형 합격자 발표(예정)"],
+        ["INTERVIEW", "3", "면접전형"],
+        ["INTERVIEW_RESULT", "3", "면접전형 합격자 발표(예정)"]
+    ];
+
+    const form = document.querySelector("#posting-form");
+    const institutionInput = document.querySelector("#institution");
+    const institutionOptions = document.querySelector("#institution-options");
+    const categoryList = document.querySelector("#category-list");
+    const eventList = document.querySelector("#event-list");
+    const status = document.querySelector("#status");
+    const submit = document.querySelector("#submit");
+    const resultLink = document.querySelector("#result-link");
+    let institutionIds = new Map();
+
+    function addCategory(name = "", count = "") {
+        const row = document.querySelector("#category-template").content.firstElementChild.cloneNode(true);
+        row.querySelector(".category-name").value = name;
+        row.querySelector(".category-count").value = count;
+        row.querySelector(".remove").addEventListener("click", () => row.remove());
+        categoryList.append(row);
+    }
+
+    function addEvent(type = "APPLICATION", stageNumber = "", stageName = "") {
+        const row = document.querySelector("#event-template").content.firstElementChild.cloneNode(true);
+        const select = row.querySelector(".event-type");
+        eventTypes.forEach(([value, label]) => select.add(new Option(label, value)));
+        select.value = type;
+        row.querySelector(".stage-number").value = stageNumber;
+        row.querySelector(".stage-name-input").value = stageName;
+        row.querySelector(".remove").addEventListener("click", () => row.remove());
+        eventList.append(row);
+    }
+
+    async function loadOptions() {
+        const response = await fetch("/admin/api/options");
+        if (!response.ok) throw new Error("기관 목록을 불러오지 못했습니다.");
+        const data = await response.json();
+        institutionIds = new Map(data.institutions.map(item => [item.name, item.id]));
+        institutionOptions.replaceChildren(...data.institutions.map(item => {
+            const option = document.createElement("option");
+            option.value = item.name;
+            return option;
+        }));
+        document.querySelector("#category-options").replaceChildren(...data.jobCategoryNames.map(name => {
+            const option = document.createElement("option");
+            option.value = name;
+            return option;
+        }));
+    }
+
+    function nullable(value) {
+        return value === "" ? null : value;
+    }
+
+    function nullableNumber(value) {
+        return value === "" ? null : Number(value);
+    }
+
+    function payload() {
+        const institutionId = institutionIds.get(institutionInput.value.trim());
+        if (!institutionId) throw new Error("목록에서 정확한 기관명을 선택해 주세요.");
+
+        return {
+            institutionId,
+            title: document.querySelector("#title").value.trim(),
+            sourceUrl: nullable(document.querySelector("#source-url").value.trim()),
+            applicationUrl: nullable(document.querySelector("#application-url").value.trim()),
+            jobCategories: [...categoryList.querySelectorAll(".category-row")].map(row => ({
+                name: row.querySelector(".category-name").value.trim(),
+                recruitmentCount: nullableNumber(row.querySelector(".category-count").value)
+            })),
+            recruitmentEvents: [...eventList.querySelectorAll(".event-row")].map(row => ({
+                eventType: row.querySelector(".event-type").value,
+                stageNumber: nullableNumber(row.querySelector(".stage-number").value),
+                stageName: row.querySelector(".stage-name-input").value.trim(),
+                startDate: row.querySelector(".start-date").value,
+                startTime: nullable(row.querySelector(".start-time").value),
+                endDate: nullable(row.querySelector(".end-date").value),
+                endTime: nullable(row.querySelector(".end-time").value)
+            }))
+        };
+    }
+
+    async function submitPosting(event) {
+        event.preventDefault();
+        status.className = "";
+        status.textContent = "등록 중입니다...";
+        resultLink.hidden = true;
+        submit.disabled = true;
+
+        try {
+            const csrfResponse = await fetch("/admin/api/csrf");
+            const csrf = await csrfResponse.json();
+            const response = await fetch("/admin/api/job-postings", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                    [csrf.headerName]: csrf.token
+                },
+                body: JSON.stringify(payload())
+            });
+            const body = await response.json().catch(() => ({}));
+            if (!response.ok) throw new Error(body.detail || body.message || "등록에 실패했습니다.");
+
+            status.className = "success";
+            status.textContent = body.message;
+            resultLink.href = `/detail.html?id=${body.id}`;
+            resultLink.hidden = false;
+        } catch (error) {
+            status.className = "error";
+            status.textContent = error.message;
+        } finally {
+            submit.disabled = false;
+        }
+    }
+
+    document.querySelector("#add-category").addEventListener("click", () => addCategory());
+    document.querySelector("#add-event").addEventListener("click", () => addEvent());
+    form.addEventListener("submit", submitPosting);
+
+    addCategory();
+    defaults.forEach(values => addEvent(...values));
+    loadOptions().catch(error => {
+        status.className = "error";
+        status.textContent = error.message;
+    });
+</script>
+</body>
+</html>

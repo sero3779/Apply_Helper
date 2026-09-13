@@ -1,0 +1,49 @@
+job_category_id,original_name,standard_group_code,standard_group_name,note
+1,ICT,IT_COMMUNICATION,IT·정보통신,
+2,사무,BUSINESS_OFFICE,경영·사무,
+3,배전,ELECTRICAL_ELECTRONICS,전기·전자,
+4,송변전,ELECTRICAL_ELECTRONICS,전기·전자,
+5,토목,CONSTRUCTION,건설·토목·건축,
+6,기계,MECHANICAL_EQUIPMENT,기계·설비,
+7,전기,ELECTRICAL_ELECTRONICS,전기·전자,
+8,화학,CHEMICAL_BIO,화학·바이오,
+9,건축,CONSTRUCTION,건설·토목·건축,
+49,계측,ELECTRICAL_ELECTRONICS,전기·전자,
+50,토목-교통,CONSTRUCTION,건설·토목·건축,
+51,IT,IT_COMMUNICATION,IT·정보통신,
+52,비상경계,FINANCE_INSURANCE,금융·보험,신용보증기금의 현재 모집 직무 기준
+53,로봇-기계,MECHANICAL_EQUIPMENT,기계·설비,
+54,글로벌,BUSINESS_OFFICE,경영·사무,
+55,경제,FINANCE_INSURANCE,금융·보험,
+56,설비,MECHANICAL_EQUIPMENT,기계·설비,
+57,경영,BUSINESS_OFFICE,경영·사무,
+58,바이오,CHEMICAL_BIO,화학·바이오,
+59,산업공학,RESEARCH_SPECIALIST,연구·전문,직무기술서에 따라 기계·설비로 조정 가능
+60,전산(AI인재),IT_COMMUNICATION,IT·정보통신,
+61,문헌정보,RESEARCH_SPECIALIST,연구·전문,
+62,상경계,FINANCE_INSURANCE,금융·보험,신용보증기금의 현재 모집 직무 기준
+63,디지털,IT_COMMUNICATION,IT·정보통신,
+64,통계금융공학,FINANCE_INSURANCE,금융·보험,데이터 직무 성격이 강하면 IT·정보통신에도 검색 별칭 부여 가능
+65,AI인재,IT_COMMUNICATION,IT·정보통신,
+66,법정,LAW_ADMINISTRATION,법률·행정,
+67,토목-건축,CONSTRUCTION,건설·토목·건축,
+68,지질,CONSTRUCTION,건설·토목·건축,
+69,빅데이터·AI,IT_COMMUNICATION,IT·정보통신,
+70,AI,IT_COMMUNICATION,IT·정보통신,
+71,통신,IT_COMMUNICATION,IT·정보통신,
+72,일반행정,BUSINESS_OFFICE,경영·사무,
+73,경영기획,BUSINESS_OFFICE,경영·사무,
+74,인공지능,IT_COMMUNICATION,IT·정보통신,
+75,전자,ELECTRICAL_ELECTRONICS,전기·전자,
+76,토목-일반,CONSTRUCTION,건설·토목·건축,
+77,IT전산,IT_COMMUNICATION,IT·정보통신,
+78,IT 개발운영,IT_COMMUNICATION,IT·정보통신,
+79,원자력,ENVIRONMENT_ENERGY_SAFETY,환경·에너지·안전,
+80,화공,CHEMICAL_BIO,화학·바이오,
+81,채권관리·준법지원,FINANCE_INSURANCE,금융·보험,법률·행정 검색 별칭도 고려
+82,일반,FINANCE_INSURANCE,금융·보험,현재 연결된 IBK기업은행 일반 직무 기준
+83,기업평가(경영),FINANCE_INSURANCE,금융·보험,실제 수행 기능을 기준으로 분류
+84,전산,IT_COMMUNICATION,IT·정보통신,
+85,인간공학,RESEARCH_SPECIALIST,연구·전문,
+86,기업평가(기술),FINANCE_INSURANCE,금융·보험,지원 전공보다 실제 수행 기능을 기준으로 분류
+87,회계,BUSINESS_OFFICE,경영·사무,NCS의 경영·회계·사무 분류를 따름

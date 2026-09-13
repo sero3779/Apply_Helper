@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Apply Helper 채용 공고 상세 정보">
+    <meta name="theme-color" content="#f8fbff">
+    <title>채용 공고 상세 | Apply Helper</title>
+    <link rel="icon" href="/assets/favicon.ico?v=20260912" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=20260912">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png?v=20260912">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20260912">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <a class="brand" href="/" aria-label="Apply Helper 홈">
+        <span class="brand-mark" aria-hidden="true"><img src="/assets/app-logo-120.png" alt=""></span>
+        <span class="brand-copy">
+            <strong>Apply Helper</strong>
+            <small>ONE CLICK CALENDAR</small>
+        </span>
+    </a>
+    <a class="header-action" href="/">공고 목록</a>
+</header>
+
+<main class="detail-main">
+    <a class="back-link" href="/">← 목록으로 돌아가기</a>
+
+    <div id="detail-loading" class="detail-loading" aria-live="polite">
+        <div class="loading-line wide"></div>
+        <div class="loading-line"></div>
+        <div class="loading-block"></div>
+    </div>
+
+    <div id="detail-error" class="state-card" hidden></div>
+
+    <article id="detail-content" hidden>
+        <section id="job-hero" class="detail-hero"></section>
+
+        <div class="detail-layout">
+            <div class="detail-column">
+                <section class="content-card" aria-labelledby="schedule-title">
+                    <div class="card-title-row">
+                        <div>
+                            <p class="eyebrow">RECRUITMENT SCHEDULE</p>
+                            <h2 id="schedule-title">채용 일정</h2>
+                        </div>
+                    </div>
+                    <ol id="event-list" class="timeline"></ol>
+                </section>
+
+                <section class="content-card" aria-labelledby="stat-title">
+                    <p class="eyebrow">SELECTION DATA</p>
+                    <h2 id="stat-title">전형 통계</h2>
+                    <div id="statistics" class="table-wrap"></div>
+                </section>
+            </div>
+
+            <aside class="side-column">
+                <section class="calendar-card" aria-labelledby="calendar-title">
+                    <span class="calendar-icon" aria-hidden="true"><span>31</span></span>
+                    <div>
+                        <p class="eyebrow">GOOGLE CALENDAR</p>
+                        <h2 id="calendar-title">일정 관리</h2>
+                    </div>
+                    <p id="calendar-description" class="muted">연결 상태를 확인하고 있습니다.</p>
+                    <div id="calendar-actions" class="calendar-actions"></div>
+                    <p id="calendar-message" class="action-message" aria-live="polite"></p>
+                </section>
+
+                <section class="content-card salary-card" aria-labelledby="salary-title">
+                    <p class="eyebrow">STARTING SALARY</p>
+                    <h2 id="salary-title">초봉 정보</h2>
+                    <div id="salary-content"></div>
+                </section>
+            </aside>
+        </div>
+    </article>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p>Apply Helper · One Click Calendar Service</p>
+        <nav aria-label="서비스 정책">
+            <a href="/terms.html">서비스 이용약관</a>
+            <a href="/privacy.html">개인정보처리방침</a>
+        </nav>
+    </div>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/detail.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="공기업 채용 공고를 조건별로 찾고 일정을 관리하는 Apply Helper">
+    <meta name="theme-color" content="#f8fbff">
+    <title>Apply Helper | 공기업 채용 공고</title>
+    <link rel="icon" href="/assets/favicon.ico?v=20260912" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=20260912">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png?v=20260912">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=20260912">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header class="site-header">
+    <a class="brand" href="/" aria-label="Apply Helper 홈">
+        <span class="brand-mark" aria-hidden="true"><img src="/assets/app-logo-120.png" alt=""></span>
+        <span class="brand-copy">
+            <strong>Apply Helper</strong>
+            <small>ONE CLICK CALENDAR</small>
+        </span>
+    </a>
+    <a id="calendar-link" class="header-action" href="/api/calendar/google/connect?redirect=%2F">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="calendar-label">Google Calendar 연결</span>
+    </a>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-copy">
+            <p class="eyebrow">PUBLIC CAREER BOARD</p>
+            <h1>클릭 한 번으로 <span class="hero-highlight">일정 등록!</span></h1>
+            <p>서류마감일.. 필기시험.. 필기 발표일.. 1차 면접일... 이젠 클릭 한 번에!</p>
+        </div>
+        <div class="hero-stat" aria-hidden="true">
+            <strong id="hero-count">—</strong>
+            <span>검색된 공고</span>
+        </div>
+    </section>
+
+    <details id="search-panel" class="search-panel">
+        <summary id="search-title" class="search-toggle">
+            <span class="search-toggle-copy">
+                <span class="search-icon" aria-hidden="true"></span>
+                <span>
+                    <strong>공고 찾기</strong>
+                    <small>기관 · 직무</small>
+                </span>
+            </span>
+            <span class="search-toggle-action">
+                <span class="search-toggle-label">조건 열기</span>
+                <span class="search-chevron" aria-hidden="true"></span>
+            </span>
+        </summary>
+
+        <div class="search-panel-body">
+            <div class="search-panel-tools">
+                <strong>검색 조건</strong>
+                <button id="reset-button" class="text-button" type="button">조건 초기화</button>
+            </div>
+
+            <form id="search-form">
+            <div class="filter-grid">
+                <div class="field institution-field">
+                    <span id="institution-label">기관</span>
+                    <select id="institution" name="institutionId" hidden aria-hidden="true">
+                        <option value="">전체 기관</option>
+                    </select>
+                    <div id="institution-picker" class="institution-picker">
+                        <button id="institution-trigger" class="institution-trigger" type="button"
+                                aria-haspopup="listbox" aria-expanded="false"
+                                aria-labelledby="institution-label institution-value">
+                            <span id="institution-value">전체 기관</span>
+                            <span class="institution-chevron" aria-hidden="true"></span>
+                        </button>
+                        <div id="institution-popover" class="institution-popover" hidden>
+                            <label class="institution-search">
+                                <span class="institution-search-icon" aria-hidden="true"></span>
+                                <input id="institution-search-input" type="search" placeholder="기관명 검색"
+                                       autocomplete="off" aria-label="기관명 검색">
+                            </label>
+                            <div id="institution-options" class="institution-options" role="listbox"
+                                 aria-label="기관 선택"></div>
+                        </div>
+                    </div>
+                </div>
+                <fieldset class="field job-group-field">
+                    <legend>직무 <small>여러 개 선택 가능</small></legend>
+                    <div id="job-category-groups" class="job-group-options">
+                        <span class="filter-placeholder">직무 정보를 불러오는 중입니다.</span>
+                    </div>
+                </fieldset>
+            </div>
+
+            <div class="search-actions">
+                <label class="switch-label">
+                    <input id="recruiting-only" type="checkbox" name="recruitingOnly">
+                    <span class="switch" aria-hidden="true"></span>
+                    <span>접수 중인 공고만</span>
+                </label>
+                <button class="primary-button" type="submit">조건으로 검색</button>
+            </div>
+            </form>
+        </div>
+    </details>
+
+    <section class="results" aria-labelledby="results-title">
+        <div class="results-heading">
+            <h2 id="results-title">채용 공고</h2>
+            <div class="results-tools">
+                <p id="result-summary" aria-live="polite">공고를 불러오는 중입니다.</p>
+                <label class="result-sort">
+                    <span>정렬</span>
+                    <select id="sort-type" name="sortType" aria-label="공고 정렬">
+                        <option value="LATEST">최신순</option>
+                        <option value="RECRUITMENT_COUNT">채용 인원순</option>
+                        <option value="POPULARITY">조회순</option>
+                        <option value="REAL_STARTING_SALARY">실질 초봉순</option>
+                    </select>
+                </label>
+            </div>
+        </div>
+        <div id="job-list" class="job-grid" aria-live="polite">
+            <div class="loading-card"></div>
+            <div class="loading-card"></div>
+            <div class="loading-card"></div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="footer-inner">
+        <p>Apply Helper · One Click Calendar Service</p>
+        <nav aria-label="서비스 정책">
+            <a href="/terms.html">서비스 이용약관</a>
+            <a href="/privacy.html">개인정보처리방침</a>
+        </nav>
+    </div>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/list.js"></script>
+</body>
+</html>
