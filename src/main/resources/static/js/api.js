@@ -23,13 +23,18 @@
         return body;
     }
 
-    async function mutation(path, method) {
+    async function mutation(path, method, payload) {
         if (!csrfToken) {
-            csrfToken = await request("/api/calendar/google/csrf");
+            csrfToken = await request("/api/csrf");
+        }
+        const headers = { [csrfToken.headerName]: csrfToken.token };
+        if (payload !== undefined) {
+            headers["Content-Type"] = "application/json";
         }
         return request(path, {
             method,
-            headers: { [csrfToken.headerName]: csrfToken.token }
+            headers,
+            ...(payload === undefined ? {} : { body: JSON.stringify(payload) })
         });
     }
 
@@ -76,6 +81,11 @@
         listPostings: params => request(`/api/job-postings?${params.toString()}`),
         getPosting: id => request(`/api/job-postings/${id}`),
         getFilterOptions: () => request("/api/filter-options"),
+        requestJobPosting: sourceUrl => mutation(
+            "/api/requested-job-postings",
+            "POST",
+            { sourceUrl }
+        ),
         getConnection: () => request("/api/calendar/google/connection"),
         connectUrl: redirect => `/api/calendar/google/connect?redirect=${encodeURIComponent(redirect)}`,
         registerEvents: (id, rangeMode) => mutation(

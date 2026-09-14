@@ -12,10 +12,20 @@
     const institutionOptions = document.querySelector("#institution-options");
     const jobCategoryGroups = document.querySelector("#job-category-groups");
     const sortType = document.querySelector("#sort-type");
+    const sortPicker = document.querySelector("#sort-picker");
+    const sortTrigger = document.querySelector("#sort-trigger");
+    const sortValue = document.querySelector("#sort-value");
+    const sortPopover = document.querySelector("#sort-popover");
+    const sortOptions = document.querySelector("#sort-options");
     const recruitingOnly = document.querySelector("#recruiting-only");
     const jobList = document.querySelector("#job-list");
     const summary = document.querySelector("#result-summary");
     const heroCount = document.querySelector("#hero-count");
+    const postingRequestDialog = document.querySelector("#posting-request-dialog");
+    const postingRequestForm = document.querySelector("#posting-request-form");
+    const postingRequestUrl = document.querySelector("#posting-request-url");
+    const postingRequestStatus = document.querySelector("#posting-request-status");
+    const postingRequestSubmit = document.querySelector("#posting-request-submit");
     let institutions = [];
 
     function setInstitutions(options) {
@@ -90,13 +100,34 @@
         institutionTrigger.setAttribute("aria-expanded", "false");
     }
 
+    function setSortValue(value) {
+        sortType.value = value || "LATEST";
+        const selectedOption = sortType.options[sortType.selectedIndex];
+        sortValue.textContent = selectedOption?.textContent || "최신순";
+        sortOptions.querySelectorAll("[data-sort-value]").forEach(option => {
+            option.setAttribute("aria-selected", String(option.dataset.sortValue === sortType.value));
+        });
+    }
+
+    function openSortPicker() {
+        sortPopover.hidden = false;
+        sortPicker.classList.add("open");
+        sortTrigger.setAttribute("aria-expanded", "true");
+    }
+
+    function closeSortPicker() {
+        sortPopover.hidden = true;
+        sortPicker.classList.remove("open");
+        sortTrigger.setAttribute("aria-expanded", "false");
+    }
+
     function restoreFilters() {
         const params = new URLSearchParams(window.location.search);
         setInstitutionValue(params.get("institutionId") || "");
         const selectedGroups = new Set(params.getAll("jobCategoryGroupCodes"));
         jobCategoryGroups.querySelectorAll("input[name='jobCategoryGroupCodes']")
             .forEach(input => input.checked = selectedGroups.has(input.value));
-        sortType.value = params.get("sortType") || "LATEST";
+        setSortValue(params.get("sortType") || "LATEST");
         recruitingOnly.checked = params.get("recruitingOnly") === "true";
     }
 
@@ -246,15 +277,75 @@
         if (!institutionPopover.hidden && !institutionPicker.contains(event.target)) {
             closeInstitutionPicker();
         }
+        if (!sortPopover.hidden && !sortPicker.contains(event.target)) {
+            closeSortPicker();
+        }
     });
 
-    sortType.addEventListener("change", () => loadPostings(true));
+    sortTrigger.addEventListener("click", () => {
+        if (sortPopover.hidden) {
+            openSortPicker();
+        } else {
+            closeSortPicker();
+        }
+    });
+
+    sortPicker.addEventListener("keydown", event => {
+        if (event.key === "Escape" && !sortPopover.hidden) {
+            closeSortPicker();
+            sortTrigger.focus();
+        }
+    });
+
+    sortOptions.querySelectorAll("[data-sort-value]").forEach(option => {
+        option.addEventListener("click", () => {
+            setSortValue(option.dataset.sortValue);
+            closeSortPicker();
+            sortTrigger.focus();
+            loadPostings(true);
+        });
+    });
 
     document.querySelector("#reset-button").addEventListener("click", () => {
         form.reset();
         setInstitutionValue("");
-        sortType.value = "LATEST";
+        setSortValue("LATEST");
         loadPostings(true);
+    });
+
+    document.querySelector("#posting-request-open").addEventListener("click", () => {
+        postingRequestStatus.className = "posting-request-status";
+        postingRequestStatus.textContent = "";
+        postingRequestDialog.showModal();
+        postingRequestUrl.focus();
+    });
+
+    function closePostingRequestDialog() {
+        postingRequestDialog.close();
+    }
+
+    document.querySelector("#posting-request-close").addEventListener("click", closePostingRequestDialog);
+    document.querySelector("#posting-request-cancel").addEventListener("click", closePostingRequestDialog);
+    postingRequestDialog.addEventListener("click", event => {
+        if (event.target === postingRequestDialog) closePostingRequestDialog();
+    });
+
+    postingRequestForm.addEventListener("submit", async event => {
+        event.preventDefault();
+        postingRequestSubmit.disabled = true;
+        postingRequestStatus.className = "posting-request-status";
+        postingRequestStatus.textContent = "요청을 보내는 중입니다.";
+        try {
+            const result = await api.requestJobPosting(postingRequestUrl.value.trim());
+            postingRequestForm.reset();
+            postingRequestStatus.classList.add("success");
+            postingRequestStatus.textContent = result.message;
+        } catch (error) {
+            postingRequestStatus.classList.add("error");
+            postingRequestStatus.textContent = error.message;
+        } finally {
+            postingRequestSubmit.disabled = false;
+        }
     });
 
     async function init() {

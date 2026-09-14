@@ -106,20 +106,45 @@
         </div>
     </details>
 
+    <section class="posting-request-card" aria-labelledby="posting-request-title">
+        <div>
+            <p class="eyebrow">MISSING POSTING</p>
+            <h2 id="posting-request-title">원하는 공고가 없나요?</h2>
+            <p>채용공고의 링크를 입력해주시면 빠른 시일 내에 반영해드릴게요!</p>
+        </div>
+        <button id="posting-request-open" class="secondary-button" type="button">채용공고 요청하기</button>
+    </section>
+
     <section class="results" aria-labelledby="results-title">
         <div class="results-heading">
             <h2 id="results-title">채용 공고</h2>
             <div class="results-tools">
                 <p id="result-summary" aria-live="polite">공고를 불러오는 중입니다.</p>
-                <label class="result-sort">
+                <div class="result-sort">
                     <span>정렬</span>
-                    <select id="sort-type" name="sortType" aria-label="공고 정렬">
+                    <select id="sort-type" name="sortType" hidden aria-hidden="true">
                         <option value="LATEST">최신순</option>
                         <option value="RECRUITMENT_COUNT">채용 인원순</option>
                         <option value="POPULARITY">조회순</option>
                         <option value="REAL_STARTING_SALARY">실질 초봉순</option>
                     </select>
-                </label>
+                    <div id="sort-picker" class="institution-picker sort-picker">
+                        <button id="sort-trigger" class="institution-trigger sort-trigger" type="button"
+                                aria-haspopup="listbox" aria-expanded="false" aria-labelledby="sort-label sort-value">
+                            <span id="sort-value">최신순</span>
+                            <span class="institution-chevron" aria-hidden="true"></span>
+                        </button>
+                        <span id="sort-label" class="visually-hidden">공고 정렬</span>
+                        <div id="sort-popover" class="institution-popover sort-popover" hidden>
+                            <div id="sort-options" class="institution-options" role="listbox" aria-label="공고 정렬">
+                                <button class="institution-option" type="button" role="option" data-sort-value="LATEST">최신순</button>
+                                <button class="institution-option" type="button" role="option" data-sort-value="RECRUITMENT_COUNT">채용 인원순</button>
+                                <button class="institution-option" type="button" role="option" data-sort-value="POPULARITY">조회순</button>
+                                <button class="institution-option" type="button" role="option" data-sort-value="REAL_STARTING_SALARY">실질 초봉순</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
         <div id="job-list" class="job-grid" aria-live="polite">
@@ -128,7 +153,28 @@
             <div class="loading-card"></div>
         </div>
     </section>
+
 </main>
+
+<dialog id="posting-request-dialog" class="posting-request-dialog" aria-labelledby="posting-request-dialog-title">
+    <form id="posting-request-form" class="posting-request-form">
+        <div class="posting-request-dialog-heading">
+            <div>
+                <p class="eyebrow">REQUEST A POSTING</p>
+                <h2 id="posting-request-dialog-title">채용공고 요청</h2>
+            </div>
+            <button id="posting-request-close" class="dialog-close" type="button" aria-label="닫기">×</button>
+        </div>
+        <label for="posting-request-url">채용공고 링크</label>
+        <input id="posting-request-url" name="sourceUrl" type="url" maxlength="2048"
+               placeholder="https://..." autocomplete="url" required>
+        <p id="posting-request-status" class="posting-request-status" role="status" aria-live="polite"></p>
+        <div class="posting-request-actions">
+            <button class="secondary-button" type="button" id="posting-request-cancel">취소</button>
+            <button class="primary-button" type="submit" id="posting-request-submit">요청 보내기</button>
+        </div>
+    </form>
+</dialog>
 
 <footer class="site-footer">
     <div class="footer-inner">

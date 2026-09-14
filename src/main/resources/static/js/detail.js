@@ -176,10 +176,18 @@
         return value == null ? "—" : new Intl.NumberFormat("ko-KR").format(value);
     }
 
-    function setCalendarMessage(message, isError) {
+    function setCalendarMessage(message, isError, isLoading = false) {
         const element = document.querySelector("#calendar-message");
         element.textContent = message;
         element.classList.toggle("error-text", Boolean(isError));
+        element.classList.toggle("loading", isLoading);
+        if (isLoading) {
+            const dots = document.createElement("span");
+            dots.className = "calendar-loading-dots";
+            dots.setAttribute("aria-hidden", "true");
+            dots.innerHTML = "<span>.</span><span>.</span><span>.</span>";
+            element.append(dots);
+        }
     }
 
     function setCalendarBusy(busy) {
@@ -222,7 +230,7 @@
 
         document.querySelector("#register-events").addEventListener("click", async () => {
             setCalendarBusy(true);
-            setCalendarMessage("일정을 등록하고 있습니다.", false);
+            setCalendarMessage("일정을 등록하고 있습니다", false, true);
             try {
                 const rangeMode = document.querySelector('input[name="range-mode"]:checked').value;
                 const result = await api.registerEvents(postingId, rangeMode);
