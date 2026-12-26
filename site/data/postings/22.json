@@ -1,0 +1,158 @@
+{
+  "id": 22,
+  "organizationId": 73,
+  "organizationName": "근로복지공단",
+  "orgType": "PUBLIC",
+  "title": "'26년 2차 근로복지공단 신규직원(행정직) 채용공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://comwel.saramin.co.kr/service/comwel/3934/applicant/apply/recruit_default.asp",
+  "applicationUrl": "https://comwel.saramin.co.kr/service/comwel/3934/applicant/apply/index.asp",
+  "linkUrl": "https://comwel.saramin.co.kr/service/comwel/3934/applicant/apply/index.asp",
+  "publishedDate": "2026-08-05",
+  "requiresCoverLetter": true,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 191,
+  "jobFamilyCodes": [
+    "FINANCE_ACCOUNTING",
+    "IT_DEVELOPMENT",
+    "MEDICAL_HEALTH",
+    "RESEARCH_RND"
+  ],
+  "jobRoles": [
+    {
+      "id": 100,
+      "name": "보험사업 일반",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 130
+    },
+    {
+      "id": 98,
+      "name": "보험사업 전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 25
+    },
+    {
+      "id": 101,
+      "name": "의료사업 일반",
+      "jobFamilyCode": "MEDICAL_HEALTH",
+      "jobFamilyName": "보건·의료",
+      "recruitmentCount": 17
+    },
+    {
+      "id": 97,
+      "name": "보험사업 심사",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 13
+    },
+    {
+      "id": 102,
+      "name": "보험사업 재활",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 6
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 111,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-08-12",
+      "startTime": null,
+      "endDate": "2026-08-19",
+      "endTime": "18:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 112,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-09-11",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 113,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-09-19",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 114,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-02",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 115,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-10-26",
+      "startTime": null,
+      "endDate": "2026-10-30",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 116,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-11-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 27117000,
+    "fixedAllowance": 6788000,
+    "performanceAllowance": 3287000,
+    "welfareBenefit": 550000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 33905000,
+    "totalStartingSalary": 37742000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

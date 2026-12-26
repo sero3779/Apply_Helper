@@ -1,0 +1,51 @@
+name: Sync Job Postings & Rebuild Static Data
+
+on:
+  schedule:
+    # 매일 09:00 KST (00:00 UTC) 및 18:00 KST (09:00 UTC)
+    - cron: "0 0,9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pipeline dependencies
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Collect official public recruitment postings (data.go.kr)
+        env:
+          DATA_GO_KR_API_KEY: ${{ secrets.DATA_GO_KR_API_KEY }}
+        run: python3 pipeline/collectors/public_data_alio.py
+
+      - name: Process pending reported URLs from Google Sheets
+        env:
+          REPORT_SHEET_CSV_URL: ${{ secrets.REPORT_SHEET_CSV_URL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 pipeline/collectors/sheet_intake.py
+
+      - name: Export static JSON data
+        run: python3 pipeline/export_static.py
+
+      - name: Commit updated DB and static JSON
+        run: |
+          git config user.name "apply-helper-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/apply_helper.db site/data/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): 채용공고 및 전형 일정 자동 동기화"
+            git push
+          else
+            echo "No changes to commit."
+          fi

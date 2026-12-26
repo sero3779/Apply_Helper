@@ -1,0 +1,203 @@
+{
+  "id": 23,
+  "organizationId": 326,
+  "organizationName": "한국토지주택공사",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 한국토지주택공사 신입사원(5급) 공채",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://lh.incruit.com/hire/viewhire.asp?projectid=114",
+  "applicationUrl": "https://lh.incruit.com/hire/viewhire.asp?projectid=114",
+  "linkUrl": "https://lh.incruit.com/hire/viewhire.asp?projectid=114",
+  "publishedDate": null,
+  "requiresCoverLetter": true,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 192,
+  "jobFamilyCodes": [
+    "CONSTRUCTION_CIVIL",
+    "BUSINESS_STRATEGY",
+    "ELECTRICAL_ELECTRONICS",
+    "MECHANICAL_MANUFACTURING",
+    "LAW_ADMIN",
+    "RESEARCH_RND",
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 9,
+      "name": "건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 46
+    },
+    {
+      "id": 5,
+      "name": "토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 44
+    },
+    {
+      "id": 72,
+      "name": "일반행정",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 41
+    },
+    {
+      "id": 7,
+      "name": "전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 18
+    },
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 15
+    },
+    {
+      "id": 104,
+      "name": "조경",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 103,
+      "name": "법률",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 87,
+      "name": "회계",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 106,
+      "name": "도시계획",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 105,
+      "name": "국가유산",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 84,
+      "name": "전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 117,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-22",
+      "startTime": "14:00:00",
+      "endDate": "2026-09-29",
+      "endTime": "17:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 118,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-15",
+      "startTime": "16:00:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 119,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기시험",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-25",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 120,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-11-05",
+      "startTime": "16:00:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 121,
+      "eventType": "INTERVIEW",
+      "stageName": "면접시험",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-16",
+      "startTime": null,
+      "endDate": "2026-11-20",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 122,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-12-17",
+      "startTime": "16:00:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 41007000,
+    "fixedAllowance": 0,
+    "performanceAllowance": 1177000,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 41007000,
+    "totalStartingSalary": 42184000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

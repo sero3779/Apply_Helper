@@ -1,0 +1,166 @@
+{
+  "id": 27,
+  "organizationId": 176,
+  "organizationName": "한국고용정보원",
+  "orgType": "PUBLIC",
+  "title": "한국고용정보원 2026년도 2차 직원 채용 공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://keis.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=263767",
+  "applicationUrl": "https://keis.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=263767",
+  "linkUrl": "https://keis.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=263767",
+  "publishedDate": "2026-09-07",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 11,
+  "jobFamilyCodes": [
+    "IT_DEVELOPMENT",
+    "BUSINESS_STRATEGY"
+  ],
+  "jobRoles": [
+    {
+      "id": 124,
+      "name": "정보화(일반)",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 126,
+      "name": "정보화(지역인재)",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 125,
+      "name": "경영사무(일반)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 169,
+      "eventType": "APPLICATION",
+      "stageName": "입사지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-09",
+      "startTime": null,
+      "endDate": "2026-09-22",
+      "endTime": "16:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 170,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-08",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 171,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 172,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 173,
+      "eventType": "INTERVIEW",
+      "stageName": "1차 면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-03",
+      "startTime": null,
+      "endDate": "2026-11-06",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 174,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 면접전형 합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-11-12",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 175,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 면접전형",
+      "stageNumber": 4,
+      "displayOrder": 7,
+      "startDate": "2026-11-17",
+      "startTime": null,
+      "endDate": "2026-11-20",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 176,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 8,
+      "startDate": "2026-12-03",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 27941000,
+    "fixedAllowance": 3960000,
+    "performanceAllowance": 2959000,
+    "welfareBenefit": 723000,
+    "performanceBonus": 8753000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 31901000,
+    "totalStartingSalary": 44336000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

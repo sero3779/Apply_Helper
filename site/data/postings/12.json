@@ -1,0 +1,387 @@
+{
+  "id": 12,
+  "organizationId": 128,
+  "organizationName": "인천국제공항공사",
+  "orgType": "PUBLIC",
+  "title": "인천국제공항공사 2026년 신입직원 채용공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://airport.incruit.com/hire/viewhire.asp?projectid=102",
+  "applicationUrl": "https://airport.incruit.com/hire/viewhire.asp?projectid=102",
+  "linkUrl": "https://airport.incruit.com/hire/viewhire.asp?projectid=102",
+  "publishedDate": "2026-09-01",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 28,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY",
+    "IT_DEVELOPMENT",
+    "MECHANICAL_MANUFACTURING",
+    "ELECTRICAL_ELECTRONICS",
+    "CONSTRUCTION_CIVIL"
+  ],
+  "jobRoles": [
+    {
+      "id": 2,
+      "name": "사무",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 71,
+      "name": "통신",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 7,
+      "name": "전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 9,
+      "name": "건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 84,
+      "name": "전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 5,
+      "name": "토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 59,
+      "eventType": "APPLICATION",
+      "stageName": "입사지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-08",
+      "startTime": null,
+      "endDate": "2026-09-15",
+      "endTime": "10:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 60,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표(예정)",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-09-23",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 61,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-04",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 62,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표(예정)",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-07",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 63,
+      "eventType": "INTERVIEW",
+      "stageName": "1차 면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-10-20",
+      "startTime": null,
+      "endDate": "2026-10-23",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 64,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 면접전형 합격자 발표(예정)",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-10-28",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 65,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 면접전형(예정)",
+      "stageNumber": 3,
+      "displayOrder": 7,
+      "startDate": "2026-11-03",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 66,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표(예정)",
+      "stageNumber": 4,
+      "displayOrder": 8,
+      "startDate": "2026-11-05",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 45121000,
+    "fixedAllowance": 5285000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 50406000,
+    "totalStartingSalary": 50406000
+  },
+  "stageStatistics": [
+    {
+      "id": 133,
+      "stageType": "사무",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 3900,
+      "participantCount": 3900,
+      "passedCount": 694
+    },
+    {
+      "id": 134,
+      "stageType": "사무",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 3900,
+      "participantCount": 514,
+      "passedCount": 42
+    },
+    {
+      "id": 135,
+      "stageType": "사무",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 3900,
+      "participantCount": 11,
+      "passedCount": 11
+    },
+    {
+      "id": 136,
+      "stageType": "건축",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 332,
+      "participantCount": 332,
+      "passedCount": 121
+    },
+    {
+      "id": 137,
+      "stageType": "건축",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 332,
+      "participantCount": 74,
+      "passedCount": 9
+    },
+    {
+      "id": 138,
+      "stageType": "건축",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 332,
+      "participantCount": 2,
+      "passedCount": 2
+    },
+    {
+      "id": 139,
+      "stageType": "기계",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 287,
+      "participantCount": 287,
+      "passedCount": 50
+    },
+    {
+      "id": 140,
+      "stageType": "기계",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 287,
+      "participantCount": 34,
+      "passedCount": 4
+    },
+    {
+      "id": 141,
+      "stageType": "기계",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 287,
+      "participantCount": 1,
+      "passedCount": 1
+    },
+    {
+      "id": 142,
+      "stageType": "전기",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 414,
+      "participantCount": 414,
+      "passedCount": 154
+    },
+    {
+      "id": 143,
+      "stageType": "전기",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 414,
+      "participantCount": 63,
+      "passedCount": 10
+    },
+    {
+      "id": 144,
+      "stageType": "전기",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 414,
+      "participantCount": 3,
+      "passedCount": 3
+    },
+    {
+      "id": 145,
+      "stageType": "전산",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 546,
+      "participantCount": 546,
+      "passedCount": 166
+    },
+    {
+      "id": 146,
+      "stageType": "전산",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 546,
+      "participantCount": 82,
+      "passedCount": 11
+    },
+    {
+      "id": 147,
+      "stageType": "전산",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 546,
+      "participantCount": 3,
+      "passedCount": 3
+    },
+    {
+      "id": 148,
+      "stageType": "통신",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 278,
+      "participantCount": 278,
+      "passedCount": 278
+    },
+    {
+      "id": 149,
+      "stageType": "통신",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 278,
+      "participantCount": 181,
+      "passedCount": 21
+    },
+    {
+      "id": 150,
+      "stageType": "통신",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 278,
+      "participantCount": 7,
+      "passedCount": 7
+    },
+    {
+      "id": 151,
+      "stageType": "토목",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 191,
+      "participantCount": 191,
+      "passedCount": 59
+    },
+    {
+      "id": 152,
+      "stageType": "토목",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 191,
+      "participantCount": 30,
+      "passedCount": 5
+    },
+    {
+      "id": 153,
+      "stageType": "토목",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 191,
+      "participantCount": 1,
+      "passedCount": 1
+    }
+  ],
+  "viewCount": 0
+}

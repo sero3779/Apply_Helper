@@ -1,0 +1,175 @@
+{
+  "id": 25,
+  "organizationId": 254,
+  "organizationName": "한국석유공사",
+  "orgType": "PUBLIC",
+  "title": "한국석유공사 2026년 하반기 신입(정규직) 직원채용공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://knoc.recruitlab.co.kr/app/recruitment-announcement/view/996",
+  "applicationUrl": "https://knoc.recruitlab.co.kr/app/recruitment-announcement/view/996",
+  "linkUrl": "https://knoc.recruitlab.co.kr/app/recruitment-announcement/view/996",
+  "publishedDate": "2026-08-13",
+  "requiresCoverLetter": true,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 31,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY",
+    "MECHANICAL_MANUFACTURING",
+    "ELECTRICAL_ELECTRONICS",
+    "IT_DEVELOPMENT",
+    "LAW_ADMIN",
+    "OTHER",
+    "CONSTRUCTION_CIVIL"
+  ],
+  "jobRoles": [
+    {
+      "id": 118,
+      "name": "상경(일반)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 10
+    },
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 7,
+      "name": "전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 51,
+      "name": "IT",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 117,
+      "name": "법학",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 119,
+      "name": "항무",
+      "jobFamilyCode": "OTHER",
+      "jobFamilyName": "기타",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 5,
+      "name": "토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 156,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-08-19",
+      "startTime": null,
+      "endDate": "2026-08-28",
+      "endTime": "11:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 157,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기시험",
+      "stageNumber": 2,
+      "displayOrder": 2,
+      "startDate": "2026-09-19",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 158,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기시험 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-01",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 159,
+      "eventType": "INTERVIEW",
+      "stageName": "면접",
+      "stageNumber": 4,
+      "displayOrder": 4,
+      "startDate": "2026-10-21",
+      "startTime": null,
+      "endDate": "2026-10-29",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 160,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "면접 합격자 발표",
+      "stageNumber": 4,
+      "displayOrder": 5,
+      "startDate": "2026-11-05",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 161,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": null,
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2026년 12월 초"
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 36553000,
+    "fixedAllowance": 0,
+    "performanceAllowance": 0,
+    "welfareBenefit": 0,
+    "performanceBonus": 2100000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 36553000,
+    "totalStartingSalary": 38653000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

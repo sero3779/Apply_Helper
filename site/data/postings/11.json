@@ -1,0 +1,214 @@
+{
+  "id": 11,
+  "organizationId": 297,
+  "organizationName": "한국장학재단",
+  "orgType": "PUBLIC",
+  "title": "한국장학재단 2026년 하반기 종합직 채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://kosaf.scout.co.kr/jobinfo/jobinfo_view.asp?ID=1041",
+  "applicationUrl": "https://kosaf.scout.co.kr/jobinfo/jobinfo_view.asp?ID=1041",
+  "linkUrl": "https://kosaf.scout.co.kr/jobinfo/jobinfo_view.asp?ID=1041",
+  "publishedDate": "2026-09-01",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 12,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY",
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 72,
+      "name": "일반행정",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 8
+    },
+    {
+      "id": 78,
+      "name": "IT 개발운영",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 4
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 51,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-01",
+      "startTime": null,
+      "endDate": "2026-09-15",
+      "endTime": "17:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 52,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-02",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 53,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-18",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 54,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-30",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 55,
+      "eventType": "INTERVIEW",
+      "stageName": "실무면접",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-09",
+      "startTime": null,
+      "endDate": "2026-11-10",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 56,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "실무면접 합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-11-20",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 57,
+      "eventType": "INTERVIEW",
+      "stageName": "심층면접",
+      "stageNumber": 3,
+      "displayOrder": 7,
+      "startDate": "2026-11-25",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 58,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": 4,
+      "displayOrder": 8,
+      "startDate": "2026-12-04",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 36814000,
+    "fixedAllowance": 0,
+    "performanceAllowance": 2113000,
+    "welfareBenefit": 916000,
+    "performanceBonus": 6496000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 36814000,
+    "totalStartingSalary": 46339000
+  },
+  "stageStatistics": [
+    {
+      "id": 127,
+      "stageType": "일반행정",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 2338,
+      "participantCount": 2338,
+      "passedCount": 2247
+    },
+    {
+      "id": 128,
+      "stageType": "일반행정",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 2338,
+      "participantCount": 1366,
+      "passedCount": 79
+    },
+    {
+      "id": 129,
+      "stageType": "일반행정",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 2338,
+      "participantCount": 35,
+      "passedCount": 18
+    },
+    {
+      "id": 130,
+      "stageType": "IT 개발운영",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 633,
+      "participantCount": 633,
+      "passedCount": 591
+    },
+    {
+      "id": 131,
+      "stageType": "IT 개발운영",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 633,
+      "participantCount": 441,
+      "passedCount": 30
+    },
+    {
+      "id": 132,
+      "stageType": "IT 개발운영",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 633,
+      "participantCount": 14,
+      "passedCount": 5
+    }
+  ],
+  "viewCount": 0
+}

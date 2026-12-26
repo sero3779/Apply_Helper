@@ -1,0 +1,249 @@
+(function () {
+    "use strict";
+
+    const BASKET_STORAGE_KEY = "apply_helper_basket_v2";
+    const cache = {
+        meta: null,
+        catalog: null,
+        postings: new Map()
+    };
+
+    async function fetchJson(path) {
+        const response = await fetch(path, { headers: { Accept: "application/json" } });
+        if (!response.ok) {
+            throw new Error(`데이터를 불러오지 못했습니다. (${response.status})`);
+        }
+        return response.json();
+    }
+
+    async function getMeta() {
+        if (!cache.meta) {
+            cache.meta = await fetchJson("./data/meta.json");
+        }
+        return cache.meta;
+    }
+
+    async function getCatalog() {
+        if (!cache.catalog) {
+            cache.catalog = await fetchJson("./data/catalog.json");
+        }
+        return cache.catalog;
+    }
+
+    async function getPosting(id) {
+        const key = String(id);
+        if (!cache.postings.has(key)) {
+            const data = await fetchJson(`./data/postings/${encodeURIComponent(key)}.json`);
+            cache.postings.set(key, data);
+        }
+        return cache.postings.get(key);
+    }
+
+    /* ---------------- Saved Basket (localStorage) ---------------- */
+
+    function getBasketIds() {
+        try {
+            const raw = localStorage.getItem(BASKET_STORAGE_KEY);
+            const parsed = JSON.parse(raw || "[]");
+            return Array.isArray(parsed) ? parsed.map(Number).filter(Number.isInteger) : [];
+        } catch (_) {
+            return [];
+        }
+    }
+
+    function setBasketIds(ids) {
+        const unique = Array.from(new Set(ids.map(Number).filter(Number.isInteger)));
+        localStorage.setItem(BASKET_STORAGE_KEY, JSON.stringify(unique));
+        window.dispatchEvent(new CustomEvent("basket:change", { detail: { ids: unique } }));
+        return unique;
+    }
+
+    function toggleBasket(id) {
+        const num = Number(id);
+        const current = getBasketIds();
+        if (current.includes(num)) {
+            setBasketIds(current.filter(item => item !== num));
+            return false;
+        }
+        setBasketIds([...current, num]);
+        return true;
+    }
+
+    function isInBasket(id) {
+        return getBasketIds().includes(Number(id));
+    }
+
+    /* ---------------- Google Sheets Report Webhook ---------------- */
+
+    async function submitReport(payload) {
+        const webhookUrl = (window.APPLY_HELPER_CONFIG && window.APPLY_HELPER_CONFIG.reportWebhookUrl || "").trim();
+        const url = (payload.sourceUrl || "").trim();
+        if (!safeHttpUrl(url)) {
+            throw new Error("올바른 http:// 또는 https:// 채용공고 링크를 입력해 주세요.");
+        }
+        if (!webhookUrl) {
+            throw new Error("제보 시트 웹훅이 아직 연결되지 않았습니다. apps-script/Code.gs를 배포한 뒤 js/config.js의 reportWebhookUrl에 주소를 입력해 주세요.");
+        }
+
+        const body = JSON.stringify({
+            sourceUrl: url,
+            organizationName: (payload.organizationName || "").trim(),
+            note: (payload.note || "").trim(),
+            submittedAt: new Date().toISOString()
+        });
+
+        try {
+            const response = await fetch(webhookUrl, {
+                method: "POST",
+                headers: { "Content-Type": "text/plain;charset=utf-8" },
+                body
+            });
+            if (response.ok) {
+                const json = await response.json().catch(() => null);
+                return {
+                    message: (json && json.message) || "제보가 접수되었습니다. 일정 검토 후 반영하겠습니다."
+                };
+            }
+            throw new Error(`제보 전송에 실패했습니다. (${response.status})`);
+        } catch (error) {
+            // Fallback for Apps Script deployments without CORS response headers
+            if (error instanceof TypeError) {
+                await fetch(webhookUrl, {
+                    method: "POST",
+                    mode: "no-cors",
+                    headers: { "Content-Type": "text/plain;charset=utf-8" },
+                    body
+                });
+                return { message: "제보가 구글 시트에 접수되었습니다. 감사합니다!" };
+            }
+            throw error;
+        }
+    }
+
+    /* ---------------- Shared Formatting Helpers ---------------- */
+
+    function escapeHtml(value) {
+        return String(value ?? "").replace(/[&<>'"]/g, ch => ({
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            "'": "&#39;",
+            "\"": "&quot;"
+        }[ch]));
+    }
+
+    function safeHttpUrl(value) {
+        if (!value) return null;
+        try {
+            const parsed = new URL(value);
+            return ["http:", "https:"].includes(parsed.protocol) ? parsed.href : null;
+        } catch (_) {
+            return null;
+        }
+    }
+
+    function todayKstIso() {
+        const now = new Date();
+        const kst = new Date(now.getTime() + 9 * 60 * 60 * 1000);
+        return kst.toISOString().slice(0, 10);
+    }
+
+    function diffDays(fromIso, toIso) {
+        const [y1, m1, d1] = fromIso.split("-").map(Number);
+        const [y2, m2, d2] = toIso.split("-").map(Number);
+        const t1 = Date.UTC(y1, m1 - 1, d1);
+        const t2 = Date.UTC(y2, m2 - 1, d2);
+        return Math.round((t2 - t1) / 86400000);
+    }
+
+    function computePostingStatus(item) {
+        const today = todayKstIso();
+        const start = item.applicationStartDate;
+        const end = item.applicationEndDate || start;
+        if (!start && !end) {
+            return { state: "UNKNOWN", label: "일정 확인", badgeClass: "is-closed", daysLeft: null, isRecruiting: false };
+        }
+        if (start && today < start) {
+            const untilStart = diffDays(today, start);
+            return {
+                state: "UPCOMING",
+                label: untilStart <= 7 ? `접수 D-${untilStart}` : "접수 예정",
+                badgeClass: "is-upcoming",
+                daysLeft: diffDays(today, end),
+                isRecruiting: false
+            };
+        }
+        if (end && today <= end) {
+            const left = diffDays(today, end);
+            if (left === 0) {
+                return { state: "OPEN", label: "오늘 마감", badgeClass: "is-urgent", daysLeft: 0, isRecruiting: true };
+            }
+            if (left <= 3) {
+                return { state: "OPEN", label: `D-${left}`, badgeClass: "is-urgent", daysLeft: left, isRecruiting: true };
+            }
+            return { state: "OPEN", label: `접수중 D-${left}`, badgeClass: "is-open", daysLeft: left, isRecruiting: true };
+        }
+        return { state: "CLOSED", label: "접수 마감", badgeClass: "is-closed", daysLeft: null, isRecruiting: false };
+    }
+
+    function compactDate(isoDate) {
+        const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(isoDate || "");
+        if (!match) return isoDate || "미정";
+        const [, year, month, day] = match;
+        const weekday = ["일", "월", "화", "수", "목", "금", "토"][
+            new Date(Date.UTC(Number(year), Number(month) - 1, Number(day))).getUTCDay()
+        ];
+        return `${month}.${day}(${weekday})`;
+    }
+
+    function fullKoreanDate(isoDate) {
+        const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(isoDate || "");
+        if (!match) return isoDate || "미정";
+        const [, year, month, day] = match;
+        const weekday = ["일", "월", "화", "수", "목", "금", "토"][
+            new Date(Date.UTC(Number(year), Number(month) - 1, Number(day))).getUTCDay()
+        ];
+        return `${year}.${month}.${day} (${weekday})`;
+    }
+
+    function formatMoney(value) {
+        if (value == null) return "정보 없음";
+        return `${new Intl.NumberFormat("ko-KR").format(value)}원`;
+    }
+
+    function formatManwon(value) {
+        if (value == null) return null;
+        const man = Math.round(value / 10000);
+        return `${new Intl.NumberFormat("ko-KR").format(man)}만원`;
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+        const el = document.querySelector("#toast");
+        if (!el) return;
+        el.textContent = message;
+        el.classList.add("is-visible");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => el.classList.remove("is-visible"), 2600);
+    }
+
+    window.ApplyHelperStore = {
+        getMeta,
+        getCatalog,
+        getPosting,
+        getBasketIds,
+        setBasketIds,
+        toggleBasket,
+        isInBasket,
+        submitReport,
+        escapeHtml,
+        safeHttpUrl,
+        todayKstIso,
+        computePostingStatus,
+        compactDate,
+        fullKoreanDate,
+        formatMoney,
+        formatManwon,
+        showToast
+    };
+})();

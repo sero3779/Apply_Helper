@@ -1,0 +1,139 @@
+{
+  "id": 17,
+  "organizationId": 199,
+  "organizationName": "한국남동발전(주)",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 신입사원 채용 공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://koenergy.saramin.co.kr/service/koenergy/3929/applicant/apply/recruit_default.asp",
+  "applicationUrl": "https://koenergy.saramin.co.kr/service/koenergy/3929/applicant/apply/recruit_default.asp",
+  "linkUrl": "https://koenergy.saramin.co.kr/service/koenergy/3929/applicant/apply/recruit_default.asp",
+  "publishedDate": "2026-08-03",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 7,
+  "jobFamilyCodes": [
+    "CHEMICAL_BIO"
+  ],
+  "jobRoles": [
+    {
+      "id": 8,
+      "name": "화학",
+      "jobFamilyCode": "CHEMICAL_BIO",
+      "jobFamilyName": "화학·바이오·제약",
+      "recruitmentCount": 7
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 91,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-08-10",
+      "startTime": null,
+      "endDate": "2026-08-18",
+      "endTime": "10:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 92,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-09-02",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 93,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-09-12",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 94,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-09-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 95,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-10-13",
+      "startTime": null,
+      "endDate": "2026-10-14",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 96,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "합격예정자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-10-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 97,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": 4,
+      "displayOrder": 7,
+      "startDate": "2026-11-26",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 32364000,
+    "fixedAllowance": 13072000,
+    "performanceAllowance": 804000,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 45436000,
+    "totalStartingSalary": 46240000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

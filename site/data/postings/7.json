@@ -1,0 +1,489 @@
+{
+  "id": 7,
+  "organizationId": 305,
+  "organizationName": "한국전력기술주식회사",
+  "orgType": "PUBLIC",
+  "title": "2026년도 하반기 정규직(대졸수준) 채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://kepco-enc.cairos.co.kr/kepco-enc/1464/Recruit/RecruitView.aspx",
+  "applicationUrl": "https://kepco-enc.cairos.co.kr/kepco-enc/1464/Recruit/RecruitView.aspx",
+  "linkUrl": "https://kepco-enc.cairos.co.kr/kepco-enc/1464/Recruit/RecruitView.aspx",
+  "publishedDate": "2026-09-07",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 90,
+  "jobFamilyCodes": [
+    "MECHANICAL_MANUFACTURING",
+    "ELECTRICAL_ELECTRONICS",
+    "CONSTRUCTION_CIVIL",
+    "RESEARCH_RND",
+    "ENV_ENERGY_SAFETY",
+    "BUSINESS_STRATEGY",
+    "IT_DEVELOPMENT",
+    "CHEMICAL_BIO"
+  ],
+  "jobRoles": [
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 21
+    },
+    {
+      "id": 7,
+      "name": "전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 17
+    },
+    {
+      "id": 5,
+      "name": "토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 9
+    },
+    {
+      "id": 49,
+      "name": "계측",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 59,
+      "name": "산업공학",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 79,
+      "name": "원자력",
+      "jobFamilyCode": "ENV_ENERGY_SAFETY",
+      "jobFamilyName": "환경·에너지·안전",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 9,
+      "name": "건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 2,
+      "name": "사무",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 84,
+      "name": "전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 61,
+      "name": "문헌정보",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 85,
+      "name": "인간공학",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 68,
+      "name": "지질",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 80,
+      "name": "화공",
+      "jobFamilyCode": "CHEMICAL_BIO",
+      "jobFamilyName": "화학·바이오·제약",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 31,
+      "eventType": "APPLICATION",
+      "stageName": "입사지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-14",
+      "startTime": null,
+      "endDate": "2026-09-22",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 32,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-14",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 33,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 34,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-11-05",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 35,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-16",
+      "startTime": null,
+      "endDate": "2026-11-20",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 36,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": 4,
+      "displayOrder": 6,
+      "startDate": "2026-12-07",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 40821000,
+    "fixedAllowance": 2700000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 43521000,
+    "totalStartingSalary": 43521000
+  },
+  "stageStatistics": [
+    {
+      "id": 70,
+      "stageType": "사무",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 36,
+      "participantCount": 36,
+      "passedCount": 14
+    },
+    {
+      "id": 71,
+      "stageType": "사무",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 36,
+      "participantCount": 14,
+      "passedCount": 8
+    },
+    {
+      "id": 72,
+      "stageType": "사무",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 36,
+      "participantCount": 2,
+      "passedCount": 2
+    },
+    {
+      "id": 73,
+      "stageType": "건축",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 95,
+      "participantCount": 95,
+      "passedCount": 36
+    },
+    {
+      "id": 74,
+      "stageType": "건축",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 95,
+      "participantCount": 33,
+      "passedCount": 19
+    },
+    {
+      "id": 75,
+      "stageType": "건축",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 95,
+      "participantCount": 5,
+      "passedCount": 5
+    },
+    {
+      "id": 76,
+      "stageType": "계측",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 18,
+      "participantCount": 18,
+      "passedCount": 11
+    },
+    {
+      "id": 77,
+      "stageType": "계측",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 18,
+      "participantCount": 9,
+      "passedCount": 6
+    },
+    {
+      "id": 78,
+      "stageType": "계측",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 18,
+      "participantCount": 1,
+      "passedCount": 1
+    },
+    {
+      "id": 79,
+      "stageType": "기계",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 12,
+      "participantCount": 12,
+      "passedCount": 2
+    },
+    {
+      "id": 80,
+      "stageType": "기계",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 12,
+      "participantCount": 2,
+      "passedCount": 1
+    },
+    {
+      "id": 81,
+      "stageType": "기계",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 12,
+      "participantCount": 1,
+      "passedCount": 1
+    },
+    {
+      "id": 82,
+      "stageType": "산업공학",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 6,
+      "participantCount": 6,
+      "passedCount": 4
+    },
+    {
+      "id": 83,
+      "stageType": "산업공학",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 6,
+      "participantCount": 4,
+      "passedCount": 3
+    },
+    {
+      "id": 84,
+      "stageType": "산업공학",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 6,
+      "participantCount": 2,
+      "passedCount": 2
+    },
+    {
+      "id": 85,
+      "stageType": "원자력",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 15,
+      "participantCount": 15,
+      "passedCount": 7
+    },
+    {
+      "id": 86,
+      "stageType": "원자력",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 15,
+      "participantCount": 7,
+      "passedCount": 7
+    },
+    {
+      "id": 87,
+      "stageType": "원자력",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 15,
+      "participantCount": 4,
+      "passedCount": 4
+    },
+    {
+      "id": 88,
+      "stageType": "전기",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 11,
+      "participantCount": 11,
+      "passedCount": 2
+    },
+    {
+      "id": 89,
+      "stageType": "전기",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 11,
+      "participantCount": 2,
+      "passedCount": 2
+    },
+    {
+      "id": 90,
+      "stageType": "전기",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 11,
+      "participantCount": 1,
+      "passedCount": 1
+    },
+    {
+      "id": 91,
+      "stageType": "전산",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 5,
+      "participantCount": 5,
+      "passedCount": 0
+    },
+    {
+      "id": 92,
+      "stageType": "전산",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 5,
+      "participantCount": 0,
+      "passedCount": 0
+    },
+    {
+      "id": 93,
+      "stageType": "전산",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 5,
+      "participantCount": 0,
+      "passedCount": 0
+    },
+    {
+      "id": 94,
+      "stageType": "토목",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 30,
+      "participantCount": 30,
+      "passedCount": 11
+    },
+    {
+      "id": 95,
+      "stageType": "토목",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 30,
+      "participantCount": 10,
+      "passedCount": 8
+    },
+    {
+      "id": 96,
+      "stageType": "토목",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 30,
+      "participantCount": 3,
+      "passedCount": 3
+    },
+    {
+      "id": 97,
+      "stageType": "환경",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 14,
+      "participantCount": 14,
+      "passedCount": 2
+    },
+    {
+      "id": 98,
+      "stageType": "환경",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 14,
+      "participantCount": 2,
+      "passedCount": 2
+    },
+    {
+      "id": 99,
+      "stageType": "환경",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 14,
+      "participantCount": 1,
+      "passedCount": 1
+    }
+  ],
+  "viewCount": 0
+}

@@ -1,0 +1,173 @@
+{
+  "id": 16,
+  "organizationId": 122,
+  "organizationName": "예금보험공사",
+  "orgType": "FINANCE",
+  "title": "2026년도 예금보험공사 신입직원 채용안내",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://kdic.saramin.co.kr/service/kdic/3943/applicant/apply/recruit_default.asp",
+  "applicationUrl": "https://kdic.saramin.co.kr/service/kdic/3943/applicant/apply/recruit_default.asp",
+  "linkUrl": "https://kdic.saramin.co.kr/service/kdic/3943/applicant/apply/recruit_default.asp",
+  "publishedDate": "2026-08-28",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 33,
+  "jobFamilyCodes": [
+    "FINANCE_ACCOUNTING",
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 88,
+      "name": "금융일반(경영)",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 13
+    },
+    {
+      "id": 89,
+      "name": "금융일반(경제)",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 13
+    },
+    {
+      "id": 90,
+      "name": "금융일반(법)",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 63,
+      "name": "디지털",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 83,
+      "eventType": "APPLICATION",
+      "stageName": "입사지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-08-28",
+      "startTime": null,
+      "endDate": "2026-09-11",
+      "endTime": "17:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 84,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-01",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 85,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 86,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-11-02",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 87,
+      "eventType": "INTERVIEW",
+      "stageName": "1차 면접전형(실무진 면접)",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-09",
+      "startTime": null,
+      "endDate": "2026-11-12",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 88,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 면접전형 합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-11-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 89,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 면접전형(임원 면접)",
+      "stageNumber": 3,
+      "displayOrder": 7,
+      "startDate": "2026-11-24",
+      "startTime": null,
+      "endDate": "2026-11-25",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 90,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "2차 면접전형 합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 8,
+      "startDate": "2026-12-03",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 32040000,
+    "fixedAllowance": 12013000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 0,
+    "performanceBonus": 8009000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 44053000,
+    "totalStartingSalary": 52062000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

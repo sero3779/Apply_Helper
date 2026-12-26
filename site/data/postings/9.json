@@ -1,0 +1,219 @@
+{
+  "id": 9,
+  "organizationId": 113,
+  "organizationName": "신용보증기금",
+  "orgType": "FINANCE",
+  "title": "2026년도 하반기 신용보증기금 신입직원 채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://kodit.saramin.co.kr/service/kodit/3936/applicant/apply/recruit_default.asp",
+  "applicationUrl": "https://kodit.saramin.co.kr/service/kodit/3936/applicant/apply/recruit_default.asp",
+  "linkUrl": "https://kodit.saramin.co.kr/service/kodit/3936/applicant/apply/recruit_default.asp",
+  "publishedDate": null,
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 51,
+  "jobFamilyCodes": [
+    "FINANCE_ACCOUNTING",
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 62,
+      "name": "상경계",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 30
+    },
+    {
+      "id": 1,
+      "name": "ICT",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 9
+    },
+    {
+      "id": 52,
+      "name": "비상경계",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 74,
+      "name": "인공지능",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 6
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 40,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-02",
+      "startTime": null,
+      "endDate": "2026-09-16",
+      "endTime": "16:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 41,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-02",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 42,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 43,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-30",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 44,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-16",
+      "startTime": null,
+      "endDate": "2026-11-27",
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 33198000,
+    "fixedAllowance": 17599000,
+    "performanceAllowance": 373000,
+    "welfareBenefit": 1900000,
+    "performanceBonus": 2766000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 50797000,
+    "totalStartingSalary": 55836000
+  },
+  "stageStatistics": [
+    {
+      "id": 100,
+      "stageType": "상경계",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 2603,
+      "participantCount": 2603,
+      "passedCount": 710
+    },
+    {
+      "id": 101,
+      "stageType": "상경계",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 2603,
+      "participantCount": 461,
+      "passedCount": 92
+    },
+    {
+      "id": 102,
+      "stageType": "상경계",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 2603,
+      "participantCount": 84,
+      "passedCount": 30
+    },
+    {
+      "id": 103,
+      "stageType": "비상경계",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 828,
+      "participantCount": 828,
+      "passedCount": 229
+    },
+    {
+      "id": 104,
+      "stageType": "비상경계",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 828,
+      "participantCount": 146,
+      "passedCount": 30
+    },
+    {
+      "id": 105,
+      "stageType": "비상경계",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 828,
+      "participantCount": 24,
+      "passedCount": 10
+    },
+    {
+      "id": 106,
+      "stageType": "이공계",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 892,
+      "participantCount": 892,
+      "passedCount": 229
+    },
+    {
+      "id": 107,
+      "stageType": "이공계",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 892,
+      "participantCount": 121,
+      "passedCount": 30
+    },
+    {
+      "id": 108,
+      "stageType": "이공계",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 892,
+      "participantCount": 27,
+      "passedCount": 10
+    }
+  ],
+  "viewCount": 0
+}

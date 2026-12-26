@@ -1,0 +1,89 @@
+{
+  "id": 8,
+  "organizationId": 356,
+  "organizationName": "(주)코스콤",
+  "orgType": "FINANCE",
+  "title": "2026년 하반기 신입직원 채용 공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://koscom.applyin.co.kr/jobs/23175",
+  "applicationUrl": "https://koscom.applyin.co.kr/jobs/23175",
+  "linkUrl": "https://koscom.applyin.co.kr/jobs/23175",
+  "publishedDate": null,
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": null,
+  "jobFamilyCodes": [
+    "IT_DEVELOPMENT",
+    "BUSINESS_STRATEGY"
+  ],
+  "jobRoles": [
+    {
+      "id": 51,
+      "name": "IT",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": null
+    },
+    {
+      "id": 57,
+      "name": "경영",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": null
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 37,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-07",
+      "startTime": null,
+      "endDate": "2026-09-21",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 38,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-16",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 39,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "온라인 전공필기시험",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": null,
+  "stageStatistics": [],
+  "viewCount": 0
+}

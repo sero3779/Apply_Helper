@@ -1,0 +1,348 @@
+{
+  "id": 1,
+  "organizationId": 1,
+  "organizationName": "한국전력공사",
+  "orgType": "PUBLIC",
+  "title": "2026년도 하반기 4직급 대졸수준 신입사원 채용공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "http://recruit.kepco.co.kr",
+  "applicationUrl": "http://recruit.kepco.co.kr",
+  "linkUrl": "http://recruit.kepco.co.kr",
+  "publishedDate": null,
+  "requiresCoverLetter": true,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 463,
+  "jobFamilyCodes": [
+    "ELECTRICAL_ELECTRONICS",
+    "BUSINESS_STRATEGY",
+    "IT_DEVELOPMENT",
+    "CONSTRUCTION_CIVIL"
+  ],
+  "jobRoles": [
+    {
+      "id": 3,
+      "name": "배전",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 172
+    },
+    {
+      "id": 2,
+      "name": "사무",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 110
+    },
+    {
+      "id": 4,
+      "name": "송변전",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 105
+    },
+    {
+      "id": 1,
+      "name": "ICT",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 45
+    },
+    {
+      "id": 5,
+      "name": "토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 31
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 1,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-09",
+      "startTime": "15:00:00",
+      "endDate": "2026-09-16",
+      "endTime": "17:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 2,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표(예정)",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-09-23",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 3,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 4,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표(예정)",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-27",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 5,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-09",
+      "startTime": null,
+      "endDate": "2026-11-27",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 6,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "면접전형 합격자 발표(예정)",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-12-03",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 41930000,
+    "fixedAllowance": 3852000,
+    "performanceAllowance": 3082000,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 45782000,
+    "totalStartingSalary": 48864000
+  },
+  "stageStatistics": [
+    {
+      "id": 1,
+      "stageType": "사무(일반)",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": null,
+      "participantCount": 7747,
+      "passedCount": 5138
+    },
+    {
+      "id": 2,
+      "stageType": "사무(일반)",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": null,
+      "participantCount": 3516,
+      "passedCount": 224
+    },
+    {
+      "id": 3,
+      "stageType": "사무(일반)",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 7747,
+      "participantCount": 201,
+      "passedCount": 98
+    },
+    {
+      "id": 4,
+      "stageType": "사무(장애인)",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": null,
+      "participantCount": 115,
+      "passedCount": 115
+    },
+    {
+      "id": 5,
+      "stageType": "사무(장애인)",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": null,
+      "participantCount": 72,
+      "passedCount": 13
+    },
+    {
+      "id": 6,
+      "stageType": "사무(장애인)",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 115,
+      "participantCount": 9,
+      "passedCount": 5
+    },
+    {
+      "id": 7,
+      "stageType": "배전",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": null,
+      "participantCount": 1608,
+      "passedCount": 1059
+    },
+    {
+      "id": 8,
+      "stageType": "배전",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": null,
+      "participantCount": 869,
+      "passedCount": 216
+    },
+    {
+      "id": 9,
+      "stageType": "배전",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 1608,
+      "participantCount": 187,
+      "passedCount": 102
+    },
+    {
+      "id": 10,
+      "stageType": "송변전",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": null,
+      "participantCount": 2808,
+      "passedCount": 2072
+    },
+    {
+      "id": 11,
+      "stageType": "송변전",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": null,
+      "participantCount": 1606,
+      "passedCount": 347
+    },
+    {
+      "id": 12,
+      "stageType": "송변전",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 2808,
+      "participantCount": 311,
+      "passedCount": 164
+    },
+    {
+      "id": 13,
+      "stageType": "ICT",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": null,
+      "participantCount": 1832,
+      "passedCount": 1243
+    },
+    {
+      "id": 14,
+      "stageType": "ICT",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": null,
+      "participantCount": 648,
+      "passedCount": 58
+    },
+    {
+      "id": 15,
+      "stageType": "ICT",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 1832,
+      "participantCount": 50,
+      "passedCount": 21
+    },
+    {
+      "id": 16,
+      "stageType": "토목",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": null,
+      "participantCount": 968,
+      "passedCount": 724
+    },
+    {
+      "id": 17,
+      "stageType": "토목",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": null,
+      "participantCount": 454,
+      "passedCount": 46
+    },
+    {
+      "id": 18,
+      "stageType": "토목",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 968,
+      "participantCount": 39,
+      "passedCount": 16
+    },
+    {
+      "id": 19,
+      "stageType": "건축",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": null,
+      "participantCount": 669,
+      "passedCount": 538
+    },
+    {
+      "id": 20,
+      "stageType": "건축",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": null,
+      "participantCount": 348,
+      "passedCount": 28
+    },
+    {
+      "id": 21,
+      "stageType": "건축",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 669,
+      "participantCount": 28,
+      "passedCount": 10
+    }
+  ],
+  "viewCount": 0
+}

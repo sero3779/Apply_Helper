@@ -1,0 +1,213 @@
+{
+  "id": 31,
+  "organizationId": 204,
+  "organizationName": "한국농어촌공사",
+  "orgType": "PUBLIC",
+  "title": "2026년도 직무중심 신입사원(5급, 6급) 채용 공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://krc.cairos.co.kr/krc/1467/Recruit/RecruitView.aspx",
+  "applicationUrl": "https://krc.cairos.co.kr/krc/1467/Recruit/RecruitView.aspx",
+  "linkUrl": "https://krc.cairos.co.kr/krc/1467/Recruit/RecruitView.aspx",
+  "publishedDate": "2026-09-30",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 251,
+  "jobFamilyCodes": [
+    "CONSTRUCTION_CIVIL",
+    "BUSINESS_STRATEGY",
+    "LAW_ADMIN",
+    "ELECTRICAL_ELECTRONICS",
+    "MECHANICAL_MANUFACTURING",
+    "ENV_ENERGY_SAFETY",
+    "OTHER",
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 136,
+      "name": "토목일반",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 93
+    },
+    {
+      "id": 137,
+      "name": "행정(경상)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 63
+    },
+    {
+      "id": 140,
+      "name": "행정(법정)",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 27
+    },
+    {
+      "id": 7,
+      "name": "전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 14
+    },
+    {
+      "id": 68,
+      "name": "지질",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 11
+    },
+    {
+      "id": 9,
+      "name": "건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 10
+    },
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 9
+    },
+    {
+      "id": 138,
+      "name": "환경",
+      "jobFamilyCode": "ENV_ENERGY_SAFETY",
+      "jobFamilyName": "환경·에너지·안전",
+      "recruitmentCount": 9
+    },
+    {
+      "id": 139,
+      "name": "행정(농학)",
+      "jobFamilyCode": "OTHER",
+      "jobFamilyName": "기타",
+      "recruitmentCount": 8
+    },
+    {
+      "id": 84,
+      "name": "전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 106,
+      "name": "도시계획",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 104,
+      "name": "조경",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 193,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-10-06",
+      "startTime": null,
+      "endDate": "2026-10-19",
+      "endTime": "14:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 194,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-28",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 195,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-11-07",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 196,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-11-13",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 197,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-23",
+      "startTime": null,
+      "endDate": "2026-12-03",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 198,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2026-12-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 38400000,
+    "fixedAllowance": 0,
+    "performanceAllowance": 0,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 38400000,
+    "totalStartingSalary": 38400000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

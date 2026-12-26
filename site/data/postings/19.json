@@ -1,0 +1,125 @@
+{
+  "id": 19,
+  "organizationId": 357,
+  "organizationName": "한국예탁결제원",
+  "orgType": "FINANCE",
+  "title": "2026년 신입직원 채용공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://ksd.saramin.co.kr/service/ksd/3942/applicant/apply/recruit_default.asp",
+  "applicationUrl": "https://ksd.saramin.co.kr/service/ksd/3942/applicant/apply/recruit_default.asp",
+  "linkUrl": "https://ksd.saramin.co.kr/service/ksd/3942/applicant/apply/recruit_default.asp",
+  "publishedDate": "2026-08-18",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 38,
+  "jobFamilyCodes": [
+    "IT_DEVELOPMENT",
+    "BUSINESS_STRATEGY",
+    "FINANCE_ACCOUNTING",
+    "LAW_ADMIN",
+    "RESEARCH_RND"
+  ],
+  "jobRoles": [
+    {
+      "id": 51,
+      "name": "IT",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 13
+    },
+    {
+      "id": 57,
+      "name": "경영",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 11
+    },
+    {
+      "id": 55,
+      "name": "경제",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 91,
+      "name": "법",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 92,
+      "name": "수리통계",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 101,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-08-18",
+      "startTime": null,
+      "endDate": "2026-09-01",
+      "endTime": "18:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 102,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "1차전형(서류심사) 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-09-16",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 103,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "온라인 코딩테스트",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-09-19",
+      "startTime": "15:00:00",
+      "endDate": "2026-09-19",
+      "endTime": "17:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 104,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기시험",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-03",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": null,
+  "stageStatistics": [],
+  "viewCount": 0
+}

@@ -1,0 +1,182 @@
+{
+  "id": 30,
+  "organizationId": 310,
+  "organizationName": "한국중부발전(주)",
+  "orgType": "PUBLIC",
+  "title": "한국중부발전 2026년 제3차 4직급 신입직원 채용공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://komipo.saramin.co.kr/service/komipo/3987/applicant/apply/recruit_default.asp",
+  "applicationUrl": "https://komipo.saramin.co.kr/service/komipo/3987/applicant/apply/recruit_default.asp",
+  "linkUrl": "https://komipo.saramin.co.kr/service/komipo/3987/applicant/apply/recruit_default.asp",
+  "publishedDate": "2026-09-17",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 33,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY",
+    "CHEMICAL_BIO",
+    "IT_DEVELOPMENT",
+    "CONSTRUCTION_CIVIL"
+  ],
+  "jobRoles": [
+    {
+      "id": 2,
+      "name": "사무",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 12
+    },
+    {
+      "id": 8,
+      "name": "화학",
+      "jobFamilyCode": "CHEMICAL_BIO",
+      "jobFamilyName": "화학·바이오·제약",
+      "recruitmentCount": 12
+    },
+    {
+      "id": 51,
+      "name": "IT",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 9,
+      "name": "건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 5,
+      "name": "토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 185,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-23",
+      "startTime": "15:00:00",
+      "endDate": "2026-10-02",
+      "endTime": "15:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 186,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-10-12",
+      "startTime": "17:00:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 187,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-10-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 188,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2026-10-27",
+      "startTime": "17:00:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 189,
+      "eventType": "INTERVIEW",
+      "stageName": "1차 면접",
+      "stageNumber": 1,
+      "displayOrder": 5,
+      "startDate": "2026-11-02",
+      "startTime": null,
+      "endDate": "2026-11-04",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 190,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 면접 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 6,
+      "startDate": "2026-11-11",
+      "startTime": "17:00:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 191,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 면접",
+      "stageNumber": 2,
+      "displayOrder": 7,
+      "startDate": "2026-11-16",
+      "startTime": null,
+      "endDate": "2026-11-17",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 192,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 8,
+      "startDate": "2026-11-23",
+      "startTime": "17:00:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 38290000,
+    "fixedAllowance": 9726000,
+    "performanceAllowance": 2100000,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 48016000,
+    "totalStartingSalary": 50116000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

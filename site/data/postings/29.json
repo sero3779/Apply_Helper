@@ -1,0 +1,200 @@
+{
+  "id": 29,
+  "organizationId": 203,
+  "organizationName": "한국농수산식품유통공사",
+  "orgType": "PUBLIC",
+  "title": "2026년 농수산식품유통공사 신입직원 채용공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://at.recruitcenter.kr/01_RECRUIT/recruitNotice2609181359at.html",
+  "applicationUrl": "https://at.recruitcenter.kr/01_RECRUIT/recruitNotice2609181359at.html",
+  "linkUrl": "https://at.recruitcenter.kr/01_RECRUIT/recruitNotice2609181359at.html",
+  "publishedDate": "2026-09-28",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR",
+    "HIGH_SCHOOL"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 66,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY",
+    "IT_DEVELOPMENT",
+    "RESEARCH_RND",
+    "ENV_ENERGY_SAFETY",
+    "CONSTRUCTION_CIVIL"
+  ],
+  "jobRoles": [
+    {
+      "id": 135,
+      "name": "행정(5급)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 38
+    },
+    {
+      "id": 134,
+      "name": "행정(6급 고졸)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 9
+    },
+    {
+      "id": 133,
+      "name": "AI·전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 8
+    },
+    {
+      "id": 129,
+      "name": "농업",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 131,
+      "name": "산업안전",
+      "jobFamilyCode": "ENV_ENERGY_SAFETY",
+      "jobFamilyName": "환경·에너지·안전",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 132,
+      "name": "시설(건축)",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 130,
+      "name": "개인정보보호",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 177,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-28",
+      "startTime": null,
+      "endDate": "2026-10-13",
+      "endTime": "15:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 178,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-10-23",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 179,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-11-01",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 180,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2026-11-06",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 181,
+      "eventType": "INTERVIEW",
+      "stageName": "직무능력면접전형",
+      "stageNumber": 1,
+      "displayOrder": 5,
+      "startDate": "2026-11-13",
+      "startTime": null,
+      "endDate": "2026-11-20",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 182,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "직무능력면접전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 6,
+      "startDate": "2026-11-25",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 183,
+      "eventType": "INTERVIEW",
+      "stageName": "경영진면접전형",
+      "stageNumber": 2,
+      "displayOrder": 7,
+      "startDate": "2026-12-01",
+      "startTime": null,
+      "endDate": "2026-12-03",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 184,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 8,
+      "startDate": "2026-12-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 39140000,
+    "fixedAllowance": 0,
+    "performanceAllowance": 0,
+    "welfareBenefit": 1200000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 39140000,
+    "totalStartingSalary": 40340000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

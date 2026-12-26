@@ -1,0 +1,220 @@
+{
+  "id": 24,
+  "organizationId": 180,
+  "organizationName": "한국공항공사",
+  "orgType": "PUBLIC",
+  "title": "2026년도 하반기 신입사원(5급갑, 6급갑 고졸수준) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://kac.careerlink.kr/jobs/RC20260908034232",
+  "applicationUrl": "https://kac.careerlink.kr/jobs/RC20260908034232",
+  "linkUrl": "https://kac.careerlink.kr/jobs/RC20260908034232",
+  "publishedDate": "2026-09-15",
+  "requiresCoverLetter": true,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR",
+    "HIGH_SCHOOL"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 78,
+  "jobFamilyCodes": [
+    "IT_DEVELOPMENT",
+    "ELECTRICAL_ELECTRONICS",
+    "CONSTRUCTION_CIVIL",
+    "BUSINESS_STRATEGY",
+    "MECHANICAL_MANUFACTURING",
+    "ENV_ENERGY_SAFETY"
+  ],
+  "jobRoles": [
+    {
+      "id": 113,
+      "name": "기술(통신전자)-전국",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 22
+    },
+    {
+      "id": 115,
+      "name": "기술(전기)",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 11
+    },
+    {
+      "id": 109,
+      "name": "시설(토목)",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 10
+    },
+    {
+      "id": 116,
+      "name": "행정(경영)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 10
+    },
+    {
+      "id": 110,
+      "name": "시설(기계)",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 8
+    },
+    {
+      "id": 107,
+      "name": "행정(항공교통)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 112,
+      "name": "기술(통신전자)-제주",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 84,
+      "name": "전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 114,
+      "name": "시설(조경)",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 111,
+      "name": "시설(환경)",
+      "jobFamilyCode": "ENV_ENERGY_SAFETY",
+      "jobFamilyName": "환경·에너지·안전",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 123,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-17",
+      "startTime": "14:00:00",
+      "endDate": "2026-09-29",
+      "endTime": "16:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 124,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 125,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 126,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-29",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 131,
+      "eventType": "INTERVIEW",
+      "stageName": "1차 면접",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": null,
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2026년 11월 중"
+    },
+    {
+      "id": 132,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 면접 합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": null,
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2026년 12월 초 예정"
+    },
+    {
+      "id": 133,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 면접",
+      "stageNumber": 4,
+      "displayOrder": 7,
+      "startDate": null,
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2026년 12월 초"
+    },
+    {
+      "id": 134,
+      "eventType": "FINAL_RESULT",
+      "stageName": "2차 면접 합격자 발표",
+      "stageNumber": 4,
+      "displayOrder": 8,
+      "startDate": null,
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2026년 12월 말 예정"
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 40015000,
+    "fixedAllowance": 0,
+    "performanceAllowance": 0,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 40015000,
+    "totalStartingSalary": 40015000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

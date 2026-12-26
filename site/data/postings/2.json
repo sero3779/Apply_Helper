@@ -1,0 +1,357 @@
+{
+  "id": 2,
+  "organizationId": 200,
+  "organizationName": "한국남부발전(주)",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 신입사원 및 별정직 채용공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://kospo.machuda.kr/applicant/8/job-notice/detail?projectId=51",
+  "applicationUrl": "https://kospo.machuda.kr/applicant/8/job-notice/detail?projectId=51",
+  "linkUrl": "https://kospo.machuda.kr/applicant/8/job-notice/detail?projectId=51",
+  "publishedDate": "2026-09-11",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME",
+    "CONTRACT"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 49,
+  "jobFamilyCodes": [
+    "MECHANICAL_MANUFACTURING",
+    "ELECTRICAL_ELECTRONICS",
+    "BUSINESS_STRATEGY",
+    "CHEMICAL_BIO",
+    "CONSTRUCTION_CIVIL"
+  ],
+  "jobRoles": [
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 15
+    },
+    {
+      "id": 7,
+      "name": "전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 15
+    },
+    {
+      "id": 2,
+      "name": "사무",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 10
+    },
+    {
+      "id": 8,
+      "name": "화학",
+      "jobFamilyCode": "CHEMICAL_BIO",
+      "jobFamilyName": "화학·바이오·제약",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 5,
+      "name": "토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 9,
+      "name": "건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 7,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-18",
+      "startTime": "10:00:00",
+      "endDate": "2026-09-28",
+      "endTime": "12:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 8,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "필기 대상자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-07",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 9,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-18",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 10,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "면접 대상자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-23",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 11,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-02",
+      "startTime": null,
+      "endDate": "2026-11-04",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 12,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-12-11",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 36204000,
+    "fixedAllowance": 9511000,
+    "performanceAllowance": 2905000,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 45715000,
+    "totalStartingSalary": 48620000
+  },
+  "stageStatistics": [
+    {
+      "id": 22,
+      "stageType": "사무",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 3315,
+      "participantCount": 3315,
+      "passedCount": 1033
+    },
+    {
+      "id": 23,
+      "stageType": "사무",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 3315,
+      "participantCount": 522,
+      "passedCount": 27
+    },
+    {
+      "id": 24,
+      "stageType": "사무",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 3315,
+      "participantCount": 23,
+      "passedCount": 9
+    },
+    {
+      "id": 25,
+      "stageType": "ICT",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 1613,
+      "participantCount": 1613,
+      "passedCount": 228
+    },
+    {
+      "id": 26,
+      "stageType": "ICT",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 1613,
+      "participantCount": 142,
+      "passedCount": 23
+    },
+    {
+      "id": 27,
+      "stageType": "ICT",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 1613,
+      "participantCount": 14,
+      "passedCount": 8
+    },
+    {
+      "id": 28,
+      "stageType": "기계",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 1587,
+      "participantCount": 1587,
+      "passedCount": 809
+    },
+    {
+      "id": 29,
+      "stageType": "기계",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 1587,
+      "participantCount": 435,
+      "passedCount": 83
+    },
+    {
+      "id": 30,
+      "stageType": "기계",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 1587,
+      "participantCount": 56,
+      "passedCount": 23
+    },
+    {
+      "id": 31,
+      "stageType": "전기",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 2567,
+      "participantCount": 2567,
+      "passedCount": 1036
+    },
+    {
+      "id": 32,
+      "stageType": "전기",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 2567,
+      "participantCount": 601,
+      "passedCount": 79
+    },
+    {
+      "id": 33,
+      "stageType": "전기",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 2567,
+      "participantCount": 61,
+      "passedCount": 19
+    },
+    {
+      "id": 34,
+      "stageType": "화학",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 1173,
+      "participantCount": 1173,
+      "passedCount": 246
+    },
+    {
+      "id": 35,
+      "stageType": "화학",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 1173,
+      "participantCount": 160,
+      "passedCount": 25
+    },
+    {
+      "id": 36,
+      "stageType": "화학",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 1173,
+      "participantCount": 20,
+      "passedCount": 8
+    },
+    {
+      "id": 37,
+      "stageType": "토목",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 742,
+      "participantCount": 742,
+      "passedCount": 125
+    },
+    {
+      "id": 38,
+      "stageType": "토목",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 742,
+      "participantCount": 55,
+      "passedCount": 13
+    },
+    {
+      "id": 39,
+      "stageType": "토목",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 742,
+      "participantCount": 9,
+      "passedCount": 4
+    },
+    {
+      "id": 40,
+      "stageType": "건축",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 732,
+      "participantCount": 732,
+      "passedCount": 253
+    },
+    {
+      "id": 41,
+      "stageType": "건축",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 732,
+      "participantCount": 172,
+      "passedCount": 23
+    },
+    {
+      "id": 42,
+      "stageType": "건축",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 732,
+      "participantCount": 13,
+      "passedCount": 7
+    }
+  ],
+  "viewCount": 0
+}

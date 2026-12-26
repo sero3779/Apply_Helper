@@ -1,0 +1,365 @@
+{
+  "id": 15,
+  "organizationId": 155,
+  "organizationName": "중소벤처기업진흥공단",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 중소벤처기업진흥공단 채용 공고",
+  "sourceType": "ALIO",
+  "sourceUrl": null,
+  "applicationUrl": null,
+  "linkUrl": null,
+  "publishedDate": "2026-08-26",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 47,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY",
+    "FINANCE_ACCOUNTING",
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 73,
+      "name": "경영기획",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 12
+    },
+    {
+      "id": 86,
+      "name": "기업평가(기술)",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 11
+    },
+    {
+      "id": 83,
+      "name": "기업평가(경영)",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 8
+    },
+    {
+      "id": 77,
+      "name": "IT전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 81,
+      "name": "채권관리·준법지원",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 54,
+      "name": "글로벌",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 69,
+      "name": "빅데이터·AI",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 64,
+      "name": "통계금융공학",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 75,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-08-28",
+      "startTime": "10:00:00",
+      "endDate": "2026-09-10",
+      "endTime": "17:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 76,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-02",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 77,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-10",
+      "startTime": "14:00:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 78,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-10-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 79,
+      "eventType": "INTERVIEW",
+      "stageName": "1차 실무면접",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-10-26",
+      "startTime": null,
+      "endDate": "2026-10-28",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 80,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 실무면접 합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-11-05",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 81,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 임원면접",
+      "stageNumber": 3,
+      "displayOrder": 7,
+      "startDate": "2026-11-24",
+      "startTime": null,
+      "endDate": "2026-11-27",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 82,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": 4,
+      "displayOrder": 8,
+      "startDate": "2026-12-18",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 32275000,
+    "fixedAllowance": 2400000,
+    "performanceAllowance": 2541000,
+    "welfareBenefit": 1790000,
+    "performanceBonus": 5508000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 34675000,
+    "totalStartingSalary": 44514000
+  },
+  "stageStatistics": [
+    {
+      "id": 166,
+      "stageType": "경영기획",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 1956,
+      "participantCount": 1956,
+      "passedCount": 514
+    },
+    {
+      "id": 167,
+      "stageType": "경영기획",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 1956,
+      "participantCount": 267,
+      "passedCount": 88
+    },
+    {
+      "id": 168,
+      "stageType": "경영기획",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 1956,
+      "participantCount": 31,
+      "passedCount": 20
+    },
+    {
+      "id": 169,
+      "stageType": "기업평가(경영)",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 609,
+      "participantCount": 609,
+      "passedCount": 287
+    },
+    {
+      "id": 170,
+      "stageType": "기업평가(경영)",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 609,
+      "participantCount": 157,
+      "passedCount": 49
+    },
+    {
+      "id": 171,
+      "stageType": "기업평가(경영)",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 609,
+      "participantCount": 18,
+      "passedCount": 10
+    },
+    {
+      "id": 172,
+      "stageType": "기업평가(기술)",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 323,
+      "participantCount": 323,
+      "passedCount": 261
+    },
+    {
+      "id": 173,
+      "stageType": "기업평가(기술)",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 323,
+      "participantCount": 139,
+      "passedCount": 50
+    },
+    {
+      "id": 174,
+      "stageType": "기업평가(기술)",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 323,
+      "participantCount": 15,
+      "passedCount": 10
+    },
+    {
+      "id": 175,
+      "stageType": "글로벌",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 221,
+      "participantCount": 221,
+      "passedCount": 92
+    },
+    {
+      "id": 176,
+      "stageType": "글로벌",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 221,
+      "participantCount": 57,
+      "passedCount": 15
+    },
+    {
+      "id": 177,
+      "stageType": "글로벌",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 221,
+      "participantCount": 6,
+      "passedCount": 3
+    },
+    {
+      "id": 178,
+      "stageType": "채권관리·준법지원",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 73,
+      "participantCount": 73,
+      "passedCount": 61
+    },
+    {
+      "id": 179,
+      "stageType": "채권관리·준법지원",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 73,
+      "participantCount": 37,
+      "passedCount": 11
+    },
+    {
+      "id": 180,
+      "stageType": "채권관리·준법지원",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 73,
+      "participantCount": 5,
+      "passedCount": 2
+    },
+    {
+      "id": 181,
+      "stageType": "IT전산·빅데이터·AI",
+      "stageNumber": 1,
+      "stageName": "1차",
+      "applicantCount": 752,
+      "participantCount": 752,
+      "passedCount": 158
+    },
+    {
+      "id": 182,
+      "stageType": "IT전산·빅데이터·AI",
+      "stageNumber": 2,
+      "stageName": "2차",
+      "applicantCount": 752,
+      "participantCount": 109,
+      "passedCount": 27
+    },
+    {
+      "id": 183,
+      "stageType": "IT전산·빅데이터·AI",
+      "stageNumber": 3,
+      "stageName": "최종",
+      "applicantCount": 752,
+      "participantCount": 7,
+      "passedCount": 5
+    }
+  ],
+  "viewCount": 0
+}

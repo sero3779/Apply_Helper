@@ -1,0 +1,195 @@
+{
+  "id": 26,
+  "organizationId": 272,
+  "organizationName": "한국에너지공단",
+  "orgType": "PUBLIC",
+  "title": "한국에너지공단 신입직원(채용형 인턴) 채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://kea.recruitlab.co.kr/app/recruitment-announcement/view/1012",
+  "applicationUrl": "https://kea.recruitlab.co.kr/app/recruitment-announcement/view/1012",
+  "linkUrl": "https://kea.recruitlab.co.kr/app/recruitment-announcement/view/1012",
+  "publishedDate": null,
+  "requiresCoverLetter": true,
+  "employmentTypes": [
+    "FULL_TIME",
+    "INTERN_CONVERSION"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "workRegions": [],
+  "summary": null,
+  "totalRecruitmentCount": 77,
+  "jobFamilyCodes": [
+    "ELECTRICAL_ELECTRONICS",
+    "BUSINESS_STRATEGY",
+    "MECHANICAL_MANUFACTURING",
+    "LAW_ADMIN",
+    "IT_DEVELOPMENT",
+    "ENV_ENERGY_SAFETY",
+    "CONSTRUCTION_CIVIL"
+  ],
+  "jobRoles": [
+    {
+      "id": 7,
+      "name": "전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 20
+    },
+    {
+      "id": 122,
+      "name": "경영·경제",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 14
+    },
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 14
+    },
+    {
+      "id": 121,
+      "name": "법·행정",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 12
+    },
+    {
+      "id": 120,
+      "name": "데이터분석",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 123,
+      "name": "화공·환경",
+      "jobFamilyCode": "ENV_ENERGY_SAFETY",
+      "jobFamilyName": "환경·에너지·안전",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 84,
+      "name": "전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 9,
+      "name": "건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 162,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-21",
+      "startTime": null,
+      "endDate": "2026-10-01",
+      "endTime": "14:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 163,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": 1,
+      "displayOrder": 2,
+      "startDate": "2026-10-14",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 164,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": 2,
+      "displayOrder": 3,
+      "startDate": "2026-10-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 165,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": 2,
+      "displayOrder": 4,
+      "startDate": "2026-11-03",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 166,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": 3,
+      "displayOrder": 5,
+      "startDate": "2026-11-30",
+      "startTime": null,
+      "endDate": "2026-12-02",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 167,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "면접전형 합격자 발표",
+      "stageNumber": 3,
+      "displayOrder": 6,
+      "startDate": "2026-12-07",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 168,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2026-12-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 37955000,
+    "fixedAllowance": 5961000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 43916000,
+    "totalStartingSalary": 43916000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}
