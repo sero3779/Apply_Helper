@@ -109,6 +109,17 @@ def sync_public_data(db_path: Path, out_dir: Path, max_pages: int = 3) -> int:
             if not org_name or not title or not ext_id:
                 continue
 
+            # 공기업 공채만 허용 (수시채용·무기계약직·공무직·계약직·체험형 인턴 제외)
+            emp_types = map_employment(item.get("hireTypeNmLst"))
+            combined_meta = f"{title} {item.get('hireTypeNmLst') or ''}"
+            if any(
+                kw in combined_meta
+                for kw in ("수시", "상시", "무기계약", "공무직", "기간제", "계약직", "체험형", "촉탁", "위촉", "임시", "휴직대체")
+            ):
+                continue
+            if not any(et in ("FULL_TIME", "INTERN_CONVERSION") for et in emp_types):
+                continue
+
             start_date = format_ymd(item.get("pbancBgngYmd"))
             end_date = format_ymd(item.get("pbancEndYmd"))
             ncs_names = [
