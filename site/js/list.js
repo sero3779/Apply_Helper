@@ -292,47 +292,48 @@
         return sorted;
     }
 
+    function shortMd(isoDate) {
+        const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(isoDate || "");
+        if (!match) return "";
+        return `${match[2]}.${match[3]}`;
+    }
+
     function renderJobRow(item) {
         const status = store.computePostingStatus(item);
         const saved = store.isInBasket(item.id);
         const datedCount = (item.events || []).filter(e => e.startDate).length;
 
-        const subParts = [];
-        if (item.applicationStartDate || item.applicationEndDate) {
-            const start = store.compactDate(item.applicationStartDate);
-            const end = store.compactDate(item.applicationEndDate || item.applicationStartDate);
-            subParts.push(`<span>서류 <strong>${store.escapeHtml(start)} ~ ${store.escapeHtml(end)}</strong></span>`);
-        }
-        if (datedCount > 0) {
-            subParts.push(`<span>일정 ${datedCount}개</span>`);
-        }
+        const dateText = item.applicationStartDate || item.applicationEndDate
+            ? `서류 ${shortMd(item.applicationStartDate)}~${shortMd(item.applicationEndDate || item.applicationStartDate)}`
+            : "일정 미정";
+
+        const rightMeta = [];
+        if (datedCount > 0) rightMeta.push(`일정 ${datedCount}`);
         const manwon = store.formatManwon(item.realStartingSalary);
-        if (manwon) {
-            subParts.push(`<span>초봉 ${store.escapeHtml(manwon)}</span>`);
-        }
+        if (manwon) rightMeta.push(manwon.replace("만원", "만"));
 
         return `
-            <article class="job-row">
-                <a class="job-row-link" href="./detail.html?id=${encodeURIComponent(item.id)}">
-                    <div class="job-row-meta">
+            <article class="job-card">
+                <div class="job-card-top">
+                    <div class="job-card-org">
                         <span class="org-name">${store.escapeHtml(item.organizationName)}</span>
                         <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
                     </div>
-                    <h3 class="job-row-title">${store.escapeHtml(item.title)}</h3>
-                    <div class="job-row-sub">
-                        ${subParts.join('<span class="dot-sep" aria-hidden="true">·</span>')}
-                    </div>
-                </a>
-                <div class="job-row-actions">
                     <button class="bookmark-btn" type="button" data-bookmark-id="${item.id}"
                             aria-pressed="${saved}" aria-label="${saved ? "일정함에서 빼기" : "일정함에 담기"}"
                             title="${saved ? "일정함에서 빼기" : "일정함에 담기"}">
-                        <svg width="16" height="16" viewBox="0 0 20 20" fill="${saved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                        <svg width="15" height="15" viewBox="0 0 20 20" fill="${saved ? "currentColor" : "none"}" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
                             <path d="M5 3.5h10a1 1 0 0 1 1 1v12.2l-6-3.4-6 3.4V4.5a1 1 0 0 1 1-1z" stroke-linejoin="round"/>
                         </svg>
                     </button>
-                    <span class="row-arrow" aria-hidden="true">→</span>
                 </div>
+                <a class="job-card-link" href="./detail.html?id=${encodeURIComponent(item.id)}">
+                    <h3 class="job-card-title">${store.escapeHtml(item.title)}</h3>
+                    <div class="job-card-foot">
+                        <span class="job-card-date">${store.escapeHtml(dateText)}</span>
+                        <span class="job-card-right">${store.escapeHtml(rightMeta.join(" · "))}</span>
+                    </div>
+                </a>
             </article>
         `;
     }
