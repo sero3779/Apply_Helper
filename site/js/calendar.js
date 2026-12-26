@@ -316,7 +316,7 @@
         return new Promise((resolve, reject) => {
             const clientId = getGoogleClientId();
             if (!clientId) {
-                reject(new Error("Google OAuth 클라이언트 ID가 아직 설정되지 않았습니다. 아래 .ics 다운로드를 바로 이용하거나 js/config.js에 googleClientId를 입력해 주세요."));
+                reject(new Error("Google 계정 연결 설정이 아직 완료되지 않았습니다. 아래 '애플·아웃룩 캘린더에 넣기'를 이용해 주세요."));
                 return;
             }
             if (!window.google || !window.google.accounts || !window.google.accounts.oauth2) {

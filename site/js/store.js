@@ -181,9 +181,38 @@
             if (left <= 3) {
                 return { state: "OPEN", label: `D-${left}`, badgeClass: "is-urgent", daysLeft: left, isRecruiting: true };
             }
-            return { state: "OPEN", label: `접수중 D-${left}`, badgeClass: "is-open", daysLeft: left, isRecruiting: true };
+            return { state: "OPEN", label: `D-${left}`, badgeClass: "is-open", daysLeft: left, isRecruiting: true };
         }
-        return { state: "CLOSED", label: "접수 마감", badgeClass: "is-closed", daysLeft: null, isRecruiting: false };
+        return { state: "CLOSED", label: "마감", badgeClass: "is-closed", daysLeft: null, isRecruiting: false };
+    }
+
+    function cleanOrgName(name) {
+        return String(name || "")
+            .replace(/^\(주\)\s*|\s*\(주\)$|주식회사\s*|\s*주식회사$/g, "")
+            .replace(/^\(사\)\s*|\s*\(사\)$|^\(재\)\s*|\s*\(재\)$/g, "")
+            .trim() || String(name || "");
+    }
+
+    function extractCycleBadge(item) {
+        const title = String(item.title || "");
+        const yearMatch = title.match(/(?:20|')(\d{2})년/);
+        const fallbackYear = (item.applicationStartDate || item.publishedDate || "").slice(2, 4);
+        const yy = (yearMatch && yearMatch[1]) || fallbackYear;
+
+        if (title.includes("상반기")) return yy ? `${yy} 상반기` : "상반기";
+        if (title.includes("하반기")) return yy ? `${yy} 하반기` : "하반기";
+        const roundMatch = title.match(/제?(\d+)차/);
+        if (roundMatch) return yy ? `${yy}년 ${roundMatch[1]}차` : `${roundMatch[1]}차`;
+        return yy ? `${yy} 공채` : "공채";
+    }
+
+    function shortTrackSummary(item) {
+        const emp = item.employmentTypes || [];
+        const empLabel = emp[0] === "INTERN_CONVERSION" ? "채용형 인턴" : "정규직";
+        if (item.totalRecruitmentCount && item.totalRecruitmentCount > 0) {
+            return `${empLabel} · ${new Intl.NumberFormat("ko-KR").format(item.totalRecruitmentCount)}명`;
+        }
+        return empLabel;
     }
 
     function compactDate(isoDate) {
@@ -240,6 +269,9 @@
         safeHttpUrl,
         todayKstIso,
         computePostingStatus,
+        cleanOrgName,
+        extractCycleBadge,
+        shortTrackSummary,
         compactDate,
         fullKoreanDate,
         formatMoney,

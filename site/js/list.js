@@ -22,6 +22,14 @@
         jobList: document.querySelector("#job-list"),
         headerGoogleBtn: document.querySelector("#header-google-btn"),
         headerGoogleLabel: document.querySelector("#header-google-label"),
+        // Google modal
+        googleDialog: document.querySelector("#google-dialog"),
+        googleDialogBadge: document.querySelector("#google-dialog-badge"),
+        googleDialogTitle: document.querySelector("#google-dialog-title"),
+        googleDialogDesc: document.querySelector("#google-dialog-desc"),
+        googleDialogFeedback: document.querySelector("#google-dialog-feedback"),
+        googleDialogConnect: document.querySelector("#google-dialog-connect"),
+        googleDialogDisconnect: document.querySelector("#google-dialog-disconnect"),
         // Report modal
         reportDialog: document.querySelector("#report-dialog"),
         reportForm: document.querySelector("#report-form"),
@@ -68,6 +76,16 @@
         const connected = cal.isConnected();
         els.headerGoogleBtn.classList.toggle("is-connected", connected);
         els.headerGoogleLabel.textContent = connected ? "연결됨" : "Google 연결";
+        if (els.googleDialogBadge) {
+            els.googleDialogBadge.textContent = connected ? "연결됨" : "미연결";
+            els.googleDialogBadge.classList.toggle("is-connected", connected);
+            els.googleDialogTitle.textContent = connected ? "Google 캘린더 연결됨" : "Google 캘린더 연결";
+            els.googleDialogDesc.textContent = connected
+                ? "이제 원하는 공고를 열어 전형 일정을 한 번에 등록할 수 있어요."
+                : "서류·필기·면접 일정을 클릭 한 번으로 내 캘린더에 바로 담아드려요.";
+            els.googleDialogConnect.hidden = connected;
+            els.googleDialogDisconnect.hidden = !connected;
+        }
     }
 
     function updateBasketBadge() {
@@ -301,23 +319,20 @@
     function renderJobRow(item) {
         const status = store.computePostingStatus(item);
         const saved = store.isInBasket(item.id);
-        const datedCount = (item.events || []).filter(e => e.startDate).length;
+        const orgDisplay = store.cleanOrgName(item.organizationName);
+        const cycleLabel = store.extractCycleBadge(item);
+        const trackSummary = store.shortTrackSummary(item);
 
         const dateText = item.applicationStartDate || item.applicationEndDate
-            ? `서류 ${shortMd(item.applicationStartDate)}~${shortMd(item.applicationEndDate || item.applicationStartDate)}`
-            : "일정 미정";
-
-        const rightMeta = [];
-        if (datedCount > 0) rightMeta.push(`일정 ${datedCount}`);
-        const manwon = store.formatManwon(item.realStartingSalary);
-        if (manwon) rightMeta.push(manwon.replace("만원", "만"));
+            ? `접수 ${shortMd(item.applicationStartDate)} ~ ${shortMd(item.applicationEndDate || item.applicationStartDate)}`
+            : "접수 일정 미정";
 
         return `
-            <article class="job-card">
+            <article class="job-card${status.state === "CLOSED" ? " is-closed-card" : ""}">
                 <div class="job-card-top">
-                    <div class="job-card-org">
-                        <span class="org-name">${store.escapeHtml(item.organizationName)}</span>
+                    <div class="job-card-badges">
                         <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
+                        <span class="cycle-tag">${store.escapeHtml(cycleLabel)}</span>
                     </div>
                     <button class="bookmark-btn" type="button" data-bookmark-id="${item.id}"
                             aria-pressed="${saved}" aria-label="${saved ? "일정함에서 빼기" : "일정함에 담기"}"
@@ -328,11 +343,9 @@
                     </button>
                 </div>
                 <a class="job-card-link" href="./detail.html?id=${encodeURIComponent(item.id)}">
-                    <h3 class="job-card-title">${store.escapeHtml(item.title)}</h3>
-                    <div class="job-card-foot">
-                        <span class="job-card-date">${store.escapeHtml(dateText)}</span>
-                        <span class="job-card-right">${store.escapeHtml(rightMeta.join(" · "))}</span>
-                    </div>
+                    <h3 class="job-card-org-title">${store.escapeHtml(orgDisplay)}</h3>
+                    <p class="job-card-sub">${store.escapeHtml(trackSummary)}</p>
+                    <span class="job-card-date">${store.escapeHtml(dateText)}</span>
                 </a>
             </article>
         `;
@@ -410,8 +423,8 @@
             const evCount = (item.events || []).filter(e => e.startDate).length;
             row.innerHTML = `
                 <div class="basket-item-info">
-                    <strong>${store.escapeHtml(item.organizationName)} · ${store.escapeHtml(item.title)}</strong>
-                    <span>일정 ${evCount}개</span>
+                    <strong>${store.escapeHtml(store.cleanOrgName(item.organizationName))} · ${store.escapeHtml(store.extractCycleBadge(item))}</strong>
+                    <span>전형 일정 ${evCount}개</span>
                 </div>
                 <button class="btn btn-ghost btn-sm" type="button" data-remove-basket="${item.id}">빼기</button>
             `;
@@ -476,21 +489,41 @@
         store.showToast(added ? "내 일정함에 담았습니다." : "일정함에서 뺐습니다.");
     });
 
-    els.headerGoogleBtn.addEventListener("click", async () => {
-        if (cal.isConnected()) {
-            if (!window.confirm("Google 연결을 해제할까요?")) return;
-            await cal.disconnectGoogle();
-            updateGoogleHeaderUi();
-            store.showToast("Google 연결을 해제했습니다.");
-            return;
-        }
+    function openGoogleDialog() {
+        updateGoogleHeaderUi();
+        els.googleDialogFeedback.textContent = "";
+        els.googleDialogFeedback.className = "action-feedback";
+        els.googleDialog.showModal();
+    }
+
+    els.headerGoogleBtn.addEventListener("click", openGoogleDialog);
+    document.querySelector("#google-dialog-close").addEventListener("click", () => els.googleDialog.close());
+    els.googleDialog.addEventListener("click", event => {
+        if (event.target === els.googleDialog) els.googleDialog.close();
+    });
+
+    els.googleDialogConnect.addEventListener("click", async () => {
+        els.googleDialogConnect.disabled = true;
+        els.googleDialogFeedback.className = "action-feedback is-info";
+        els.googleDialogFeedback.textContent = "Google 계정을 연결하는 중...";
         try {
             await cal.connectGoogle();
             updateGoogleHeaderUi();
+            els.googleDialog.close();
             store.showToast("Google 캘린더가 연결되었습니다.");
         } catch (error) {
-            store.showToast(error.message);
+            els.googleDialogFeedback.className = "action-feedback is-error";
+            els.googleDialogFeedback.textContent = error.message;
+        } finally {
+            els.googleDialogConnect.disabled = false;
         }
+    });
+
+    els.googleDialogDisconnect.addEventListener("click", async () => {
+        await cal.disconnectGoogle();
+        updateGoogleHeaderUi();
+        els.googleDialog.close();
+        store.showToast("Google 연결을 해제했습니다.");
     });
 
     // Basket modal
@@ -523,7 +556,7 @@
                 includeAlarm: true
             });
             els.basketFeedback.className = "action-feedback";
-            els.basketFeedback.textContent = `${bundles.length}개 공고, ${count}건의 일정을 .ics로 저장했습니다.`;
+            els.basketFeedback.textContent = `${bundles.length}개 공고, ${count}건의 일정을 캘린더 파일로 저장했어요. 파일을 열면 바로 추가돼요.`;
         } catch (error) {
             els.basketFeedback.className = "action-feedback is-error";
             els.basketFeedback.textContent = error.message;

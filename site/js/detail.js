@@ -26,13 +26,22 @@
         includeAlarm: document.querySelector("#include-alarm"),
         googleRegisterBtn: document.querySelector("#google-register-btn"),
         googleRegisterLabel: document.querySelector("#google-register-label"),
+        gcalStatusPill: document.querySelector("#gcal-status-pill"),
         downloadIcsBtn: document.querySelector("#download-ics-btn"),
         calendarFeedback: document.querySelector("#calendar-feedback"),
         googleConnectedTools: document.querySelector("#google-connected-tools"),
         googleDeleteBtn: document.querySelector("#google-delete-btn"),
         googleDisconnectBtn: document.querySelector("#google-disconnect-btn"),
         headerGoogleBtn: document.querySelector("#header-google-btn"),
-        headerGoogleLabel: document.querySelector("#header-google-label")
+        headerGoogleLabel: document.querySelector("#header-google-label"),
+        // Google modal
+        googleDialog: document.querySelector("#google-dialog"),
+        googleDialogBadge: document.querySelector("#google-dialog-badge"),
+        googleDialogTitle: document.querySelector("#google-dialog-title"),
+        googleDialogDesc: document.querySelector("#google-dialog-desc"),
+        googleDialogFeedback: document.querySelector("#google-dialog-feedback"),
+        googleDialogConnect: document.querySelector("#google-dialog-connect"),
+        googleDialogDisconnect: document.querySelector("#google-dialog-disconnect")
     };
 
     let posting = null;
@@ -51,9 +60,23 @@
         els.headerGoogleBtn.classList.toggle("is-connected", connected);
         els.headerGoogleLabel.textContent = connected ? "연결됨" : "Google 연결";
         els.googleConnectedTools.hidden = !connected;
+        if (els.gcalStatusPill) {
+            els.gcalStatusPill.textContent = connected ? "연결됨" : "미연결";
+            els.gcalStatusPill.classList.toggle("is-connected", connected);
+        }
         els.googleRegisterLabel.textContent = connected
-            ? "Google 캘린더에 등록"
-            : "Google 연결 후 등록";
+            ? "Google 캘린더에 바로 등록"
+            : "Google 연결 후 바로 등록";
+        if (els.googleDialogBadge) {
+            els.googleDialogBadge.textContent = connected ? "연결됨" : "미연결";
+            els.googleDialogBadge.classList.toggle("is-connected", connected);
+            els.googleDialogTitle.textContent = connected ? "Google 캘린더 연결됨" : "Google 캘린더 연결";
+            els.googleDialogDesc.textContent = connected
+                ? "이제 선택한 전형 일정을 한 번에 내 캘린더에 등록할 수 있어요."
+                : "서류·필기·면접 일정을 클릭 한 번으로 내 캘린더에 바로 담아드려요.";
+            els.googleDialogConnect.hidden = connected;
+            els.googleDialogDisconnect.hidden = !connected;
+        }
     }
 
     function getSelectedEvents() {
@@ -74,7 +97,7 @@
             return;
         }
 
-        els.selectedEventSummary.textContent = `${selected.length}개 전형 선택 · 캘린더 ${expanded}건`;
+        els.selectedEventSummary.innerHTML = `선택한 <strong>${selected.length}개 전형</strong> · 총 <strong>${expanded}건</strong> 등록`;
         const disabled = selected.length === 0;
         els.googleRegisterBtn.disabled = disabled;
         els.downloadIcsBtn.disabled = disabled;
@@ -315,8 +338,8 @@
                 `${posting.organizationName}_채용일정.ics`,
                 { rangeMode, includeAlarm: els.includeAlarm.checked }
             );
-            setFeedback(`${count}건의 일정을 .ics로 저장했습니다.`, "success");
-            store.showToast(".ics 캘린더 파일이 다운로드되었습니다.");
+            setFeedback(`${count}건의 일정을 캘린더 파일로 저장했어요. 파일을 열면 바로 추가돼요.`, "success");
+            store.showToast("캘린더 파일이 저장되었습니다.");
         } catch (error) {
             setFeedback(error.message, "error");
         }
@@ -357,26 +380,50 @@
     });
 
     async function handleDisconnect() {
-        if (!window.confirm("Google 연결을 해제할까요?")) return;
         await cal.disconnectGoogle();
         updateGoogleUi();
         setFeedback("Google 연결을 해제했습니다.", "info");
+        store.showToast("Google 연결을 해제했습니다.");
     }
 
-    els.googleDisconnectBtn.addEventListener("click", handleDisconnect);
-    els.headerGoogleBtn.addEventListener("click", async () => {
-        if (cal.isConnected()) {
-            await handleDisconnect();
-            return;
-        }
+    els.googleDisconnectBtn.addEventListener("click", () => {
+        if (!window.confirm("Google 연결을 해제할까요?")) return;
+        handleDisconnect();
+    });
+
+    function openGoogleDialog() {
+        updateGoogleUi();
+        els.googleDialogFeedback.textContent = "";
+        els.googleDialogFeedback.className = "action-feedback";
+        els.googleDialog.showModal();
+    }
+
+    els.headerGoogleBtn.addEventListener("click", openGoogleDialog);
+    document.querySelector("#google-dialog-close").addEventListener("click", () => els.googleDialog.close());
+    els.googleDialog.addEventListener("click", event => {
+        if (event.target === els.googleDialog) els.googleDialog.close();
+    });
+
+    els.googleDialogConnect.addEventListener("click", async () => {
+        els.googleDialogConnect.disabled = true;
+        els.googleDialogFeedback.className = "action-feedback is-info";
+        els.googleDialogFeedback.textContent = "Google 계정을 연결하는 중...";
         try {
             await cal.connectGoogle();
             updateGoogleUi();
+            els.googleDialog.close();
             store.showToast("Google 캘린더가 연결되었습니다.");
         } catch (error) {
-            setFeedback(error.message, "error");
-            store.showToast(error.message);
+            els.googleDialogFeedback.className = "action-feedback is-error";
+            els.googleDialogFeedback.textContent = error.message;
+        } finally {
+            els.googleDialogConnect.disabled = false;
         }
+    });
+
+    els.googleDialogDisconnect.addEventListener("click", async () => {
+        await handleDisconnect();
+        els.googleDialog.close();
     });
 
     async function init() {
