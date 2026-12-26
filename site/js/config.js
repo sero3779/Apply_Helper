@@ -11,7 +11,7 @@
  *    (예: "https://script.google.com/macros/s/AKfycb.../exec")
  */
 window.APPLY_HELPER_CONFIG = {
-    googleClientId: "",
+    googleClientId: "617400842197-hqpd6j6a2ggsg8nc52iq35se7se940ee.apps.googleusercontent.com",
     googleScope: "https://www.googleapis.com/auth/calendar.events.owned",
     reportWebhookUrl: ""
 };
