@@ -4,13 +4,11 @@
 
 ---
 
-## 1. GitHub 저장소 반영 및 GitHub Pages 활성화 (2분)
+## 1. GitHub Pages 배포 상태 & 커스텀 도메인 연결
 
-1. 변경된 코드를 `sero3779/Apply_Helper`의 `main` 브랜치에 push 합니다.
-2. GitHub 저장소 **Settings → Pages → Build and deployment**:
-   - **Source**를 **`GitHub Actions`**로 선택합니다.
-   - `.github/workflows/deploy-pages.yml`이 자동으로 `site/` 폴더를 배포합니다.
-3. Custom domain에 `apply-helper.online`이 자동 반영됩니다 (`site/CNAME` 포함).
+- GitHub Pages(**GitHub Actions** 방식)가 이미 활성화되어 있어 `main` 브랜치에 push 되면 `site/` 폴더가 자동으로 배포됩니다.
+- 기본 배포 주소: `https://sero3779.github.io/Apply_Helper/`
+- 아래 **2번(Cloudflare DNS 전환)**을 마친 뒤, GitHub 저장소 **Settings → Pages → Custom domain**에 `apply-helper.online`을 입력하고 **Save** → **Enforce HTTPS**를 체크하면 전환이 완료됩니다.
 
 ---
 
