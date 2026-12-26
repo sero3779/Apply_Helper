@@ -1,0 +1,219 @@
+{
+  "id": 32,
+  "organizationId": 199,
+  "organizationName": "한국남동발전(주)",
+  "orgType": "PUBLIC",
+  "title": "2027년 신입사원(대졸수준) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://www.koenergy.kr/kosep/fr/ov/jo/ovjo01/main.do?menuCd=FN030601",
+  "applicationUrl": "https://koenergy.saramin.co.kr",
+  "linkUrl": "https://koenergy.saramin.co.kr",
+  "publishedDate": "2026-12-22",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY",
+    "REGIONAL"
+  ],
+  "workRegions": [
+    "경남",
+    "인천",
+    "경기",
+    "강원",
+    "전남"
+  ],
+  "summary": "2027년 대졸수준 신입사원 109명 정규직 공개채용 (일반·보훈·장애·지역인재)",
+  "totalRecruitmentCount": 109,
+  "jobFamilyCodes": [
+    "ELECTRICAL_ELECTRONICS",
+    "MECHANICAL_MANUFACTURING",
+    "BUSINESS_STRATEGY",
+    "CONSTRUCTION_CIVIL",
+    "IT_DEVELOPMENT",
+    "CHEMICAL_BIO"
+  ],
+  "jobRoles": [
+    {
+      "id": 7,
+      "name": "전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 45
+    },
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 39
+    },
+    {
+      "id": 2,
+      "name": "사무",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 10
+    },
+    {
+      "id": 5,
+      "name": "토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 9,
+      "name": "건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 1,
+      "name": "ICT",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 8,
+      "name": "화학",
+      "jobFamilyCode": "CHEMICAL_BIO",
+      "jobFamilyName": "화학·바이오·제약",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 199,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-29",
+      "startTime": null,
+      "endDate": "2027-01-06",
+      "endTime": "10:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 200,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 201,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-02-13",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 202,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-02-26",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 203,
+      "eventType": "OTHER",
+      "stageName": "자기소개서 및 증빙서류 제출마감",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-03-02",
+      "startTime": null,
+      "endDate": null,
+      "endTime": "10:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 204,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-03-15",
+      "startTime": null,
+      "endDate": "2027-03-19",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 205,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "합격예정자 발표",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-03-31",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 206,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 8,
+      "startDate": "2027-05-10",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 207,
+      "eventType": "ONBOARDING",
+      "stageName": "입사 예정",
+      "stageNumber": null,
+      "displayOrder": 9,
+      "startDate": "2027-05-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 32364000,
+    "fixedAllowance": 13072000,
+    "performanceAllowance": 804000,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 45436000,
+    "totalStartingSalary": 46240000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

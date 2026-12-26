@@ -1,0 +1,227 @@
+{
+  "id": 34,
+  "organizationId": 351,
+  "organizationName": "한전원자력연료주식회사",
+  "orgType": "PUBLIC",
+  "title": "2026년도 하반기 신입직원 채용 공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://knfc.scout.co.kr",
+  "applicationUrl": "https://knfc.scout.co.kr",
+  "linkUrl": "https://knfc.scout.co.kr",
+  "publishedDate": "2026-12-02",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "INTERN_CONVERSION"
+  ],
+  "careerLevels": [
+    "ENTRY",
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY"
+  ],
+  "workRegions": [
+    "대전",
+    "충남"
+  ],
+  "summary": "2026년 하반기 채용형 인턴 및 신입·연구직 총 82명 공개채용 (정규직 전환 대상)",
+  "totalRecruitmentCount": 82,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY",
+    "MECHANICAL_MANUFACTURING",
+    "RESEARCH_RND",
+    "ELECTRICAL_ELECTRONICS",
+    "IT_DEVELOPMENT",
+    "CHEMICAL_BIO"
+  ],
+  "jobRoles": [
+    {
+      "id": 2,
+      "name": "사무",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 16
+    },
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 14
+    },
+    {
+      "id": 145,
+      "name": "생산기술(기계)",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 12
+    },
+    {
+      "id": 147,
+      "name": "연구(열수력)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 9
+    },
+    {
+      "id": 146,
+      "name": "연구(원자로물리)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 9
+    },
+    {
+      "id": 149,
+      "name": "연구(기계설계)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 148,
+      "name": "원자력",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 7
+    },
+    {
+      "id": 150,
+      "name": "연구(원자력·경력)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 7,
+      "name": "전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 84,
+      "name": "전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 151,
+      "name": "연구(전산)",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 80,
+      "name": "화공",
+      "jobFamilyCode": "CHEMICAL_BIO",
+      "jobFamilyName": "화학·바이오·제약",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 212,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-02",
+      "startTime": null,
+      "endDate": "2026-12-17",
+      "endTime": "11:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 213,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-08",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 214,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기시험",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-16",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 215,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-29",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 216,
+      "eventType": "INTERVIEW",
+      "stageName": "면접시험",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-02-16",
+      "startTime": null,
+      "endDate": "2027-02-19",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 217,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-03-12",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 218,
+      "eventType": "ONBOARDING",
+      "stageName": "입사예정일",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-03-30",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 39639000,
+    "fixedAllowance": 690000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 300000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 40329000,
+    "totalStartingSalary": 40629000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

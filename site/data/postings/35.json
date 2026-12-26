@@ -1,0 +1,154 @@
+{
+  "id": 35,
+  "organizationId": 12,
+  "organizationName": "(주)강원랜드",
+  "orgType": "PUBLIC",
+  "title": "2026년 2차 신입직 채용 공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://kangwonland.high1.com/kangwonland/index.do",
+  "applicationUrl": "https://kangwonland.high1.com/kangwonland/index.do",
+  "linkUrl": "https://kangwonland.high1.com/kangwonland/index.do",
+  "publishedDate": "2026-12-08",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "INTERN_CONVERSION",
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "ANY",
+    "HIGH_SCHOOL"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "REGIONAL",
+    "VETERAN"
+  ],
+  "workRegions": [
+    "강원"
+  ],
+  "summary": "2026년 2차(하반기) 신입직원 50명 공개채용 (채용연계형 인턴 후 정규직 전환)",
+  "totalRecruitmentCount": 50,
+  "jobFamilyCodes": [
+    "OTHER",
+    "LAW_ADMIN",
+    "MECHANICAL_MANUFACTURING",
+    "FINANCE_ACCOUNTING"
+  ],
+  "jobRoles": [
+    {
+      "id": 152,
+      "name": "카지노딜러",
+      "jobFamilyCode": "OTHER",
+      "jobFamilyName": "기타",
+      "recruitmentCount": 34
+    },
+    {
+      "id": 153,
+      "name": "사무행정",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 154,
+      "name": "식음",
+      "jobFamilyCode": "OTHER",
+      "jobFamilyName": "기타",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 155,
+      "name": "조리",
+      "jobFamilyCode": "OTHER",
+      "jobFamilyName": "기타",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 6,
+      "name": "기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 157,
+      "name": "기록물관리",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 156,
+      "name": "재무회계",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 219,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-08",
+      "startTime": null,
+      "endDate": "2026-12-23",
+      "endTime": "16:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 220,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-09",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 221,
+      "eventType": "INTERVIEW",
+      "stageName": "온라인·대면 면접전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": null,
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "추후 안내"
+    },
+    {
+      "id": 222,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-02-05",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 30070000,
+    "fixedAllowance": 2557000,
+    "performanceAllowance": 2374000,
+    "welfareBenefit": 1298000,
+    "performanceBonus": 5011000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 32627000,
+    "totalStartingSalary": 41310000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

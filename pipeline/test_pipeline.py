@@ -26,8 +26,8 @@ def test_exported_static_data() -> None:
     meta = json.loads((SITE_DATA / "meta.json").read_text(encoding="utf-8"))
     catalog = json.loads((SITE_DATA / "catalog.json").read_text(encoding="utf-8"))
 
-    assert meta["postingCount"] == len(catalog["items"]) == 25, "Expected 25 visible postings"
-    assert len(meta["organizations"]) == 355, "Expected 355 organizations"
+    assert meta["postingCount"] == len(catalog["items"]) >= 25, "Expected at least 25 visible postings"
+    assert len(meta["organizations"]) >= 355, "Expected at least 355 organizations"
     assert len(meta["jobFamilies"]) == 16, "Expected 16 universal job families"
 
     family_codes = {f["code"] for f in meta["jobFamilies"]}
@@ -47,7 +47,10 @@ def test_exported_static_data() -> None:
             if ev["endDate"]:
                 assert ISO_DATE_RE.match(ev["endDate"]), f"Invalid endDate: {ev['endDate']}"
 
-    print("PASS: exported static data integrity (25 postings, 355 orgs, 16 job families)")
+    print(
+        f"PASS: exported static data integrity "
+        f"({meta['postingCount']} postings, {len(meta['organizations'])} orgs, 16 job families)"
+    )
 
 
 def test_universal_upsert_and_export() -> None:

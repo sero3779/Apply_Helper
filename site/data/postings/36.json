@@ -1,0 +1,245 @@
+{
+  "id": 36,
+  "organizationId": 212,
+  "organizationName": "한국동서발전(주)",
+  "orgType": "PUBLIC",
+  "title": "2027년도 상반기 신입직원 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://www.ewp.co.kr/kor/subpage/content.html?pc=SP5RQGKR3BAUE4W1XB8Q9IE8WF9WA4U",
+  "applicationUrl": "https://www.ewp.co.kr/kor/subpage/content.html?pc=SP5RQGKR3BAUE4W1XB8Q9IE8WF9WA4U",
+  "linkUrl": "https://www.ewp.co.kr/kor/subpage/content.html?pc=SP5RQGKR3BAUE4W1XB8Q9IE8WF9WA4U",
+  "publishedDate": "2026-11-17",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR",
+    "HIGH_SCHOOL"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "REGIONAL"
+  ],
+  "workRegions": [
+    "울산",
+    "충남",
+    "강원",
+    "경기",
+    "충북",
+    "전남",
+    "제주"
+  ],
+  "summary": "2027년 상반기 신입직원 101명 정규직 공개채용 (대졸수준 일반 77·보훈 14, 고졸 10)",
+  "totalRecruitmentCount": 101,
+  "jobFamilyCodes": [
+    "ELECTRICAL_ELECTRONICS",
+    "MECHANICAL_MANUFACTURING",
+    "CHEMICAL_BIO",
+    "BUSINESS_STRATEGY",
+    "LAW_ADMIN",
+    "CONSTRUCTION_CIVIL"
+  ],
+  "jobRoles": [
+    {
+      "id": 158,
+      "name": "발전전기",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 36
+    },
+    {
+      "id": 159,
+      "name": "발전기계",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 33
+    },
+    {
+      "id": 8,
+      "name": "화학",
+      "jobFamilyCode": "CHEMICAL_BIO",
+      "jobFamilyName": "화학·바이오·제약",
+      "recruitmentCount": 13
+    },
+    {
+      "id": 160,
+      "name": "사무상경",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 8
+    },
+    {
+      "id": 161,
+      "name": "사무법정",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 5,
+      "name": "토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 9,
+      "name": "건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 223,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-11-24",
+      "startTime": null,
+      "endDate": "2026-12-01",
+      "endTime": "17:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 224,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-12-11",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 225,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기시험",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-12-19",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 226,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2026-12-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 227,
+      "eventType": "OTHER",
+      "stageName": "자기소개서 제출",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2026-12-24",
+      "startTime": null,
+      "endDate": "2026-12-28",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 228,
+      "eventType": "OTHER",
+      "stageName": "면접대상자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-01-13",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 229,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-01-25",
+      "startTime": null,
+      "endDate": "2027-02-04",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 230,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "면접합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 8,
+      "startDate": "2027-02-12",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 231,
+      "eventType": "OTHER",
+      "stageName": "신체검사 및 신원조회",
+      "stageNumber": null,
+      "displayOrder": 9,
+      "startDate": "2027-02-12",
+      "startTime": null,
+      "endDate": "2027-03-05",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 232,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 10,
+      "startDate": "2027-03-09",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 233,
+      "eventType": "ONBOARDING",
+      "stageName": "입사예정일",
+      "stageNumber": null,
+      "displayOrder": 11,
+      "startDate": "2027-03-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 41895000,
+    "fixedAllowance": 6168000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 48063000,
+    "totalStartingSalary": 48063000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

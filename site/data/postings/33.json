@@ -1,0 +1,136 @@
+{
+  "id": 33,
+  "organizationId": 105,
+  "organizationName": "선박해양플랜트연구소",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 정규직(연구직·기술직·행정직) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://www.kriso.re.kr",
+  "applicationUrl": "https://www.kriso.re.kr",
+  "linkUrl": "https://www.kriso.re.kr",
+  "publishedDate": "2026-12-14",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY",
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "BACHELOR",
+    "MASTER_PHD"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY"
+  ],
+  "workRegions": [
+    "대전",
+    "부산",
+    "울산",
+    "경남",
+    "전남광주"
+  ],
+  "summary": "2026년 하반기 정규직 12명(연구직·기술직·행정직) 공개채용 (동시 공고 무기계약직·체험형 인턴 제외)",
+  "totalRecruitmentCount": 12,
+  "jobFamilyCodes": [
+    "RESEARCH_RND",
+    "LAW_ADMIN",
+    "MECHANICAL_MANUFACTURING"
+  ],
+  "jobRoles": [
+    {
+      "id": 141,
+      "name": "연구직(박사)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 142,
+      "name": "연구직(석사)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 143,
+      "name": "행정직(경력)",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 144,
+      "name": "기술직(학사)",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 208,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-14",
+      "startTime": null,
+      "endDate": "2026-12-28",
+      "endTime": "18:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 209,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기시험",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-30",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 210,
+      "eventType": "INTERVIEW",
+      "stageName": "발표평가 및 면접심사",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": null,
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "추후 안내"
+    },
+    {
+      "id": 211,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": null,
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027년 4월 첫째 주 예정"
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 41369000,
+    "fixedAllowance": 1588000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 700000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 42957000,
+    "totalStartingSalary": 43657000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}
