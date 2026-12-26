@@ -13,5 +13,5 @@
 window.APPLY_HELPER_CONFIG = {
     googleClientId: "617400842197-hqpd6j6a2ggsg8nc52iq35se7se940ee.apps.googleusercontent.com",
     googleScope: "https://www.googleapis.com/auth/calendar.events.owned",
-    reportWebhookUrl: ""
+    reportWebhookUrl: "https://script.google.com/macros/s/AKfycbyPyuCEjY9IQf1ZoHr53fwoZAWzTNGGwnkUHwqfxcbJzVnuGVVLGbKGoRLlSP1VOOTp/exec"
 };
