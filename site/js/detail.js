@@ -13,7 +13,7 @@
         content: document.querySelector("#detail-content"),
         header: document.querySelector("#detail-header"),
         eventList: document.querySelector("#event-list"),
-        toggleAllEvents: document.querySelector("#toggle-all-events"),
+        editEventsBtn: document.querySelector("#edit-events-btn"),
         rolesPanel: document.querySelector("#roles-panel"),
         rolesSub: document.querySelector("#roles-sub"),
         rolesList: document.querySelector("#roles-list"),
@@ -46,6 +46,7 @@
 
     let posting = null;
     let rangeMode = "FULL_RANGE";
+    let isEditingEvents = false;
     const selectedEventIds = new Set();
 
     function setFeedback(message, tone = "success") {
@@ -65,15 +66,15 @@
             els.gcalStatusPill.classList.toggle("is-connected", connected);
         }
         els.googleRegisterLabel.textContent = connected
-            ? "Google 캘린더에 바로 등록"
-            : "Google 연결 후 바로 등록";
+            ? "캘린더에 한 번에 등록"
+            : "Google 캘린더에 등록";
         if (els.googleDialogBadge) {
             els.googleDialogBadge.textContent = connected ? "연결됨" : "미연결";
             els.googleDialogBadge.classList.toggle("is-connected", connected);
             els.googleDialogTitle.textContent = connected ? "Google 캘린더 연결됨" : "Google 캘린더 연결";
             els.googleDialogDesc.textContent = connected
-                ? "이제 선택한 전형 일정을 한 번에 내 캘린더에 등록할 수 있어요."
-                : "서류·필기·면접 일정을 클릭 한 번으로 내 캘린더에 바로 담아드려요.";
+                ? "선택한 전형 일정을 한 번에 내 캘린더에 등록할 수 있습니다."
+                : "채용 전형 일정을 클릭 한 번으로 내 캘린더에 등록합니다.";
             els.googleDialogConnect.hidden = connected;
             els.googleDialogDisconnect.hidden = !connected;
         }
@@ -90,18 +91,19 @@
         const expanded = cal.expandCalendarEntries(posting, selected, rangeMode).length;
 
         if (dated.length === 0) {
-            els.selectedEventSummary.textContent = "확정된 날짜 일정이 없습니다.";
+            els.selectedEventSummary.textContent = "확정 일정 없음";
             els.googleRegisterBtn.disabled = true;
             els.downloadIcsBtn.disabled = true;
-            els.toggleAllEvents.hidden = true;
+            els.editEventsBtn.hidden = true;
             return;
         }
 
-        els.selectedEventSummary.innerHTML = `선택한 <strong>${selected.length}개 전형</strong> · 총 <strong>${expanded}건</strong> 등록`;
+        const alarmText = els.includeAlarm.checked ? "하루 전 알림" : "알림 없음";
+        els.selectedEventSummary.textContent = `${expanded}건 등록 · ${alarmText}`;
         const disabled = selected.length === 0;
         els.googleRegisterBtn.disabled = disabled;
         els.downloadIcsBtn.disabled = disabled;
-        els.toggleAllEvents.textContent = selected.length === dated.length ? "전체 해제" : "전체 선택";
+        els.editEventsBtn.textContent = isEditingEvents ? "완료" : "일정 선택";
     }
 
     function renderHeader() {
@@ -110,32 +112,19 @@
             applicationStartDate: appEvent && appEvent.startDate,
             applicationEndDate: appEvent && (appEvent.endDate || appEvent.startDate)
         });
-        const saved = store.isInBasket(posting.id);
         const safeLink = store.safeHttpUrl(posting.linkUrl);
+        const orgDisplay = store.cleanOrgName(posting.organizationName);
 
         els.header.innerHTML = `
             <div class="detail-top-meta">
-                <span class="org-name">${store.escapeHtml(posting.organizationName)}</span>
+                <span class="org-name">${store.escapeHtml(orgDisplay)}</span>
                 <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
             </div>
             <h1>${store.escapeHtml(posting.title)}</h1>
-            <div class="detail-top-actions">
-                ${safeLink ? `<a class="btn btn-secondary btn-sm" href="${store.escapeHtml(safeLink)}" target="_blank" rel="noopener noreferrer">공고 원문 ↗</a>` : ""}
-                <button id="detail-bookmark-btn" class="btn btn-subtle btn-sm" type="button" aria-pressed="${saved}">
-                    ${saved ? "일정함에 담김 ★" : "일정함에 담기"}
-                </button>
-            </div>
+            ${safeLink ? `<a class="source-link" href="${store.escapeHtml(safeLink)}" target="_blank" rel="noopener noreferrer">채용 공고 원문 보기 ↗</a>` : ""}
         `;
 
-        document.title = `${posting.organizationName} · ${posting.title} | Apply Helper`;
-
-        document.querySelector("#detail-bookmark-btn").addEventListener("click", event => {
-            const btn = event.currentTarget;
-            const added = store.toggleBasket(posting.id);
-            btn.setAttribute("aria-pressed", String(added));
-            btn.textContent = added ? "일정함에 담김 ★" : "일정함에 담기";
-            store.showToast(added ? "내 일정함에 담았습니다." : "일정함에서 뺐습니다.");
-        });
+        document.title = `${orgDisplay} · Apply Helper`;
     }
 
     function formatTime(t) {
@@ -162,34 +151,41 @@
             return;
         }
 
-        events.forEach(ev => {
-            if (ev.startDate) selectedEventIds.add(ev.id);
-        });
+        els.eventList.classList.toggle("is-editing", isEditingEvents);
 
         els.eventList.replaceChildren(...events.map(ev => {
             const li = document.createElement("li");
             const hasDate = Boolean(ev.startDate);
-            li.className = `timeline-row${hasDate ? "" : " is-undated"}`;
+            const checked = hasDate && selectedEventIds.has(ev.id);
+            li.className = `timeline-row${hasDate ? "" : " is-undated"}${!checked && hasDate ? " is-excluded" : ""}`;
 
-            const quickUrl = hasDate ? cal.buildGoogleTemplateUrl(posting, ev) : null;
             const title = ev.stageName || cal.shortEventName(ev);
 
-            li.innerHTML = `
-                <input class="timeline-check" type="checkbox" data-event-id="${ev.id}" ${hasDate ? "checked" : "disabled"}
-                       aria-label="${store.escapeHtml(title)} 선택">
-                <div class="timeline-info">
-                    <span class="timeline-stage">${store.escapeHtml(title)}</span>
-                    <span class="timeline-date">${formatEventPeriod(ev)}</span>
-                </div>
-                ${quickUrl ? `<a class="timeline-google-link" href="${store.escapeHtml(quickUrl)}" target="_blank" rel="noopener noreferrer">구글 추가</a>` : ""}
-            `;
-
-            const cb = li.querySelector(".timeline-check");
-            cb.addEventListener("change", () => {
-                if (cb.checked) selectedEventIds.add(ev.id);
-                else selectedEventIds.delete(ev.id);
-                updateSelectionSummary();
-            });
+            if (isEditingEvents) {
+                li.innerHTML = `
+                    <input class="timeline-check" type="checkbox" data-event-id="${ev.id}" ${checked ? "checked" : ""} ${hasDate ? "" : "disabled"}
+                           aria-label="${store.escapeHtml(title)} 선택">
+                    <div class="timeline-info">
+                        <span class="timeline-stage">${store.escapeHtml(title)}</span>
+                        <span class="timeline-date">${formatEventPeriod(ev)}</span>
+                    </div>
+                `;
+                const cb = li.querySelector(".timeline-check");
+                cb.addEventListener("change", () => {
+                    if (cb.checked) selectedEventIds.add(ev.id);
+                    else selectedEventIds.delete(ev.id);
+                    li.classList.toggle("is-excluded", !cb.checked);
+                    updateSelectionSummary();
+                });
+            } else {
+                li.innerHTML = `
+                    <span class="timeline-dot${checked ? " is-active" : ""}" aria-hidden="true"></span>
+                    <div class="timeline-info">
+                        <span class="timeline-stage">${store.escapeHtml(title)}</span>
+                        <span class="timeline-date">${formatEventPeriod(ev)}</span>
+                    </div>
+                `;
+            }
             return li;
         }));
 
@@ -236,11 +232,11 @@
         els.salaryContent.innerHTML = `
             <div class="salary-headline">
                 <strong>${store.escapeHtml(store.formatManwon(s.realStartingSalary) || "—")}</strong>
-                <span>실질 초봉 (기본+고정)</span>
+                <span>실질 초봉</span>
             </div>
-            <p class="salary-total-line">성과급 포함 전체 합계 ${store.escapeHtml(store.formatManwon(s.totalStartingSalary) || "—")}</p>
+            <p class="salary-total-line">성과급 포함 ${store.escapeHtml(store.formatManwon(s.totalStartingSalary) || "—")}</p>
             <details class="salary-details">
-                <summary>세부 항목 보기</summary>
+                <summary>세부 항목</summary>
                 <dl class="salary-list">
                     ${rows.map(([label, val]) => `
                         <div class="salary-row">
@@ -308,17 +304,9 @@
 
     /* ---------------- Event Listeners ---------------- */
 
-    els.toggleAllEvents.addEventListener("click", () => {
-        const dated = (posting.recruitmentEvents || []).filter(e => e.startDate);
-        const selectAll = selectedEventIds.size < dated.length;
-        dated.forEach(e => {
-            if (selectAll) selectedEventIds.add(e.id);
-            else selectedEventIds.delete(e.id);
-        });
-        els.eventList.querySelectorAll(".timeline-check:not(:disabled)").forEach(cb => {
-            cb.checked = selectAll;
-        });
-        updateSelectionSummary();
+    els.editEventsBtn.addEventListener("click", () => {
+        isEditingEvents = !isEditingEvents;
+        renderEvents();
     });
 
     document.querySelectorAll("[data-range-mode]").forEach(btn => {
@@ -331,6 +319,8 @@
         });
     });
 
+    els.includeAlarm.addEventListener("change", updateSelectionSummary);
+
     els.downloadIcsBtn.addEventListener("click", () => {
         try {
             const count = cal.downloadIcs(
@@ -338,7 +328,7 @@
                 `${posting.organizationName}_채용일정.ics`,
                 { rangeMode, includeAlarm: els.includeAlarm.checked }
             );
-            setFeedback(`${count}건의 일정을 캘린더 파일로 저장했어요. 파일을 열면 바로 추가돼요.`, "success");
+            setFeedback(`${count}건 저장 완료 · 파일을 열면 캘린더에 바로 추가됩니다.`, "success");
             store.showToast("캘린더 파일이 저장되었습니다.");
         } catch (error) {
             setFeedback(error.message, "error");
@@ -437,6 +427,9 @@
 
         try {
             posting = await store.getPosting(postingId);
+            (posting.recruitmentEvents || []).forEach(ev => {
+                if (ev.startDate) selectedEventIds.add(ev.id);
+            });
             renderHeader();
             renderEvents();
             renderRoles();

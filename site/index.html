@@ -3,9 +3,9 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="서류 마감부터 필기·면접·발표까지 채용 전형 일정을 클릭 한 번으로 캘린더에 등록하는 Apply Helper">
+    <meta name="description" content="공기업 공채 일정을 한눈에 보고 클릭 한 번으로 캘린더에 등록하는 Apply Helper">
     <meta name="theme-color" content="#ffffff">
-    <title>Apply Helper · 채용 일정 원클릭 캘린더</title>
+    <title>Apply Helper · 공기업 공채 일정</title>
     <link rel="icon" href="./assets/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon-16.png">
@@ -21,10 +21,6 @@
             <span class="brand-name">Apply Helper</span>
         </a>
         <div class="header-actions">
-            <button id="open-basket-btn" class="header-text-btn" type="button">
-                내 일정함
-                <span id="basket-count" class="count-pill" data-empty="true">0</span>
-            </button>
             <button id="open-report-btn" class="header-text-btn" type="button">공고 제보</button>
             <button id="header-google-btn" class="btn btn-secondary btn-sm" type="button">
                 <span class="status-dot" aria-hidden="true"></span>
@@ -36,68 +32,31 @@
 
 <main class="page-main">
     <section class="page-head">
-        <h1>공기업 공채 일정</h1>
-        <p>기업을 눌러 일정을 캘린더에 바로 담으세요.</p>
+        <h1>공기업 공채</h1>
     </section>
 
-    <section class="search-section" aria-label="공고 검색 및 필터">
-        <div class="search-row">
-            <div class="search-box">
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                    <circle cx="9" cy="9" r="6"></circle>
-                    <path d="M13.5 13.5L17.5 17.5" stroke-linecap="round"></path>
-                </svg>
-                <input id="keyword-input" class="search-input" type="search"
-                       placeholder="기업명 · 직무 검색" autocomplete="off">
-                <button id="keyword-clear" class="search-clear" type="button" aria-label="검색어 지우기" hidden>×</button>
-            </div>
-
-            <button id="filter-toggle-btn" class="filter-toggle-btn" type="button" aria-expanded="false" aria-controls="filter-drawer">
-                <span>필터</span>
-                <span id="active-filter-count" class="count-pill" data-empty="true">0</span>
-            </button>
-
-            <button id="recruiting-btn" class="open-pill-btn" type="button" aria-pressed="false">접수 중만</button>
+    <section class="control-bar" aria-label="공고 검색">
+        <div class="search-box">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="9" cy="9" r="6"></circle>
+                <path d="M13.5 13.5L17.5 17.5" stroke-linecap="round"></path>
+            </svg>
+            <input id="keyword-input" class="search-input" type="search"
+                   placeholder="기업명이나 직무로 검색" autocomplete="off">
+            <button id="keyword-clear" class="search-clear" type="button" aria-label="검색어 지우기" hidden>×</button>
         </div>
 
-        <div id="quick-family-chips" class="quick-chips" role="group" aria-label="빠른 직군 선택"></div>
-
-        <div id="filter-drawer" class="filter-drawer" hidden>
-            <div class="drawer-row">
-                <span class="drawer-label">기업·기관</span>
-                <select id="org-select" class="drawer-select" aria-label="기업 또는 기관 선택">
-                    <option value="">전체 기업·기관</option>
-                </select>
-            </div>
-            <div class="drawer-row">
-                <span class="drawer-label">기업 유형</span>
-                <div id="org-type-chips" class="drawer-chips" role="group" aria-label="기업 유형"></div>
-            </div>
-            <div class="drawer-row">
-                <span class="drawer-label">채용 구분</span>
-                <div id="track-chips" class="drawer-chips" role="group" aria-label="채용 구분"></div>
-            </div>
-            <div class="drawer-row">
-                <span class="drawer-label">전체 직군</span>
-                <div id="all-family-chips" class="drawer-chips" role="group" aria-label="전체 직군"></div>
-            </div>
+        <div class="segmented status-segmented" role="group" aria-label="접수 상태">
+            <button type="button" class="segmented-btn" data-status-filter="ALL" aria-pressed="true">전체</button>
+            <button type="button" class="segmented-btn" data-status-filter="ACTIVE" aria-pressed="false">접수 · 예정</button>
         </div>
     </section>
 
     <section aria-labelledby="results-title">
-        <div class="list-toolbar">
-            <div class="list-count">
-                <h2 id="results-title" class="sr-only">채용 공고 목록</h2>
-                <span id="result-summary" aria-live="polite">불러오는 중...</span>
-                <button id="reset-filters-btn" class="reset-link" type="button" hidden>초기화</button>
-            </div>
-            <label for="sort-select" class="sr-only">정렬</label>
-            <select id="sort-select" class="sort-select">
-                <option value="LATEST">최신순</option>
-                <option value="DEADLINE">마감 임박순</option>
-                <option value="RECRUITMENT_COUNT">채용 인원순</option>
-                <option value="REAL_STARTING_SALARY">초봉순</option>
-            </select>
+        <div class="list-meta-row">
+            <h2 id="results-title" class="sr-only">채용 공고 목록</h2>
+            <span id="result-summary" class="result-count" aria-live="polite">불러오는 중...</span>
+            <button id="reset-filters-btn" class="reset-link" type="button" hidden>전체 보기</button>
         </div>
 
         <div id="job-list" class="job-list" aria-live="polite">
@@ -121,23 +80,8 @@
             <span class="gcal-icon-31 is-lg" aria-hidden="true"><span>31</span></span>
             <span id="google-dialog-badge" class="gcal-status-pill">미연결</span>
             <h2 id="google-dialog-title">Google 캘린더 연결</h2>
-            <p id="google-dialog-desc">서류·필기·면접 일정을 클릭 한 번으로 내 캘린더에 바로 담아드려요.</p>
+            <p id="google-dialog-desc">채용 전형 일정을 클릭 한 번으로 내 캘린더에 등록합니다.</p>
         </div>
-
-        <ul class="gcal-perks">
-            <li>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span>선택한 전형 일정만 내 기본 캘린더에 등록</span>
-            </li>
-            <li>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span>하루 전(D-1) 자동 알림 · 중복 등록 방지</span>
-            </li>
-            <li>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span>등록한 일정은 언제든 한 번에 삭제 가능</span>
-            </li>
-        </ul>
 
         <p id="google-dialog-feedback" class="action-feedback" role="status" aria-live="polite"></p>
 
@@ -149,10 +93,10 @@
                     <path fill="#FBBC05" d="M5.27 14.26A7.21 7.21 0 0 1 4.9 12c0-.79.14-1.55.37-2.26V6.63H1.26A12 12 0 0 0 0 12c0 1.94.46 3.77 1.26 5.37l4.01-3.11z"/>
                     <path fill="#EA4335" d="M12 4.78c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.26 6.63l4.01 3.11c.95-2.85 3.6-4.96 6.73-4.96z"/>
                 </svg>
-                <span>Google 계정으로 연결하기</span>
+                <span>Google 계정으로 연결</span>
             </button>
             <button id="google-dialog-disconnect" class="btn btn-danger-ghost btn-block" type="button" hidden>
-                Google 연결 해제
+                연결 해제
             </button>
         </div>
     </div>
@@ -164,7 +108,7 @@
         <div class="modal-head">
             <div>
                 <h2 id="report-dialog-title">채용공고 제보</h2>
-                <p>찾으시는 공고 링크를 남겨주시면 확인 후 반영해 드립니다.</p>
+                <p>빠진 공고 링크를 남겨주시면 확인 후 반영합니다.</p>
             </div>
             <button id="report-close" class="icon-close" type="button" aria-label="닫기">×</button>
         </div>
@@ -176,15 +120,9 @@
         </div>
 
         <div class="form-field">
-            <label for="report-org">기업·기관명 (선택)</label>
+            <label for="report-org">기업명 (선택)</label>
             <input id="report-org" name="organizationName" type="text" maxlength="120"
-                   placeholder="예: 한국전력공사, 한국남동발전">
-        </div>
-
-        <div class="form-field">
-            <label for="report-note">메모 (선택)</label>
-            <textarea id="report-note" name="note" rows="2" maxlength="500"
-                      placeholder="예: 하반기 신입 공채"></textarea>
+                   placeholder="예: 한국전력공사">
         </div>
 
         <p id="report-status" class="action-feedback" role="status" aria-live="polite"></p>
@@ -194,45 +132,6 @@
             <button id="report-submit" class="btn btn-primary" type="submit">보내기</button>
         </div>
     </form>
-</dialog>
-
-<!-- Saved Basket Dialog -->
-<dialog id="basket-dialog" class="modal-dialog" aria-labelledby="basket-dialog-title">
-    <div class="modal-inner">
-        <div class="modal-head">
-            <div>
-                <h2 id="basket-dialog-title">내 일정함</h2>
-                <p id="basket-summary-text">관심 기업의 일정을 한 번에 캘린더로 보낼 수 있어요.</p>
-            </div>
-            <button id="basket-close" class="icon-close" type="button" aria-label="닫기">×</button>
-        </div>
-
-        <div class="segmented" role="group" aria-label="기간 표시 방식">
-            <button type="button" class="segmented-btn" data-basket-mode="FULL_RANGE" aria-pressed="true">기간 전체</button>
-            <button type="button" class="segmented-btn" data-basket-mode="START_END_ONLY" aria-pressed="false">시작·마감만</button>
-        </div>
-
-        <div id="basket-list" class="basket-list"></div>
-
-        <p id="basket-feedback" class="action-feedback" role="status" aria-live="polite"></p>
-
-        <div class="action-stack">
-            <button id="basket-google-btn" class="btn-gcal-primary btn-block" type="button">
-                <span class="gcal-g-chip" aria-hidden="true">
-                    <svg viewBox="0 0 24 24">
-                        <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.2-2.27H12v4.51h6.47a5.53 5.53 0 0 1-2.4 3.63v3.02h3.88c2.27-2.09 3.54-5.17 3.54-8.89z"/>
-                        <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.95-2.91l-3.88-3.02c-1.08.72-2.46 1.15-4.07 1.15-3.13 0-5.78-2.11-6.73-4.96H1.26v3.11A12 12 0 0 0 12 24z"/>
-                        <path fill="#FBBC05" d="M5.27 14.26A7.21 7.21 0 0 1 4.9 12c0-.79.14-1.55.37-2.26V6.63H1.26A12 12 0 0 0 0 12c0 1.94.46 3.77 1.26 5.37l4.01-3.11z"/>
-                        <path fill="#EA4335" d="M12 4.78c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.26 6.63l4.01 3.11c.95-2.85 3.6-4.96 6.73-4.96z"/>
-                    </svg>
-                </span>
-                <span>Google 캘린더에 한 번에 등록</span>
-            </button>
-            <button id="basket-ics-btn" class="btn btn-secondary btn-block" type="button">애플 · 아웃룩 캘린더에 넣기</button>
-            <p class="gcal-export-hint">iPhone · Mac · Outlook 캘린더 앱에서 바로 열려요</p>
-            <button id="basket-clear-btn" class="btn btn-danger-ghost btn-sm" type="button">비우기</button>
-        </div>
-    </div>
 </dialog>
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>

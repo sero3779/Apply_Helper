@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="채용 전형 일정, 모집 직무, 초봉 및 경쟁률 정보를 확인하고 원클릭으로 캘린더에 등록하세요.">
+    <meta name="description" content="채용 전형 일정, 모집 직무, 초봉 정보를 확인하고 클릭 한 번으로 캘린더에 등록하세요.">
     <meta name="theme-color" content="#ffffff">
     <title>채용 공고 상세 · Apply Helper</title>
     <link rel="icon" href="./assets/favicon.ico" sizes="any">
@@ -21,7 +21,6 @@
             <span class="brand-name">Apply Helper</span>
         </a>
         <div class="header-actions">
-            <a class="header-text-btn" href="./">전체 공고</a>
             <button id="header-google-btn" class="btn btn-secondary btn-sm" type="button">
                 <span class="status-dot" aria-hidden="true"></span>
                 <span id="header-google-label">Google 연결</span>
@@ -31,7 +30,7 @@
 </header>
 
 <main class="page-main">
-    <a class="back-link" href="./">← 목록으로</a>
+    <a class="back-link" href="./">← 목록</a>
 
     <div id="detail-loading" class="skeleton-row" style="height: 200px;"></div>
     <div id="detail-error" class="state-box" hidden></div>
@@ -44,7 +43,7 @@
                 <section aria-labelledby="schedule-heading">
                     <div class="section-head">
                         <h2 id="schedule-heading" class="section-title">전형 일정</h2>
-                        <button id="toggle-all-events" class="reset-link" type="button">전체 해제</button>
+                        <button id="edit-events-btn" class="quiet-action" type="button">일정 선택</button>
                     </div>
                     <ol id="event-list" class="timeline-list"></ol>
                 </section>
@@ -73,13 +72,11 @@
                     <div class="gcal-head">
                         <span class="gcal-icon-31" aria-hidden="true"><span>31</span></span>
                         <div class="gcal-head-copy">
-                            <span class="gcal-eyebrow">GOOGLE CALENDAR</span>
-                            <h2 id="calendar-heading" class="side-card-title">캘린더에 담기</h2>
+                            <h2 id="calendar-heading" class="side-card-title">Google 캘린더</h2>
+                            <p id="selected-event-summary" class="gcal-sub-line">일정 확인 중...</p>
                         </div>
                         <span id="gcal-status-pill" class="gcal-status-pill">미연결</span>
                     </div>
-
-                    <div id="selected-event-summary" class="gcal-summary-box">일정 확인 중...</div>
 
                     <button id="google-register-btn" class="btn-gcal-primary btn-block" type="button">
                         <span class="gcal-g-chip" aria-hidden="true">
@@ -90,38 +87,32 @@
                                 <path fill="#EA4335" d="M12 4.78c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.26 6.63l4.01 3.11c.95-2.85 3.6-4.96 6.73-4.96z"/>
                             </svg>
                         </span>
-                        <span id="google-register-label">Google 캘린더에 바로 등록</span>
+                        <span id="google-register-label">캘린더에 한 번에 등록</span>
                     </button>
 
                     <p id="calendar-feedback" class="action-feedback" role="status" aria-live="polite"></p>
 
-                    <div class="side-options">
-                        <div class="segmented" role="group" aria-label="기간 표시 방식">
-                            <button type="button" class="segmented-btn" data-range-mode="FULL_RANGE" aria-pressed="true">기간 전체</button>
-                            <button type="button" class="segmented-btn" data-range-mode="START_END_ONLY" aria-pressed="false">시작·마감만</button>
-                        </div>
-                        <label class="check-row">
-                            <input id="include-alarm" type="checkbox" checked>
-                            <span>하루 전(D-1) 알림 받기</span>
-                        </label>
-                    </div>
-
-                    <div id="google-connected-tools" class="google-sub-actions" hidden>
-                        <button id="google-delete-btn" class="btn btn-subtle btn-sm" type="button">등록 일정 삭제</button>
-                        <button id="google-disconnect-btn" class="btn btn-danger-ghost btn-sm" type="button">연결 해제</button>
-                    </div>
-
-                    <div class="gcal-divider"><span>다른 캘린더 앱</span></div>
-
-                    <button id="download-ics-btn" class="btn-alt-cal btn-block" type="button">
-                        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
-                            <rect x="3" y="4.5" width="14" height="12.5" rx="2.2"></rect>
-                            <path d="M6.5 2.5v3M13.5 2.5v3M3 8.5h14" stroke-linecap="round"></path>
-                            <path d="M10 11v3.5m0 0l-1.6-1.5M10 14.5l1.6-1.5" stroke-linecap="round" stroke-linejoin="round"></path>
-                        </svg>
-                        <span>애플 · 아웃룩 캘린더에 넣기</span>
+                    <button id="download-ics-btn" class="gcal-alt-link" type="button">
+                        애플 · 아웃룩 캘린더로 저장
                     </button>
-                    <p class="gcal-export-hint">iPhone · Mac · Outlook 캘린더 앱에서 바로 열려요</p>
+
+                    <details class="gcal-disclosure">
+                        <summary>등록 옵션</summary>
+                        <div class="gcal-disclosure-body">
+                            <div class="segmented" role="group" aria-label="기간 표시 방식">
+                                <button type="button" class="segmented-btn" data-range-mode="FULL_RANGE" aria-pressed="true">기간 전체</button>
+                                <button type="button" class="segmented-btn" data-range-mode="START_END_ONLY" aria-pressed="false">시작·마감만</button>
+                            </div>
+                            <label class="check-row">
+                                <input id="include-alarm" type="checkbox" checked>
+                                <span>하루 전(D-1) 알림 받기</span>
+                            </label>
+                            <div id="google-connected-tools" class="google-sub-actions" hidden>
+                                <button id="google-delete-btn" class="btn btn-subtle btn-sm" type="button">등록 일정 삭제</button>
+                                <button id="google-disconnect-btn" class="btn btn-danger-ghost btn-sm" type="button">연결 해제</button>
+                            </div>
+                        </div>
+                    </details>
                 </section>
 
                 <section id="salary-panel" class="side-card" aria-labelledby="salary-heading" hidden>
@@ -144,23 +135,8 @@
             <span class="gcal-icon-31 is-lg" aria-hidden="true"><span>31</span></span>
             <span id="google-dialog-badge" class="gcal-status-pill">미연결</span>
             <h2 id="google-dialog-title">Google 캘린더 연결</h2>
-            <p id="google-dialog-desc">서류·필기·면접 일정을 클릭 한 번으로 내 캘린더에 바로 담아드려요.</p>
+            <p id="google-dialog-desc">채용 전형 일정을 클릭 한 번으로 내 캘린더에 등록합니다.</p>
         </div>
-
-        <ul class="gcal-perks">
-            <li>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span>선택한 전형 일정만 내 기본 캘린더에 등록</span>
-            </li>
-            <li>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span>하루 전(D-1) 자동 알림 · 중복 등록 방지</span>
-            </li>
-            <li>
-                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                <span>등록한 일정은 언제든 한 번에 삭제 가능</span>
-            </li>
-        </ul>
 
         <p id="google-dialog-feedback" class="action-feedback" role="status" aria-live="polite"></p>
 
@@ -172,10 +148,10 @@
                     <path fill="#FBBC05" d="M5.27 14.26A7.21 7.21 0 0 1 4.9 12c0-.79.14-1.55.37-2.26V6.63H1.26A12 12 0 0 0 0 12c0 1.94.46 3.77 1.26 5.37l4.01-3.11z"/>
                     <path fill="#EA4335" d="M12 4.78c1.76 0 3.34.61 4.58 1.8l3.44-3.44C17.95 1.19 15.24 0 12 0A12 12 0 0 0 1.26 6.63l4.01 3.11c.95-2.85 3.6-4.96 6.73-4.96z"/>
                 </svg>
-                <span>Google 계정으로 연결하기</span>
+                <span>Google 계정으로 연결</span>
             </button>
             <button id="google-dialog-disconnect" class="btn btn-danger-ghost btn-block" type="button" hidden>
-                Google 연결 해제
+                연결 해제
             </button>
         </div>
     </div>
