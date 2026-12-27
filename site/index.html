@@ -31,24 +31,33 @@
 </header>
 
 <main class="page-main">
-    <section class="page-head">
-        <h1>공기업 공채</h1>
-    </section>
-
-    <section class="control-bar" aria-label="공고 검색">
-        <div class="search-box">
-            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
-                <circle cx="9" cy="9" r="6"></circle>
-                <path d="M13.5 13.5L17.5 17.5" stroke-linecap="round"></path>
-            </svg>
-            <input id="keyword-input" class="search-input" type="search"
-                   placeholder="기업명이나 직무로 검색" autocomplete="off">
-            <button id="keyword-clear" class="search-clear" type="button" aria-label="검색어 지우기" hidden>×</button>
+    <section class="hero-band" aria-label="공고 검색">
+        <div class="hero-top">
+            <div class="hero-copy">
+                <h1>공기업 공채 일정</h1>
+                <p>클릭 한 번으로 서류부터 면접까지 내 캘린더에</p>
+            </div>
+            <div id="hero-live-pill" class="hero-live-pill" hidden>
+                <span class="hero-live-dot" aria-hidden="true"></span>
+                <span id="hero-live-text"></span>
+            </div>
         </div>
 
-        <div class="segmented status-segmented" role="group" aria-label="접수 상태">
-            <button type="button" class="segmented-btn" data-status-filter="ALL" aria-pressed="true">전체</button>
-            <button type="button" class="segmented-btn" data-status-filter="ACTIVE" aria-pressed="false">접수 · 예정</button>
+        <div class="control-bar">
+            <div class="search-box">
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <circle cx="9" cy="9" r="6"></circle>
+                    <path d="M13.5 13.5L17.5 17.5" stroke-linecap="round"></path>
+                </svg>
+                <input id="keyword-input" class="search-input" type="search"
+                       placeholder="기업명이나 직무로 검색" autocomplete="off">
+                <button id="keyword-clear" class="search-clear" type="button" aria-label="검색어 지우기" hidden>×</button>
+            </div>
+
+            <div class="segmented status-segmented" role="group" aria-label="접수 상태">
+                <button type="button" class="segmented-btn" data-status-filter="ALL" aria-pressed="true">전체</button>
+                <button type="button" class="segmented-btn" data-status-filter="ACTIVE" aria-pressed="false">접수 · 예정</button>
+            </div>
         </div>
     </section>
 

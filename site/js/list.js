@@ -11,6 +11,8 @@
         resultSummary: document.querySelector("#result-summary"),
         resetFiltersBtn: document.querySelector("#reset-filters-btn"),
         jobList: document.querySelector("#job-list"),
+        heroLivePill: document.querySelector("#hero-live-pill"),
+        heroLiveText: document.querySelector("#hero-live-text"),
         headerGoogleBtn: document.querySelector("#header-google-btn"),
         headerGoogleLabel: document.querySelector("#header-google-label"),
         // Google modal
@@ -127,10 +129,25 @@
         });
     }
 
+    function updateHeroLiveBadge() {
+        if (!els.heroLivePill) return;
+        const activeCount = state.items.filter(item => {
+            const s = store.computePostingStatus(item).state;
+            return s === "OPEN" || s === "UPCOMING";
+        }).length;
+        if (activeCount > 0) {
+            els.heroLiveText.textContent = `지금 접수·예정 ${activeCount}곳`;
+            els.heroLivePill.hidden = false;
+        } else {
+            els.heroLivePill.hidden = true;
+        }
+    }
+
     function renderJobCard(item) {
         const status = store.computePostingStatus(item);
         const orgDisplay = store.cleanOrgName(item.organizationName);
         const cycleLabel = store.extractCycleBadge(item);
+        const badge = store.orgBadgeInfo(item.organizationName);
 
         const datePart = item.applicationStartDate || item.applicationEndDate
             ? `접수 ${shortMd(item.applicationStartDate)} ~ ${shortMd(item.applicationEndDate || item.applicationStartDate)}`
@@ -139,22 +156,35 @@
             ? `${new Intl.NumberFormat("ko-KR").format(item.totalRecruitmentCount)}명`
             : "";
         const footLine = countPart ? `${datePart} · ${countPart}` : datePart;
+        const cardStateClass = status.state === "OPEN"
+            ? " is-open-card"
+            : status.state === "UPCOMING"
+                ? " is-upcoming-card"
+                : " is-closed-card";
 
         return `
-            <a class="job-card${status.state === "CLOSED" ? " is-closed-card" : ""}"
-               href="./detail.html?id=${encodeURIComponent(item.id)}">
-                <div class="job-card-top">
-                    <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
-                    <span class="cycle-tag">${store.escapeHtml(cycleLabel)}</span>
+            <a class="job-card${cardStateClass}" href="./detail.html?id=${encodeURIComponent(item.id)}">
+                <div class="job-card-head">
+                    <span class="org-monogram theme-${badge.theme}" aria-hidden="true">${store.escapeHtml(badge.label)}</span>
+                    <div class="job-card-main">
+                        <div class="job-card-top">
+                            <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
+                            <span class="cycle-tag">${store.escapeHtml(cycleLabel)}</span>
+                        </div>
+                        <h3 class="job-card-org-title">${store.escapeHtml(orgDisplay)}</h3>
+                    </div>
+                    <svg class="job-card-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                        <path d="M7.5 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
                 </div>
-                <h3 class="job-card-org-title">${store.escapeHtml(orgDisplay)}</h3>
-                <span class="job-card-date">${store.escapeHtml(footLine)}</span>
+                <div class="job-card-date">${store.escapeHtml(footLine)}</div>
             </a>
         `;
     }
 
     function applyFiltersAndRender() {
         syncUrlParams();
+        updateHeroLiveBadge();
         const filtered = filterAndSortItems();
         const hasFilter = Boolean(state.keyword || state.statusFilter !== "ALL");
         els.resetFiltersBtn.hidden = !hasFilter;

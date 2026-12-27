@@ -114,13 +114,19 @@
         });
         const safeLink = store.safeHttpUrl(posting.linkUrl);
         const orgDisplay = store.cleanOrgName(posting.organizationName);
+        const badge = store.orgBadgeInfo(posting.organizationName);
 
         els.header.innerHTML = `
-            <div class="detail-top-meta">
-                <span class="org-name">${store.escapeHtml(orgDisplay)}</span>
-                <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
+            <div class="detail-hero-row">
+                <span class="org-monogram is-lg theme-${badge.theme}" aria-hidden="true">${store.escapeHtml(badge.label)}</span>
+                <div class="detail-hero-copy">
+                    <div class="detail-top-meta">
+                        <span class="org-name">${store.escapeHtml(orgDisplay)}</span>
+                        <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
+                    </div>
+                    <h1>${store.escapeHtml(posting.title)}</h1>
+                </div>
             </div>
-            <h1>${store.escapeHtml(posting.title)}</h1>
             ${safeLink ? `<a class="source-link" href="${store.escapeHtml(safeLink)}" target="_blank" rel="noopener noreferrer">채용 공고 원문 보기 ↗</a>` : ""}
         `;
 
@@ -157,6 +163,7 @@
             const li = document.createElement("li");
             const hasDate = Boolean(ev.startDate);
             const checked = hasDate && selectedEventIds.has(ev.id);
+            const accent = store.stageAccent(ev.eventType);
             li.className = `timeline-row${hasDate ? "" : " is-undated"}${!checked && hasDate ? " is-excluded" : ""}`;
 
             const title = ev.stageName || cal.shortEventName(ev);
@@ -179,7 +186,7 @@
                 });
             } else {
                 li.innerHTML = `
-                    <span class="timeline-dot${checked ? " is-active" : ""}" aria-hidden="true"></span>
+                    <span class="timeline-dot${checked ? ` is-active ${accent}` : ""}" aria-hidden="true"></span>
                     <div class="timeline-info">
                         <span class="timeline-stage">${store.escapeHtml(title)}</span>
                         <span class="timeline-date">${formatEventPeriod(ev)}</span>

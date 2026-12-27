@@ -256,6 +256,70 @@
         toastTimer = setTimeout(() => el.classList.remove("is-visible"), 2600);
     }
 
+    const ORG_SHORT_MAP = {
+        "한국토지주택공사": "LH",
+        "한국농수산식품유통공사": "aT",
+        "한국전력공사": "한전",
+        "한국전력기술": "한기",
+        "한전원자력연료": "원전",
+        "한국수력원자력": "한수",
+        "한국산업은행": "산은",
+        "신용보증기금": "신보",
+        "예금보험공사": "예보",
+        "국민건강보험공단": "건보",
+        "근로복지공단": "근복",
+        "중소벤처기업진흥공단": "중진",
+        "인천국제공항공사": "인천",
+        "한국공항공사": "공항",
+        "한국도로공사": "도로",
+        "한국철도공사": "코레",
+        "주택도시보증공사": "HUG",
+        "대한무역투자진흥공사": "KOT",
+        "한국자산관리공사": "캠코"
+    };
+
+    function orgBadgeInfo(rawName) {
+        const clean = cleanOrgName(rawName);
+        let label = ORG_SHORT_MAP[clean];
+        if (!label) {
+            const stripped = clean.replace(/^(한국|대한|국립|국민|서울|부산|인천|경기|강원특별자치도)/, "");
+            const base = stripped.length >= 2 ? stripped : clean;
+            label = base.slice(0, 2);
+        }
+
+        let theme = "blue";
+        if (/은행|금융|보증|보험|예탁|코스콤|증권|벤처|투자|자산|기금/.test(clean)) {
+            theme = "emerald";
+        } else if (/공항|도로|토지|주택|철도|교통|도시|항만/.test(clean)) {
+            theme = "indigo";
+        } else if (/선박|해양|농어촌|농수산|수자원|환경|산림|수목|어촌/.test(clean)) {
+            theme = "teal";
+        } else if (/건강|복지|고용|장학|병원|의료|교육|문화|랜드|관광|체육/.test(clean)) {
+            theme = "coral";
+        } else if (/발전|전력|원자력|가스|석유|에너지|광해/.test(clean)) {
+            theme = "amber";
+        }
+        return { label, theme };
+    }
+
+    function stageAccent(eventType) {
+        switch (eventType) {
+            case "APPLICATION":
+                return "stage-blue";
+            case "WRITTEN_EXAM":
+            case "CODING_TEST":
+            case "APTITUDE_TEST":
+                return "stage-indigo";
+            case "INTERVIEW":
+                return "stage-amber";
+            case "FINAL_RESULT":
+            case "ONBOARDING":
+                return "stage-emerald";
+            default:
+                return "stage-sky";
+        }
+    }
+
     window.ApplyHelperStore = {
         getMeta,
         getCatalog,
@@ -272,6 +336,8 @@
         cleanOrgName,
         extractCycleBadge,
         shortTrackSummary,
+        orgBadgeInfo,
+        stageAccent,
         compactDate,
         fullKoreanDate,
         formatMoney,
