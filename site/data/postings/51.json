@@ -1,0 +1,124 @@
+{
+  "id": 51,
+  "organizationId": 296,
+  "organizationName": "한국장애인고용공단",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 신입직원(일반·장애) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://www.outsourcing.co.kr/news/articleView.html?idxno=203960",
+  "applicationUrl": "https://www.kead.or.kr",
+  "linkUrl": "https://www.kead.or.kr",
+  "publishedDate": "2026-09-29",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "DISABILITY"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 61,
+      "note": null
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": 10,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "전국"
+  ],
+  "summary": "2026년 하반기 신입직원 71명 공개채용 (일반직 5·6급, 교사직, 상담사 — 장애인 구분모집 10명 포함)",
+  "totalRecruitmentCount": 71,
+  "jobFamilyCodes": [
+    "LAW_ADMIN",
+    "IT_DEVELOPMENT",
+    "BUSINESS_STRATEGY"
+  ],
+  "jobRoles": [
+    {
+      "id": 186,
+      "name": "취업지원·직업훈련상담(일반·장애)",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 48
+    },
+    {
+      "id": 187,
+      "name": "교사직(정보통신·회계·전기전자)",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 13
+    },
+    {
+      "id": 188,
+      "name": "일반직 5·6급(업무전반·장애)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 10
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 322,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-29",
+      "startTime": null,
+      "endDate": "2026-10-06",
+      "endTime": "18:00",
+      "scheduleText": null
+    },
+    {
+      "id": 323,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-10-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 324,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-11-23",
+      "startTime": "18:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 25188000,
+    "fixedAllowance": 5976000,
+    "performanceAllowance": 2012000,
+    "welfareBenefit": 300000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 31164000,
+    "totalStartingSalary": 33476000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

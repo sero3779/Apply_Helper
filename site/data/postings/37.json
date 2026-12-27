@@ -1,0 +1,150 @@
+{
+  "id": 37,
+  "organizationId": 200,
+  "organizationName": "한국남부발전(주)",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 정규직 경력직 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308285",
+  "applicationUrl": "https://kospo.machuda.kr",
+  "linkUrl": "https://kospo.machuda.kr",
+  "publishedDate": "2026-12-23",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "부산",
+    "전국"
+  ],
+  "summary": "2026년 하반기 정규직 경력직 15명 공개채용 (보훈·장애인 가점 및 편의지원)",
+  "totalRecruitmentCount": 15,
+  "jobFamilyCodes": [
+    "ENV_ENERGY_SAFETY"
+  ],
+  "jobRoles": [
+    {
+      "id": 162,
+      "name": "발전·기술·경영 경력직",
+      "jobFamilyCode": "ENV_ENERGY_SAFETY",
+      "jobFamilyName": "환경·에너지·안전",
+      "recruitmentCount": 15
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 234,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-30",
+      "startTime": "10:00",
+      "endDate": "2027-01-07",
+      "endTime": "11:00",
+      "scheduleText": null
+    },
+    {
+      "id": 235,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "필기 대상자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-18",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 236,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-23",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 237,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "면접 대상자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-27",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 238,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-01-30",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 239,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-02-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 240,
+      "eventType": "ONBOARDING",
+      "stageName": "입사 예정",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-02-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 36204000,
+    "fixedAllowance": 9511000,
+    "performanceAllowance": 2905000,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 45715000,
+    "totalStartingSalary": 48620000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

@@ -1,0 +1,149 @@
+{
+  "id": 40,
+  "organizationId": 120,
+  "organizationName": "영상물등급위원회",
+  "orgType": "PUBLIC",
+  "title": "2027년도 정규직(일반행정) 신입 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307984",
+  "applicationUrl": "https://kmrb.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1009&nttSn=99985&mi=1111",
+  "linkUrl": "https://kmrb.or.kr/main/na/ntt/selectNttInfo.do?bbsId=1009&nttSn=99985&mi=1111",
+  "publishedDate": "2026-12-09",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "부산"
+  ],
+  "summary": "2027년도 정규직 일반행정 신입직원 3명 공개채용",
+  "totalRecruitmentCount": 3,
+  "jobFamilyCodes": [
+    "LAW_ADMIN"
+  ],
+  "jobRoles": [
+    {
+      "id": 165,
+      "name": "일반행정",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 3
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 257,
+      "eventType": "APPLICATION",
+      "stageName": "서류접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-10",
+      "startTime": "00:00",
+      "endDate": "2026-12-23",
+      "endTime": "13:00",
+      "scheduleText": null
+    },
+    {
+      "id": 258,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-12-30",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 259,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-09",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 260,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-12",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 261,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-01-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 262,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": null,
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027년 1월 중"
+    },
+    {
+      "id": 263,
+      "eventType": "ONBOARDING",
+      "stageName": "입사 예정",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-01-29",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 27380000,
+    "fixedAllowance": 2400000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 1200000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 29780000,
+    "totalStartingSalary": 30980000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

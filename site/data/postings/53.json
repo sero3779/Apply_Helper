@@ -1,0 +1,126 @@
+{
+  "id": 53,
+  "organizationId": 14,
+  "organizationName": "(주)한국가스기술공사",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 신입직원(일반·고졸) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://www.outsourcing.co.kr/news/articleView.html?idxno=203904",
+  "applicationUrl": "https://www.kogas-tech.or.kr",
+  "linkUrl": "https://www.kogas-tech.or.kr",
+  "publishedDate": "2026-09-28",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "ANY",
+    "HIGH_SCHOOL"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "HIGH_SCHOOL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 60,
+      "note": null
+    },
+    {
+      "code": "HIGH_SCHOOL",
+      "label": "고졸",
+      "recruitmentCount": 31,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "대전",
+    "전국"
+  ],
+  "summary": "2026년 하반기 신입직원 91명 공개채용 (일반직 6급 43명·고졸 7급 31명·특정직 17명)",
+  "totalRecruitmentCount": 91,
+  "jobFamilyCodes": [
+    "MECHANICAL_MANUFACTURING",
+    "ELECTRICAL_ELECTRONICS",
+    "CONSTRUCTION_CIVIL"
+  ],
+  "jobRoles": [
+    {
+      "id": 194,
+      "name": "기계(일반·고졸)",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 36
+    },
+    {
+      "id": 195,
+      "name": "전기(일반·고졸)",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 33
+    },
+    {
+      "id": 196,
+      "name": "기술공통·토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 22
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 328,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-28",
+      "startTime": null,
+      "endDate": "2026-10-06",
+      "endTime": "15:00",
+      "scheduleText": null
+    },
+    {
+      "id": 329,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-10-31",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 330,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-12-24",
+      "startTime": "15:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 29281000,
+    "fixedAllowance": 13851000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 135000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 43132000,
+    "totalStartingSalary": 43267000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

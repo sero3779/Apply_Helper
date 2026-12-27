@@ -1,0 +1,125 @@
+{
+  "id": 46,
+  "organizationId": 12,
+  "organizationName": "(주)강원랜드",
+  "orgType": "PUBLIC",
+  "title": "2026년 2차 서비스지원직(보훈) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308130",
+  "applicationUrl": "https://kangwon.cairos.co.kr/kangwon",
+  "linkUrl": "https://kangwon.cairos.co.kr/kangwon",
+  "publishedDate": "2026-11-12",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "VETERAN"
+  ],
+  "trackDetails": [
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "강원"
+  ],
+  "summary": "2026년 2차 보훈 제한경쟁 서비스지원직 정규직 4명 공개채용",
+  "totalRecruitmentCount": 4,
+  "jobFamilyCodes": [
+    "OTHER"
+  ],
+  "jobRoles": [
+    {
+      "id": 173,
+      "name": "서비스지원직(보훈)",
+      "jobFamilyCode": "OTHER",
+      "jobFamilyName": "기타",
+      "recruitmentCount": 4
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 297,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-11-12",
+      "startTime": "16:00",
+      "endDate": "2026-11-26",
+      "endTime": "16:00",
+      "scheduleText": null
+    },
+    {
+      "id": 298,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 결과 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-12-03",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 299,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-12-14",
+      "startTime": null,
+      "endDate": "2026-12-24",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 300,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2026-12-30",
+      "startTime": "16:00",
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 301,
+      "eventType": "ONBOARDING",
+      "stageName": "입사 예정",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-01-18",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 30070000,
+    "fixedAllowance": 2557000,
+    "performanceAllowance": 2374000,
+    "welfareBenefit": 1298000,
+    "performanceBonus": 5011000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 32627000,
+    "totalStartingSalary": 41310000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

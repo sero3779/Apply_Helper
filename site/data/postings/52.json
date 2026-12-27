@@ -1,0 +1,156 @@
+{
+  "id": 52,
+  "organizationId": 39,
+  "organizationName": "국가철도공단",
+  "orgType": "PUBLIC",
+  "title": "2026년도 하반기 신입직원(일반·보훈·장애·고졸) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://www.outsourcing.co.kr/news/articleView.html?idxno=203922",
+  "applicationUrl": "https://www.kr.or.kr",
+  "linkUrl": "https://www.kr.or.kr",
+  "publishedDate": "2026-09-29",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY",
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "ANY",
+    "HIGH_SCHOOL"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY",
+    "HIGH_SCHOOL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 58,
+      "note": null
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": 9,
+      "note": null
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": 3,
+      "note": null
+    },
+    {
+      "code": "HIGH_SCHOOL",
+      "label": "고졸",
+      "recruitmentCount": 11,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "대전",
+    "전국"
+  ],
+  "summary": "2026년 하반기 신입·경력 공개채용 (일반 5급을, 보훈 9명, 장애 3명, 고졸 6급 11명 포함)",
+  "totalRecruitmentCount": 83,
+  "jobFamilyCodes": [
+    "CONSTRUCTION_CIVIL",
+    "ELECTRICAL_ELECTRONICS",
+    "BUSINESS_STRATEGY",
+    "MECHANICAL_MANUFACTURING"
+  ],
+  "jobRoles": [
+    {
+      "id": 189,
+      "name": "토목(일반·보훈·장애·고졸)",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 25
+    },
+    {
+      "id": 192,
+      "name": "전철전력·신호·통신",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 20
+    },
+    {
+      "id": 190,
+      "name": "사무(일반·보훈·장애·고졸)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 15
+    },
+    {
+      "id": 191,
+      "name": "건축(일반·보훈·고졸)",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 12
+    },
+    {
+      "id": 193,
+      "name": "기계·전산",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 11
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 325,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-09-30",
+      "startTime": "09:00",
+      "endDate": "2026-10-07",
+      "endTime": "18:00",
+      "scheduleText": null
+    },
+    {
+      "id": 326,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-11-01",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 327,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-12-21",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 30415000,
+    "fixedAllowance": 9799000,
+    "performanceAllowance": 4329000,
+    "welfareBenefit": 100000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 40214000,
+    "totalStartingSalary": 44643000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

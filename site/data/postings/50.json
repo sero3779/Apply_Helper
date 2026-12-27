@@ -1,0 +1,164 @@
+{
+  "id": 50,
+  "organizationId": 253,
+  "organizationName": "한국서부발전(주)",
+  "orgType": "PUBLIC",
+  "title": "2026년도 하반기 4직급 신입사원(일반·보훈·장애·고졸) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://www.outsourcing.co.kr/news/articleView.html?idxno=204019",
+  "applicationUrl": "https://www.iwest.co.kr",
+  "linkUrl": "https://www.iwest.co.kr",
+  "publishedDate": "2026-10-07",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR",
+    "HIGH_SCHOOL"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY",
+    "HIGH_SCHOOL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 76,
+      "note": null
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": 13,
+      "note": null
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": 5,
+      "note": null
+    },
+    {
+      "code": "HIGH_SCHOOL",
+      "label": "고졸",
+      "recruitmentCount": 18,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "충남",
+    "전국"
+  ],
+  "summary": "2026년 하반기 4직급 신입사원 116명 공개채용 (일반 76명·보훈 13명·장애 5명·고졸 18명 등)",
+  "totalRecruitmentCount": 112,
+  "jobFamilyCodes": [
+    "MECHANICAL_MANUFACTURING",
+    "ELECTRICAL_ELECTRONICS",
+    "CHEMICAL_BIO",
+    "BUSINESS_STRATEGY",
+    "CONSTRUCTION_CIVIL",
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 180,
+      "name": "기계(일반·보훈·장애·고졸)",
+      "jobFamilyCode": "MECHANICAL_MANUFACTURING",
+      "jobFamilyName": "기계·생산·설비",
+      "recruitmentCount": 44
+    },
+    {
+      "id": 181,
+      "name": "전기(일반·보훈·장애·고졸)",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 44
+    },
+    {
+      "id": 182,
+      "name": "화학(일반·보훈)",
+      "jobFamilyCode": "CHEMICAL_BIO",
+      "jobFamilyName": "화학·바이오·제약",
+      "recruitmentCount": 14
+    },
+    {
+      "id": 183,
+      "name": "사무(일반·보훈·장애)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 6
+    },
+    {
+      "id": 184,
+      "name": "토목·건축",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 185,
+      "name": "ICT(보훈)",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 319,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-10-07",
+      "startTime": null,
+      "endDate": "2026-10-14",
+      "endTime": "14:00",
+      "scheduleText": null
+    },
+    {
+      "id": 320,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-11-14",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 321,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-12-14",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 41169000,
+    "fixedAllowance": 7460000,
+    "performanceAllowance": 2929000,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 48629000,
+    "totalStartingSalary": 51558000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

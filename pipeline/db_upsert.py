@@ -119,6 +119,7 @@ def upsert_posting(conn: sqlite3.Connection, payload: dict[str, Any]) -> int:
             ),
         )
         conn.execute("DELETE FROM job_posting_role WHERE job_posting_id = ?", (posting_id,))
+        conn.execute("DELETE FROM job_posting_track WHERE job_posting_id = ?", (posting_id,))
         conn.execute("DELETE FROM recruitment_event WHERE job_posting_id = ?", (posting_id,))
     else:
         cur = conn.execute(
@@ -200,6 +201,33 @@ def upsert_posting(conn: sqlite3.Connection, payload: dict[str, Any]) -> int:
                 ev.get("scheduleText"),
             ),
         )
+
+    # Upsert normalized recruitment tracks (GENERAL, VETERAN, DISABILITY, HIGH_SCHOOL, REGIONAL, TRANSFER)
+    valid_tracks = {"GENERAL", "VETERAN", "DISABILITY", "HIGH_SCHOOL", "REGIONAL", "TRANSFER"}
+    track_map: dict[str, tuple[int | None, str | None]] = {}
+    for code in payload.get("specialTracks") or ["GENERAL"]:
+        if code in valid_tracks:
+            track_map.setdefault(code, (None, None))
+    if "HIGH_SCHOOL" in (payload.get("educationLevels") or []):
+        track_map.setdefault("HIGH_SCHOOL", (None, None))
+    for tr in payload.get("tracks") or []:
+        code = (tr.get("code") or tr.get("trackCode") or "").strip().upper()
+        if code in valid_tracks:
+            track_map[code] = (tr.get("recruitmentCount"), tr.get("note"))
+    if not track_map:
+        track_map["GENERAL"] = (None, None)
+    for code, (cnt, note) in track_map.items():
+        conn.execute(
+            """
+            INSERT OR REPLACE INTO job_posting_track (job_posting_id, track_code, recruitment_count, note)
+            VALUES (?, ?, ?, ?)
+            """,
+            (posting_id, code, cnt, note),
+        )
+    conn.execute(
+        "UPDATE job_posting SET special_tracks_json = ? WHERE id = ?",
+        (json.dumps(list(track_map.keys()), ensure_ascii=False), posting_id),
+    )
 
     return int(posting_id)
 

@@ -81,6 +81,18 @@ CREATE TABLE IF NOT EXISTS job_posting_role (
     PRIMARY KEY (job_posting_id, job_role_id)
 );
 
+CREATE TABLE IF NOT EXISTS job_posting_track (
+    job_posting_id INTEGER NOT NULL REFERENCES job_posting(id) ON DELETE CASCADE,
+    track_code TEXT NOT NULL CHECK (
+        track_code IN ('GENERAL', 'VETERAN', 'DISABILITY', 'HIGH_SCHOOL', 'REGIONAL', 'TRANSFER')
+    ),
+    recruitment_count INTEGER,
+    note TEXT,
+    PRIMARY KEY (job_posting_id, track_code)
+);
+
+CREATE INDEX IF NOT EXISTS idx_posting_track_code ON job_posting_track(track_code);
+
 CREATE TABLE IF NOT EXISTS recruitment_event (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     job_posting_id INTEGER NOT NULL REFERENCES job_posting(id) ON DELETE CASCADE,

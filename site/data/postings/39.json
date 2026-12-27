@@ -1,0 +1,150 @@
+{
+  "id": 39,
+  "organizationId": 268,
+  "organizationName": "한국식품안전관리인증원",
+  "orgType": "PUBLIC",
+  "title": "2026년 IT·전산분야 정규직 신규직원 채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308125",
+  "applicationUrl": "https://www.haccp.or.kr/user/board.do?board=763",
+  "linkUrl": "https://www.haccp.or.kr/user/board.do?board=763",
+  "publishedDate": "2026-12-16",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY",
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "충북"
+  ],
+  "summary": "2026년 IT·전산분야 정규직 신규직원 공개채용",
+  "totalRecruitmentCount": 1,
+  "jobFamilyCodes": [
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 164,
+      "name": "IT·전산",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 250,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-16",
+      "startTime": null,
+      "endDate": "2026-12-31",
+      "endTime": "17:00",
+      "scheduleText": null
+    },
+    {
+      "id": 251,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-08",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 252,
+      "eventType": "APTITUDE_TEST",
+      "stageName": "인성검사",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-11",
+      "startTime": null,
+      "endDate": "2027-01-12",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 253,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-14",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 254,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-01-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 255,
+      "eventType": "OTHER",
+      "stageName": "임용면담",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-01-26",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 256,
+      "eventType": "ONBOARDING",
+      "stageName": "임용 예정",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-02-01",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 26221000,
+    "fixedAllowance": 10717000,
+    "performanceAllowance": 1973000,
+    "welfareBenefit": 460000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 36938000,
+    "totalStartingSalary": 39371000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

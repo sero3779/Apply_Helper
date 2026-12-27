@@ -23,8 +23,35 @@
   ],
   "specialTracks": [
     "GENERAL",
-    "REGIONAL",
-    "VETERAN"
+    "VETERAN",
+    "HIGH_SCHOOL",
+    "REGIONAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": null,
+      "note": null
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": null
+    },
+    {
+      "code": "HIGH_SCHOOL",
+      "label": "고졸",
+      "recruitmentCount": null,
+      "note": null
+    },
+    {
+      "code": "REGIONAL",
+      "label": "지역인재",
+      "recruitmentCount": null,
+      "note": null
+    }
   ],
   "workRegions": [
     "강원"

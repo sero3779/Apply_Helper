@@ -52,6 +52,7 @@ SPECIAL_TRACK_LABELS = {
     "GENERAL": "일반",
     "VETERAN": "보훈",
     "DISABILITY": "장애인",
+    "HIGH_SCHOOL": "고졸",
     "REGIONAL": "지역인재",
     "TRANSFER": "이전지역",
 }
@@ -201,6 +202,51 @@ def export_static(db_path: Path, out_dir: Path) -> None:
         special_tracks = json.loads(p["special_tracks_json"] or "[]")
         work_regions = json.loads(p["work_regions_json"] or "[]")
 
+        try:
+            track_rows = conn.execute(
+                """
+                SELECT track_code, recruitment_count, note
+                FROM job_posting_track
+                WHERE job_posting_id = ?
+                """,
+                (pid,),
+            ).fetchall()
+        except sqlite3.OperationalError:
+            track_rows = []
+
+        track_order = {
+            "GENERAL": 1,
+            "VETERAN": 2,
+            "DISABILITY": 3,
+            "HIGH_SCHOOL": 4,
+            "REGIONAL": 5,
+            "TRANSFER": 6,
+        }
+        if track_rows:
+            sorted_rows = sorted(track_rows, key=lambda r: track_order.get(r["track_code"], 99))
+            special_tracks = [r["track_code"] for r in sorted_rows]
+            track_details = [
+                {
+                    "code": r["track_code"],
+                    "label": SPECIAL_TRACK_LABELS.get(r["track_code"], r["track_code"]),
+                    "recruitmentCount": r["recruitment_count"],
+                    "note": r["note"],
+                }
+                for r in sorted_rows
+            ]
+        else:
+            sorted_codes = sorted(special_tracks, key=lambda c: track_order.get(c, 99))
+            special_tracks = sorted_codes
+            track_details = [
+                {
+                    "code": code,
+                    "label": SPECIAL_TRACK_LABELS.get(code, code),
+                    "recruitmentCount": None,
+                    "note": None,
+                }
+                for code in sorted_codes
+            ]
+
         link_url = p["application_url"] or p["source_url"]
 
         # Compact timeline preview for cards + full events for instant client-side ICS export
@@ -220,6 +266,7 @@ def export_static(db_path: Path, out_dir: Path) -> None:
             "careerLevels": career_levels,
             "educationLevels": education_levels,
             "specialTracks": special_tracks,
+            "trackDetails": track_details,
             "workRegions": work_regions,
             "summary": p["summary"],
             "totalRecruitmentCount": total_recruitment,

@@ -23,6 +23,14 @@
   "specialTracks": [
     "GENERAL"
   ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
   "workRegions": [],
   "summary": null,
   "totalRecruitmentCount": 77,

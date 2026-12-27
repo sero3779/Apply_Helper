@@ -1,0 +1,112 @@
+{
+  "id": 47,
+  "organizationId": 354,
+  "organizationName": "해양환경공단",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 직원 채용(보훈특별채용)",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=306906",
+  "applicationUrl": "https://recruit.incruit.com/koem/job",
+  "linkUrl": "https://recruit.incruit.com/koem/job",
+  "publishedDate": "2026-11-11",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "INTERN_CONVERSION"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "HIGH_SCHOOL",
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "VETERAN",
+    "HIGH_SCHOOL"
+  ],
+  "trackDetails": [
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": null
+    },
+    {
+      "code": "HIGH_SCHOOL",
+      "label": "고졸",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "서울",
+    "부산",
+    "제주",
+    "전국"
+  ],
+  "summary": "2026년 하반기 보훈특별채용 전환형 청년인턴(6급·7급 일반행정) 3명 공개채용",
+  "totalRecruitmentCount": 3,
+  "jobFamilyCodes": [
+    "LAW_ADMIN"
+  ],
+  "jobRoles": [
+    {
+      "id": 174,
+      "name": "일반행정(보훈)",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 3
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 302,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-11-11",
+      "startTime": null,
+      "endDate": "2026-11-25",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 303,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "1차 서류전형 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-11-30",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 304,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "2차 필기전형 발표",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-12-10",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 34745000,
+    "fixedAllowance": 5290000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 1000000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 40035000,
+    "totalStartingSalary": 41035000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

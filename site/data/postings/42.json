@@ -1,0 +1,137 @@
+{
+  "id": 42,
+  "organizationId": 259,
+  "organizationName": "한국수력원자력(주)",
+  "orgType": "PUBLIC",
+  "title": "2026년도 제5차 신입사원(고졸수준) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307284",
+  "applicationUrl": "https://khnp.recruiter.co.kr",
+  "linkUrl": "https://khnp.recruiter.co.kr",
+  "publishedDate": "2026-11-23",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "HIGH_SCHOOL"
+  ],
+  "specialTracks": [
+    "HIGH_SCHOOL"
+  ],
+  "trackDetails": [
+    {
+      "code": "HIGH_SCHOOL",
+      "label": "고졸",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "전국"
+  ],
+  "summary": "2026년도 제5차 고졸수준 신입사원 40명 공개채용 (보훈·장애인 가점 중복적용)",
+  "totalRecruitmentCount": 40,
+  "jobFamilyCodes": [
+    "ELECTRICAL_ELECTRONICS"
+  ],
+  "jobRoles": [
+    {
+      "id": 167,
+      "name": "고졸 신입사원(기술·원자력)",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 40
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 269,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-11-23",
+      "startTime": null,
+      "endDate": "2026-12-08",
+      "endTime": "15:00",
+      "scheduleText": null
+    },
+    {
+      "id": 270,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "1차 전형(필기)",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-09",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 271,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "1차 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-19",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 272,
+      "eventType": "OTHER",
+      "stageName": "자기소개서 입력",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-19",
+      "startTime": null,
+      "endDate": "2027-01-22",
+      "endTime": "17:00",
+      "scheduleText": null
+    },
+    {
+      "id": 273,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 전형(면접)",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-02-01",
+      "startTime": null,
+      "endDate": "2027-02-04",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 274,
+      "eventType": "FINAL_RESULT",
+      "stageName": "2차 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-02-19",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 34018000,
+    "fixedAllowance": 11153000,
+    "performanceAllowance": 793000,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 45171000,
+    "totalStartingSalary": 45964000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

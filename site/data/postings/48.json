@@ -1,0 +1,184 @@
+{
+  "id": 48,
+  "organizationId": 147,
+  "organizationName": "제주국제자유도시개발센터",
+  "orgType": "PUBLIC",
+  "title": "2026년 정규직 신입직원 공개채용(일반·보훈·고졸)",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308204",
+  "applicationUrl": "https://jdc.recruit-zone.co.kr/",
+  "linkUrl": "https://jdc.recruit-zone.co.kr/",
+  "publishedDate": "2026-10-29",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "ANY",
+    "HIGH_SCHOOL"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "HIGH_SCHOOL",
+    "REGIONAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": null,
+      "note": null
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": null
+    },
+    {
+      "code": "HIGH_SCHOOL",
+      "label": "고졸",
+      "recruitmentCount": null,
+      "note": null
+    },
+    {
+      "code": "REGIONAL",
+      "label": "지역인재",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "제주",
+    "서울"
+  ],
+  "summary": "2026년 정규직 6급·7급 18명 공개채용 (일반·보훈·고졸 전형 포함)",
+  "totalRecruitmentCount": 18,
+  "jobFamilyCodes": [
+    "LAW_ADMIN",
+    "CONSTRUCTION_CIVIL",
+    "IT_DEVELOPMENT",
+    "FINANCE_ACCOUNTING"
+  ],
+  "jobRoles": [
+    {
+      "id": 175,
+      "name": "일반행정(일반·보훈·고졸)",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 9
+    },
+    {
+      "id": 177,
+      "name": "전기·토목",
+      "jobFamilyCode": "CONSTRUCTION_CIVIL",
+      "jobFamilyName": "건설·토목·건축",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 176,
+      "name": "전산·AI",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 178,
+      "name": "회계",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 2
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 305,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-10-29",
+      "startTime": null,
+      "endDate": "2026-11-13",
+      "endTime": "14:00",
+      "scheduleText": null
+    },
+    {
+      "id": 306,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "필기 대상자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-11-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 307,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "1차 전형(필기시험)",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-11-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 308,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "1차 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2026-11-27",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 309,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 전형(면접심사)",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2026-12-10",
+      "startTime": null,
+      "endDate": "2026-12-11",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 310,
+      "eventType": "ONBOARDING",
+      "stageName": "임용 예정",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2026-12-29",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 35397000,
+    "fixedAllowance": 0,
+    "performanceAllowance": 2540000,
+    "welfareBenefit": 550000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 35397000,
+    "totalStartingSalary": 38487000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

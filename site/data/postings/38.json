@@ -1,0 +1,174 @@
+{
+  "id": 38,
+  "organizationId": 336,
+  "organizationName": "한국해양수산개발원",
+  "orgType": "PUBLIC",
+  "title": "2027년 제1차 정규직 행정직 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308139",
+  "applicationUrl": "https://kmi.recruiter.co.kr/career/jobs/137664",
+  "linkUrl": "https://kmi.recruiter.co.kr/career/jobs/137664",
+  "publishedDate": "2026-12-16",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY",
+    "ANY"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "부산"
+  ],
+  "summary": "2027년 제1차 정규직 행정직 공개채용",
+  "totalRecruitmentCount": 1,
+  "jobFamilyCodes": [
+    "LAW_ADMIN"
+  ],
+  "jobRoles": [
+    {
+      "id": 163,
+      "name": "행정직",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 241,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-16",
+      "startTime": null,
+      "endDate": "2027-01-07",
+      "endTime": "13:00",
+      "scheduleText": null
+    },
+    {
+      "id": 242,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-02-01",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 243,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-02-04",
+      "startTime": null,
+      "endDate": "2027-02-05",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 244,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-02-12",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 245,
+      "eventType": "INTERVIEW",
+      "stageName": "1차 면접전형",
+      "stageNumber": 1,
+      "displayOrder": 5,
+      "startDate": "2027-02-22",
+      "startTime": null,
+      "endDate": "2027-02-25",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 246,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 면접 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-03-02",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 247,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 면접전형",
+      "stageNumber": 2,
+      "displayOrder": 7,
+      "startDate": "2027-03-08",
+      "startTime": null,
+      "endDate": "2027-03-11",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 248,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 8,
+      "startDate": "2027-03-16",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 249,
+      "eventType": "ONBOARDING",
+      "stageName": "임용 예정",
+      "stageNumber": null,
+      "displayOrder": 9,
+      "startDate": "2027-04-01",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 27054000,
+    "fixedAllowance": 4080000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 740000,
+    "performanceBonus": 7845000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 31134000,
+    "totalStartingSalary": 39719000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

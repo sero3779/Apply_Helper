@@ -95,12 +95,25 @@
             if (kw) {
                 const famNames = (item.jobFamilyCodes || [])
                     .map(code => state.familyNameByCode.get(code) || "");
+                const trackMap = {
+                    GENERAL: "일반",
+                    VETERAN: "보훈 취업지원대상자 국가유공자",
+                    DISABILITY: "장애 장애인",
+                    HIGH_SCHOOL: "고졸",
+                    REGIONAL: "지역인재",
+                    TRANSFER: "이전지역"
+                };
+                const trackNames = (item.specialTracks || []).map(t => trackMap[t] || t);
+                const eduMap = { HIGH_SCHOOL: "고졸", ASSOCIATE: "초대졸", BACHELOR: "대졸", GRADUATE: "석사 박사", ANY: "학력무관" };
+                const eduNames = (item.educationLevels || []).map(e => eduMap[e] || e);
                 const hay = [
                     item.organizationName,
                     store.cleanOrgName(item.organizationName),
                     item.title,
                     ...(item.roleNames || []),
-                    ...famNames
+                    ...famNames,
+                    ...trackNames,
+                    ...eduNames
                 ].join(" ").toLowerCase();
                 if (!hay.includes(kw)) return false;
             }
@@ -143,10 +156,41 @@
         }
     }
 
+    function formatCardTrackLabel(item) {
+        const tracks = item.specialTracks || [];
+        const hasGen = tracks.includes("GENERAL");
+        const hasVet = tracks.includes("VETERAN");
+        const hasDis = tracks.includes("DISABILITY");
+        const hasHigh = tracks.includes("HIGH_SCHOOL") || (item.educationLevels || []).includes("HIGH_SCHOOL");
+
+        // Standalone special-track open recruitment
+        if (!hasGen) {
+            const parts = [];
+            if (hasVet) parts.push("보훈");
+            if (hasDis) parts.push("장애인");
+            if (hasHigh) parts.push("고졸");
+            if (parts.length > 0) {
+                return { text: parts.join("·"), exclusive: true };
+            }
+        }
+        // Combined general + special tracks
+        const extras = [];
+        if (hasVet) extras.push("보훈");
+        if (hasDis) extras.push("장애");
+        if (hasHigh && !(item.educationLevels || []).includes("BACHELOR") && !(item.educationLevels || []).includes("ANY")) {
+            extras.push("고졸");
+        }
+        if (extras.length > 0) {
+            return { text: extras.join("·"), exclusive: false };
+        }
+        return null;
+    }
+
     function renderJobCard(item) {
         const status = store.computePostingStatus(item);
         const orgDisplay = store.cleanOrgName(item.organizationName);
         const cycleLabel = store.extractCycleBadge(item);
+        const trackInfo = formatCardTrackLabel(item);
         const logoHtml = store.renderOrgLogoHtml(item.organizationId, item.organizationName);
 
         const datePart = item.applicationStartDate || item.applicationEndDate
@@ -162,6 +206,10 @@
                 ? " is-upcoming-card"
                 : " is-closed-card";
 
+        const trackTagHtml = trackInfo
+            ? `<span class="track-mini-tag${trackInfo.exclusive ? " is-exclusive" : ""}">${store.escapeHtml(trackInfo.text)}</span>`
+            : "";
+
         return `
             <a class="job-card${cardStateClass}" href="./detail.html?id=${encodeURIComponent(item.id)}">
                 <div class="job-card-ci-row">
@@ -172,6 +220,7 @@
                     <div class="job-card-title-group">
                         <h3 class="job-card-org-title">${store.escapeHtml(orgDisplay)}</h3>
                         <span class="cycle-tag">${store.escapeHtml(cycleLabel)}</span>
+                        ${trackTagHtml}
                     </div>
                     <svg class="job-card-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                         <path d="M7.5 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/>

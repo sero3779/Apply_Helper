@@ -1,0 +1,145 @@
+{
+  "id": 45,
+  "organizationId": 236,
+  "organizationName": "한국보건의료인국가시험원",
+  "orgType": "PUBLIC",
+  "title": "2026년도 제5차 정규직 신규직원 채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307093",
+  "applicationUrl": "https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?seq=4021",
+  "linkUrl": "https://www.kuksiwon.or.kr/notice/brd/m_51/view.do?seq=4021",
+  "publishedDate": "2026-11-18",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "REGIONAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": null,
+      "note": null
+    },
+    {
+      "code": "REGIONAL",
+      "label": "지역인재",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "전남",
+    "광주"
+  ],
+  "summary": "2026년도 제5차 정규직 신규직원 공개채용",
+  "totalRecruitmentCount": 1,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY"
+  ],
+  "jobRoles": [
+    {
+      "id": 172,
+      "name": "일반직(경영·사무)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 291,
+      "eventType": "APPLICATION",
+      "stageName": "입사지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-11-18",
+      "startTime": null,
+      "endDate": "2026-12-02",
+      "endTime": "16:00",
+      "scheduleText": null
+    },
+    {
+      "id": 292,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류심사 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-12-10",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 293,
+      "eventType": "APTITUDE_TEST",
+      "stageName": "인성검사",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-12-11",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 294,
+      "eventType": "INTERVIEW",
+      "stageName": "종합면접",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2026-12-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 295,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2026-12-21",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 296,
+      "eventType": "ONBOARDING",
+      "stageName": "임용 예정",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-01-04",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 22118000,
+    "fixedAllowance": 15782000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 860000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 37900000,
+    "totalStartingSalary": 38760000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

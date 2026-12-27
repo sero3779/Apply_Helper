@@ -619,6 +619,26 @@ button {
     flex-shrink: 0;
 }
 
+.track-mini-tag {
+    display: inline-flex;
+    align-items: center;
+    height: 19px;
+    padding: 0 6px;
+    border-radius: 5px;
+    background: #f2f4f6;
+    color: #4e5968;
+    font-size: 0.69rem;
+    font-weight: 600;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.track-mini-tag.is-exclusive {
+    background: #eef4ff;
+    color: #1b64da;
+    font-weight: 700;
+}
+
 /* Refined Soft-Tinted Status Pills (TDS Style) */
 .status-tag {
     display: inline-flex;
@@ -789,6 +809,39 @@ button {
     letter-spacing: -0.03em;
     line-height: 1.32;
     color: var(--ink);
+}
+
+.detail-hero-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.detail-meta-chips {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.detail-meta-chip {
+    display: inline-flex;
+    align-items: center;
+    height: 24px;
+    padding: 0 9px;
+    border-radius: 7px;
+    background: var(--bg-subtle);
+    color: var(--ink-secondary);
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.detail-meta-chip.is-track-accent {
+    background: var(--primary-soft);
+    color: var(--primary-ink);
+    font-weight: 700;
 }
 
 .source-link {

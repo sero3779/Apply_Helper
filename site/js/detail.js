@@ -115,6 +115,29 @@
         const safeLink = store.safeHttpUrl(posting.linkUrl);
         const orgDisplay = store.cleanOrgName(posting.organizationName);
 
+        const trackLabelMap = {
+            GENERAL: "일반",
+            VETERAN: "보훈",
+            DISABILITY: "장애인",
+            HIGH_SCHOOL: "고졸",
+            REGIONAL: "지역인재",
+            TRANSFER: "이전지역"
+        };
+        const empLabelMap = {
+            FULL_TIME: "정규직",
+            INTERN_CONVERSION: "채용형 인턴"
+        };
+        const empChips = (posting.employmentTypes || [])
+            .filter(e => empLabelMap[e])
+            .map(e => `<span class="detail-meta-chip">${store.escapeHtml(empLabelMap[e])}</span>`);
+        const trackChips = (posting.specialTracks || [])
+            .filter(t => trackLabelMap[t])
+            .map(t => {
+                const isSpecial = t === "VETERAN" || t === "DISABILITY" || t === "HIGH_SCHOOL";
+                return `<span class="detail-meta-chip${isSpecial ? " is-track-accent" : ""}">${store.escapeHtml(trackLabelMap[t])}</span>`;
+            });
+        const metaChipsHtml = [...empChips, ...trackChips].join("");
+
         els.header.innerHTML = `
             <div class="detail-ci-bar">
                 ${store.renderOrgLogoHtml(posting.organizationId, posting.organizationName, "is-lg")}
@@ -124,7 +147,10 @@
                 <div class="org-name">${store.escapeHtml(orgDisplay)}</div>
                 <h1>${store.escapeHtml(posting.title)}</h1>
             </div>
-            ${safeLink ? `<a class="source-link" href="${store.escapeHtml(safeLink)}" target="_blank" rel="noopener noreferrer">채용 공고 원문 보기 ↗</a>` : ""}
+            <div class="detail-hero-actions">
+                ${metaChipsHtml ? `<div class="detail-meta-chips">${metaChipsHtml}</div>` : ""}
+                ${safeLink ? `<a class="source-link" href="${store.escapeHtml(safeLink)}" target="_blank" rel="noopener noreferrer">채용 공고 원문 보기 ↗</a>` : ""}
+            </div>
         `;
 
         document.title = `${orgDisplay} · Apply Helper`;

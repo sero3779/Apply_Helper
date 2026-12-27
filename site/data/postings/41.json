@@ -1,0 +1,133 @@
+{
+  "id": 41,
+  "organizationId": 131,
+  "organizationName": "재단법인 건설기술교육원",
+  "orgType": "PUBLIC",
+  "title": "2027년 신입사원 정규직 신규채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307308",
+  "applicationUrl": "https://kicte.incruit.com/hire/viewhire.asp?projectid=105",
+  "linkUrl": "https://kicte.incruit.com/hire/viewhire.asp?projectid=105",
+  "publishedDate": "2026-11-26",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "REGIONAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": null,
+      "note": null
+    },
+    {
+      "code": "REGIONAL",
+      "label": "지역인재",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "서울",
+    "인천"
+  ],
+  "summary": "2027년 행정·사무직 신입사원 3명 공개채용",
+  "totalRecruitmentCount": 3,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY"
+  ],
+  "jobRoles": [
+    {
+      "id": 166,
+      "name": "행정·사무직",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 3
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 264,
+      "eventType": "APPLICATION",
+      "stageName": "지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-11-26",
+      "startTime": null,
+      "endDate": "2026-12-10",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 265,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-12-11",
+      "startTime": null,
+      "endDate": "2026-12-22",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 266,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-09",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 267,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-18",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 268,
+      "eventType": "ONBOARDING",
+      "stageName": "임용 예정",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-01-27",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 35000000,
+    "fixedAllowance": 0,
+    "performanceAllowance": 3014000,
+    "welfareBenefit": 1000000,
+    "performanceBonus": 4375000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 35000000,
+    "totalStartingSalary": 45139000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

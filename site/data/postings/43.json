@@ -1,0 +1,170 @@
+{
+  "id": 43,
+  "organizationId": 283,
+  "organizationName": "한국원자력안전기술원",
+  "orgType": "PUBLIC",
+  "title": "2027년 상반기 정규직 직원 채용(보훈제한경쟁)",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=307240",
+  "applicationUrl": "https://kins.recruiter.co.kr",
+  "linkUrl": "https://kins.recruiter.co.kr",
+  "publishedDate": "2026-11-19",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "ANY",
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "VETERAN"
+  ],
+  "trackDetails": [
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": null
+    }
+  ],
+  "workRegions": [
+    "대전"
+  ],
+  "summary": "2027년 상반기 보훈제한경쟁(취업지원대상자) 정규직 2명 공개채용 (정보기술·경영관리)",
+  "totalRecruitmentCount": 2,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY",
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 169,
+      "name": "경영관리(보훈)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 168,
+      "name": "정보기술(보훈)",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 275,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-11-19",
+      "startTime": null,
+      "endDate": "2026-12-04",
+      "endTime": "18:00",
+      "scheduleText": null
+    },
+    {
+      "id": 276,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "필기 대상자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2026-12-14",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 277,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기시험(NCS)",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2026-12-19",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 278,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2026-12-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 279,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류심사 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2026-12-31",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 280,
+      "eventType": "INTERVIEW",
+      "stageName": "전공면접",
+      "stageNumber": 1,
+      "displayOrder": 6,
+      "startDate": "2027-01-05",
+      "startTime": null,
+      "endDate": "2027-01-07",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 281,
+      "eventType": "APTITUDE_TEST",
+      "stageName": "인성검사",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-01-16",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 282,
+      "eventType": "INTERVIEW",
+      "stageName": "종합면접",
+      "stageNumber": 2,
+      "displayOrder": 8,
+      "startDate": "2027-01-26",
+      "startTime": null,
+      "endDate": "2027-01-27",
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 42949000,
+    "fixedAllowance": 480000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 1500000,
+    "performanceBonus": 7000000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 43429000,
+    "totalStartingSalary": 51929000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}
