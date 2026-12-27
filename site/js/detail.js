@@ -114,11 +114,10 @@
         });
         const safeLink = store.safeHttpUrl(posting.linkUrl);
         const orgDisplay = store.cleanOrgName(posting.organizationName);
-        const badge = store.orgBadgeInfo(posting.organizationName);
 
         els.header.innerHTML = `
             <div class="detail-hero-row">
-                <span class="org-monogram is-lg theme-${badge.theme}" aria-hidden="true">${store.escapeHtml(badge.label)}</span>
+                ${store.renderOrgLogoHtml(posting.organizationId, posting.organizationName, "is-lg")}
                 <div class="detail-hero-copy">
                     <div class="detail-top-meta">
                         <span class="org-name">${store.escapeHtml(orgDisplay)}</span>
@@ -433,7 +432,11 @@
         }
 
         try {
-            posting = await store.getPosting(postingId);
+            const [loadedPosting] = await Promise.all([
+                store.getPosting(postingId),
+                store.getLogoManifest()
+            ]);
+            posting = loadedPosting;
             (posting.recruitmentEvents || []).forEach(ev => {
                 if (ev.startDate) selectedEventIds.add(ev.id);
             });

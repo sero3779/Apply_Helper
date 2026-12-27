@@ -5,6 +5,7 @@
     const cache = {
         meta: null,
         catalog: null,
+        logos: null,
         postings: new Map()
     };
 
@@ -28,6 +29,17 @@
             cache.catalog = await fetchJson("./data/catalog.json");
         }
         return cache.catalog;
+    }
+
+    async function getLogoManifest() {
+        if (!cache.logos) {
+            try {
+                cache.logos = await fetchJson("./assets/logos/manifest.json");
+            } catch (_) {
+                cache.logos = {};
+            }
+        }
+        return cache.logos;
     }
 
     async function getPosting(id) {
@@ -312,9 +324,26 @@
         }
     }
 
+    function renderOrgLogoHtml(orgId, orgName, sizeClass = "") {
+        const badge = orgBadgeInfo(orgName);
+        const logoUrl = cache.logos && cache.logos[String(orgId)];
+        const extra = sizeClass ? ` ${sizeClass}` : "";
+        if (logoUrl) {
+            return `
+                <span class="org-logo-box${extra}" aria-hidden="true">
+                    <img src="${escapeHtml(logoUrl)}" alt="" loading="lazy" decoding="async"
+                         onerror="this.parentElement.classList.add('is-fallback');this.remove();">
+                    <span class="org-monogram${extra} theme-${badge.theme} org-logo-fallback">${escapeHtml(badge.label)}</span>
+                </span>
+            `;
+        }
+        return `<span class="org-monogram${extra} theme-${badge.theme}" aria-hidden="true">${escapeHtml(badge.label)}</span>`;
+    }
+
     window.ApplyHelperStore = {
         getMeta,
         getCatalog,
+        getLogoManifest,
         getPosting,
         getBasketIds,
         setBasketIds,
@@ -329,6 +358,7 @@
         extractCycleBadge,
         shortTrackSummary,
         orgBadgeInfo,
+        renderOrgLogoHtml,
         stageAccent,
         compactDate,
         fullKoreanDate,

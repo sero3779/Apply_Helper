@@ -147,7 +147,7 @@
         const status = store.computePostingStatus(item);
         const orgDisplay = store.cleanOrgName(item.organizationName);
         const cycleLabel = store.extractCycleBadge(item);
-        const badge = store.orgBadgeInfo(item.organizationName);
+        const logoHtml = store.renderOrgLogoHtml(item.organizationId, item.organizationName);
 
         const datePart = item.applicationStartDate || item.applicationEndDate
             ? `접수 ${shortMd(item.applicationStartDate)} ~ ${shortMd(item.applicationEndDate || item.applicationStartDate)}`
@@ -165,7 +165,7 @@
         return `
             <a class="job-card${cardStateClass}" href="./detail.html?id=${encodeURIComponent(item.id)}">
                 <div class="job-card-head">
-                    <span class="org-monogram theme-${badge.theme}" aria-hidden="true">${store.escapeHtml(badge.label)}</span>
+                    ${logoHtml}
                     <div class="job-card-main">
                         <div class="job-card-top">
                             <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
@@ -316,7 +316,11 @@
         updateGoogleHeaderUi();
         restoreFromUrl();
         try {
-            const [meta, catalog] = await Promise.all([store.getMeta(), store.getCatalog()]);
+            const [meta, catalog] = await Promise.all([
+                store.getMeta(),
+                store.getCatalog(),
+                store.getLogoManifest()
+            ]);
             (meta.jobFamilies || []).forEach(f => state.familyNameByCode.set(f.code, f.name));
             state.items = catalog.items || [];
             applyFiltersAndRender();

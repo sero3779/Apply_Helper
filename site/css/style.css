@@ -512,6 +512,50 @@ button {
     color: #4e5968;
 }
 
+/* Official Organization Logo Box (Wanted / Toss Clean White Tile) */
+.org-logo-box {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    padding: 4px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid #eceef2;
+    overflow: hidden;
+    flex-shrink: 0;
+    user-select: none;
+}
+
+.org-logo-box.is-lg {
+    width: 56px;
+    height: 56px;
+    padding: 5px;
+    border-radius: 14px;
+}
+
+.org-logo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.org-logo-fallback {
+    display: none;
+}
+
+.org-logo-box.is-fallback {
+    border: none;
+    padding: 0;
+    background: transparent;
+}
+
+.org-logo-box.is-fallback .org-logo-fallback {
+    display: inline-flex;
+}
+
 /* Clean 3-Column Collection Grid */
 .job-list {
     display: grid;
