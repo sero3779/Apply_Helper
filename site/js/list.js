@@ -164,14 +164,14 @@
 
         return `
             <a class="job-card${cardStateClass}" href="./detail.html?id=${encodeURIComponent(item.id)}">
-                <div class="job-card-head">
+                <div class="job-card-ci-row">
                     ${logoHtml}
-                    <div class="job-card-main">
-                        <div class="job-card-top">
-                            <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
-                            <span class="cycle-tag">${store.escapeHtml(cycleLabel)}</span>
-                        </div>
+                    <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
+                </div>
+                <div class="job-card-body-row">
+                    <div class="job-card-title-group">
                         <h3 class="job-card-org-title">${store.escapeHtml(orgDisplay)}</h3>
+                        <span class="cycle-tag">${store.escapeHtml(cycleLabel)}</span>
                     </div>
                     <svg class="job-card-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
                         <path d="M7.5 5l5 5-5 5" stroke-linecap="round" stroke-linejoin="round"/>

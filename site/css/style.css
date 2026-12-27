@@ -512,51 +512,57 @@ button {
     color: #4e5968;
 }
 
-/* Official Organization Logo Box (Wanted / Toss Clean White Tile) */
-.org-logo-box {
+/* Horizontal Official ALIO CI Slot (~3.5:1 - 6:1 Native Aspect Ratio) */
+.org-ci-slot {
     display: inline-flex;
     align-items: center;
-    justify-content: center;
-    width: 46px;
-    height: 46px;
-    padding: 4px;
-    border-radius: 12px;
-    background: #ffffff;
-    border: 1px solid #eceef2;
-    overflow: hidden;
-    flex-shrink: 0;
+    justify-content: flex-start;
+    height: 32px;
+    max-width: 196px;
+    flex: 1;
+    min-width: 0;
     user-select: none;
 }
 
-.org-logo-box.is-lg {
-    width: 56px;
-    height: 56px;
-    padding: 5px;
-    border-radius: 14px;
+.org-ci-slot.is-lg {
+    height: 40px;
+    max-width: 248px;
 }
 
-.org-logo-box img {
-    width: 100%;
-    height: 100%;
+.org-ci-slot img {
+    max-height: 28px;
+    max-width: 100%;
+    width: auto;
+    height: auto;
     object-fit: contain;
+    object-position: left center;
     display: block;
+}
+
+.org-ci-slot.is-lg img {
+    max-height: 36px;
 }
 
 .org-logo-fallback {
     display: none;
 }
 
-.org-logo-box.is-fallback {
-    border: none;
-    padding: 0;
-    background: transparent;
-}
-
-.org-logo-box.is-fallback .org-logo-fallback {
+.org-ci-slot.is-fallback .org-logo-fallback {
     display: inline-flex;
+    width: auto;
+    height: 28px;
+    padding: 0 10px;
+    border-radius: 8px;
+    font-size: 0.78rem;
 }
 
-/* Clean 3-Column Collection Grid */
+.org-ci-slot.is-lg.is-fallback .org-logo-fallback {
+    height: 34px;
+    padding: 0 12px;
+    font-size: 0.86rem;
+}
+
+/* Clean 3-Column Collection Grid (Horizontal CI Editorial Card) */
 .job-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -569,50 +575,56 @@ button {
     background: var(--bg);
     border: 1px solid var(--border);
     border-radius: 16px;
-    padding: 18px 18px 16px;
-    min-height: 112px;
+    padding: 18px 20px 15px;
+    min-height: 132px;
     box-shadow: var(--shadow-card);
     transition: border-color 0.16s, box-shadow 0.16s, transform 0.16s;
 }
 
 .job-card:hover {
-    border-color: rgba(25, 31, 40, 0.12);
+    border-color: rgba(25, 31, 40, 0.13);
     box-shadow: var(--shadow-hover);
     transform: translateY(-2px);
 }
 
-.job-card-head {
+.job-card-ci-row {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     gap: 12px;
-    margin-bottom: 13px;
+    margin-bottom: 14px;
 }
 
-.job-card-main {
-    flex: 1;
-    min-width: 0;
-}
-
-.job-card-top {
+.job-card-body-row {
     display: flex;
     align-items: center;
-    gap: 6px;
-    margin-bottom: 4px;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.job-card-title-group {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    min-width: 0;
+    flex: 1;
 }
 
 .cycle-tag {
-    font-size: 0.73rem;
+    font-size: 0.76rem;
     font-weight: 600;
     color: var(--ink-muted);
     white-space: nowrap;
+    flex-shrink: 0;
 }
 
 /* Refined Soft-Tinted Status Pills (TDS Style) */
 .status-tag {
     display: inline-flex;
     align-items: center;
-    height: 21px;
-    padding: 0 7px;
+    height: 22px;
+    padding: 0 8px;
     border-radius: 6px;
     font-size: 0.72rem;
     font-weight: 700;
@@ -642,7 +654,7 @@ button {
 
 .job-card-org-title {
     margin: 0;
-    font-size: 1.03rem;
+    font-size: 0.96rem;
     font-weight: 700;
     letter-spacing: -0.025em;
     line-height: 1.3;
@@ -711,7 +723,7 @@ button {
 }
 
 .skeleton-row {
-    height: 112px;
+    height: 132px;
     border-radius: 16px;
     background: linear-gradient(90deg, #ffffff 25%, #f0f2f5 37%, #ffffff 63%);
     background-size: 400% 100%;
@@ -749,37 +761,33 @@ button {
     margin-bottom: 20px;
 }
 
-.detail-hero-row {
+.detail-ci-bar {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     gap: 16px;
-    margin-bottom: 14px;
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #f2f4f6;
 }
 
 .detail-hero-copy {
-    flex: 1;
-    min-width: 0;
-}
-
-.detail-top-meta {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 5px;
+    margin-bottom: 16px;
 }
 
 .org-name {
-    font-size: 0.9rem;
+    font-size: 0.88rem;
     font-weight: 700;
     color: var(--ink-secondary);
+    margin-bottom: 5px;
 }
 
 .detail-top h1 {
     margin: 0;
-    font-size: 1.5rem;
+    font-size: 1.48rem;
     font-weight: 800;
     letter-spacing: -0.03em;
-    line-height: 1.3;
+    line-height: 1.32;
     color: var(--ink);
 }
 

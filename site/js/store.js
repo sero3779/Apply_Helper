@@ -330,14 +330,14 @@
         const extra = sizeClass ? ` ${sizeClass}` : "";
         if (logoUrl) {
             return `
-                <span class="org-logo-box${extra}" aria-hidden="true">
+                <span class="org-ci-slot${extra}" aria-hidden="true">
                     <img src="${escapeHtml(logoUrl)}" alt="" loading="lazy" decoding="async"
                          onerror="this.parentElement.classList.add('is-fallback');this.remove();">
                     <span class="org-monogram${extra} theme-${badge.theme} org-logo-fallback">${escapeHtml(badge.label)}</span>
                 </span>
             `;
         }
-        return `<span class="org-monogram${extra} theme-${badge.theme}" aria-hidden="true">${escapeHtml(badge.label)}</span>`;
+        return `<span class="org-ci-slot${extra} is-fallback" aria-hidden="true"><span class="org-monogram${extra} theme-${badge.theme} org-logo-fallback">${escapeHtml(badge.label)}</span></span>`;
     }
 
     window.ApplyHelperStore = {

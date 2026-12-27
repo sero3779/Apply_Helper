@@ -116,15 +116,13 @@
         const orgDisplay = store.cleanOrgName(posting.organizationName);
 
         els.header.innerHTML = `
-            <div class="detail-hero-row">
+            <div class="detail-ci-bar">
                 ${store.renderOrgLogoHtml(posting.organizationId, posting.organizationName, "is-lg")}
-                <div class="detail-hero-copy">
-                    <div class="detail-top-meta">
-                        <span class="org-name">${store.escapeHtml(orgDisplay)}</span>
-                        <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
-                    </div>
-                    <h1>${store.escapeHtml(posting.title)}</h1>
-                </div>
+                <span class="status-tag ${status.badgeClass}">${store.escapeHtml(status.label)}</span>
+            </div>
+            <div class="detail-hero-copy">
+                <div class="org-name">${store.escapeHtml(orgDisplay)}</div>
+                <h1>${store.escapeHtml(posting.title)}</h1>
             </div>
             ${safeLink ? `<a class="source-link" href="${store.escapeHtml(safeLink)}" target="_blank" rel="noopener noreferrer">채용 공고 원문 보기 ↗</a>` : ""}
         `;
