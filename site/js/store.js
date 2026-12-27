@@ -287,17 +287,13 @@
             label = base.slice(0, 2);
         }
 
-        let theme = "blue";
-        if (/은행|금융|보증|보험|예탁|코스콤|증권|벤처|투자|자산|기금/.test(clean)) {
-            theme = "emerald";
+        let theme = "stone";
+        if (/발전|전력|원자력|가스|석유|에너지|광해/.test(clean)) {
+            theme = "blue";
+        } else if (/은행|금융|보증|보험|예탁|코스콤|증권|벤처|투자|자산|기금|선박|해양|농어촌|농수산|수자원|환경/.test(clean)) {
+            theme = "teal";
         } else if (/공항|도로|토지|주택|철도|교통|도시|항만/.test(clean)) {
             theme = "indigo";
-        } else if (/선박|해양|농어촌|농수산|수자원|환경|산림|수목|어촌/.test(clean)) {
-            theme = "teal";
-        } else if (/건강|복지|고용|장학|병원|의료|교육|문화|랜드|관광|체육/.test(clean)) {
-            theme = "coral";
-        } else if (/발전|전력|원자력|가스|석유|에너지|광해/.test(clean)) {
-            theme = "amber";
         }
         return { label, theme };
     }
@@ -305,18 +301,14 @@
     function stageAccent(eventType) {
         switch (eventType) {
             case "APPLICATION":
-                return "stage-blue";
             case "WRITTEN_EXAM":
             case "CODING_TEST":
             case "APTITUDE_TEST":
-                return "stage-indigo";
             case "INTERVIEW":
-                return "stage-amber";
             case "FINAL_RESULT":
-            case "ONBOARDING":
-                return "stage-emerald";
+                return "stage-major";
             default:
-                return "stage-sky";
+                return "stage-minor";
         }
     }
 
