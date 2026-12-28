@@ -1,0 +1,164 @@
+{
+  "id": 62,
+  "organizationId": 96,
+  "organizationName": "분당서울대학교병원",
+  "orgType": "HOSPITAL_RESEARCH",
+  "title": "분당서울대학교병원 신입(사무직) 직원 채용공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308260",
+  "applicationUrl": "http://snubh.recruiter.co.kr",
+  "linkUrl": "http://snubh.recruiter.co.kr",
+  "publishedDate": "2026-12-22",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME",
+    "INTERN_CONVERSION"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 4,
+      "note": "일반직인턴 사무직(법학/상경)"
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": "취업지원대상자 우대"
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": null,
+      "note": "장애인 우대"
+    }
+  ],
+  "workRegions": [
+    "경기"
+  ],
+  "summary": "분당서울대학교병원 신입 사무직 4명 정규직 채용(일반직인턴 후 정규직 임용, 법학/상경계열)",
+  "totalRecruitmentCount": 4,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY"
+  ],
+  "jobRoles": [
+    {
+      "id": 226,
+      "name": "사무직(법학·상경계열)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 4
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 386,
+      "eventType": "APPLICATION",
+      "stageName": "온라인 지원서 접수 및 서류전형",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-22",
+      "startTime": null,
+      "endDate": "2026-12-31",
+      "endTime": "18:00:00",
+      "scheduleText": null
+    },
+    {
+      "id": 387,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-06",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 388,
+      "eventType": "APTITUDE_TEST",
+      "stageName": "직무역량검사(온라인 AI)",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-06",
+      "startTime": null,
+      "endDate": "2027-01-08",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 389,
+      "eventType": "OTHER",
+      "stageName": "직무역량검사 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 390,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기시험(오프라인)",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-01-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 391,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기시험 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-02-02",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 392,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-02-11",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 29952000,
+    "fixedAllowance": 13772000,
+    "performanceAllowance": 445000,
+    "welfareBenefit": 275000,
+    "performanceBonus": 143000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 43724000,
+    "totalStartingSalary": 44587000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}
