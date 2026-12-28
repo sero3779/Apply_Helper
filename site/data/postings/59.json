@@ -1,0 +1,192 @@
+{
+  "id": 59,
+  "organizationId": 206,
+  "organizationName": "한국농촌경제연구원",
+  "orgType": "PUBLIC",
+  "title": "2027년도 상반기 정규직 공개모집",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308217",
+  "applicationUrl": "https://krei.recruiter.co.kr",
+  "linkUrl": "https://krei.recruiter.co.kr",
+  "publishedDate": "2026-12-21",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY",
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "GRADUATE"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY",
+    "REGIONAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 4,
+      "note": "일반공채"
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": "취업지원대상자 관계법령 가점 우대"
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": null,
+      "note": "장애인 우대"
+    },
+    {
+      "code": "REGIONAL",
+      "label": "지역인재",
+      "recruitmentCount": null,
+      "note": "광주·전남 지역인재 서류 5% 가점 우대"
+    }
+  ],
+  "workRegions": [
+    "전남"
+  ],
+  "summary": null,
+  "totalRecruitmentCount": 4,
+  "jobFamilyCodes": [
+    "RESEARCH_RND"
+  ],
+  "jobRoles": [
+    {
+      "id": 223,
+      "name": "FTA이행지원 전담연구원(경제 분야)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 220,
+      "name": "부연구위원(경제 분야)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 221,
+      "name": "부연구위원(농촌정책 분야)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 222,
+      "name": "연구원(경제 분야)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 363,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-21",
+      "startTime": null,
+      "endDate": "2027-01-11",
+      "endTime": "13:00",
+      "scheduleText": null
+    },
+    {
+      "id": 364,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 365,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-20",
+      "startTime": null,
+      "endDate": "2027-01-22",
+      "endTime": null,
+      "scheduleText": "연구원, FTA전담 대상"
+    },
+    {
+      "id": 366,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-29",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 367,
+      "eventType": "INTERVIEW",
+      "stageName": "면접전형(논문발표/개별면접)",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-02-01",
+      "startTime": null,
+      "endDate": "2027-02-05",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 368,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-02-19",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 369,
+      "eventType": "ONBOARDING",
+      "stageName": "임용 예정",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-02-28",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 43356000,
+    "fixedAllowance": 0,
+    "performanceAllowance": 0,
+    "welfareBenefit": 0,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 43356000,
+    "totalStartingSalary": 43356000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

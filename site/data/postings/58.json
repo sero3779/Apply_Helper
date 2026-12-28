@@ -1,0 +1,156 @@
+{
+  "id": 58,
+  "organizationId": 70,
+  "organizationName": "국토연구원",
+  "orgType": "PUBLIC",
+  "title": "2026년 3급행정원(정보보안·개인정보보호) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308404",
+  "applicationUrl": "https://www.krihs.re.kr",
+  "linkUrl": "https://www.krihs.re.kr",
+  "publishedDate": "2026-12-28",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "BACHELOR"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "DISABILITY"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 1,
+      "note": "일반공채"
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": null,
+      "note": "장애인 전형단계별 5% 가점 우대"
+    }
+  ],
+  "workRegions": [
+    "세종"
+  ],
+  "summary": null,
+  "totalRecruitmentCount": 1,
+  "jobFamilyCodes": [
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 219,
+      "name": "정보보안·개인정보보호(3급행정원)",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 356,
+      "eventType": "APPLICATION",
+      "stageName": "서류접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-28",
+      "startTime": null,
+      "endDate": "2027-01-11",
+      "endTime": "18:00",
+      "scheduleText": null
+    },
+    {
+      "id": 357,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-26",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 358,
+      "eventType": "APTITUDE_TEST",
+      "stageName": "온라인 인성검사",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-27",
+      "startTime": null,
+      "endDate": "2027-02-03",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 359,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "영어시험(오프라인)",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-02-10",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "서류합격자 중 영어성적 미제출자"
+    },
+    {
+      "id": 360,
+      "eventType": "INTERVIEW",
+      "stageName": "전공 및 일반면접전형",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-02-22",
+      "startTime": null,
+      "endDate": "2027-02-26",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 361,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-03-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "이후 예정"
+    },
+    {
+      "id": 362,
+      "eventType": "ONBOARDING",
+      "stageName": "임용 예정",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-04-01",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027년 4월 중"
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 32263000,
+    "fixedAllowance": 1560000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 110000,
+    "performanceBonus": 13827000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 33823000,
+    "totalStartingSalary": 47760000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

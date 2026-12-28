@@ -1,0 +1,238 @@
+{
+  "id": 54,
+  "organizationId": 62,
+  "organizationName": "국방기술진흥연구소",
+  "orgType": "PUBLIC",
+  "title": "2026년 하반기 채용형인턴 모집 공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308419",
+  "applicationUrl": "https://www.krit.re.kr",
+  "linkUrl": "https://www.krit.re.kr",
+  "publishedDate": "2026-12-28",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "INTERN_CONVERSION"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR",
+    "MASTER_PHD"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 27,
+      "note": "일반공채(장애인 필기 10% 가점, 보훈 5~10% 가점)"
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": "취업지원대상자 전형별 5~10% 가점 우대"
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": null,
+      "note": "장애인 필기전형 10% 가점 우대"
+    }
+  ],
+  "workRegions": [
+    "경남",
+    "대전",
+    "서울"
+  ],
+  "summary": null,
+  "totalRecruitmentCount": 27,
+  "jobFamilyCodes": [
+    "ELECTRICAL_ELECTRONICS",
+    "IT_DEVELOPMENT",
+    "RESEARCH_RND",
+    "BUSINESS_STRATEGY",
+    "LOGISTICS_TRADE",
+    "CHEMICAL_BIO",
+    "FINANCE_ACCOUNTING",
+    "ENV_ENERGY_SAFETY"
+  ],
+  "jobRoles": [
+    {
+      "id": 198,
+      "name": "전기전자·반도체공학",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 5
+    },
+    {
+      "id": 199,
+      "name": "전기·전자·컴퓨터",
+      "jobFamilyCode": "ELECTRICAL_ELECTRONICS",
+      "jobFamilyName": "전기·전자·반도체",
+      "recruitmentCount": 4
+    },
+    {
+      "id": 205,
+      "name": "정보시스템 구축·운영",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 202,
+      "name": "공학·자연과학",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 204,
+      "name": "대외협력 및 해외방산시장 분석",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 203,
+      "name": "방산수출 지원 및 산업협력",
+      "jobFamilyCode": "LOGISTICS_TRADE",
+      "jobFamilyName": "물류·무역·유통",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 197,
+      "name": "인공지능공학",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 206,
+      "name": "정보시스템 AI·데이터관리",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 200,
+      "name": "화공·고분자·에너지·재료",
+      "jobFamilyCode": "CHEMICAL_BIO",
+      "jobFamilyName": "화학·바이오·제약",
+      "recruitmentCount": 2
+    },
+    {
+      "id": 207,
+      "name": "방산펀드 연구/조사 및 사업관리",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 208,
+      "name": "안전관리자",
+      "jobFamilyCode": "ENV_ENERGY_SAFETY",
+      "jobFamilyName": "환경·에너지·안전",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 201,
+      "name": "전산학·컴퓨터공학",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 331,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-28",
+      "startTime": "15:00",
+      "endDate": "2027-01-11",
+      "endTime": "15:00",
+      "scheduleText": null
+    },
+    {
+      "id": 332,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기전형(NCS)",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-17",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "장소: 진주, 서울"
+    },
+    {
+      "id": 333,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-20",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 334,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-27",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 335,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 면접전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-02-04",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 336,
+      "eventType": "ONBOARDING",
+      "stageName": "입사(임용) 예정",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-03-29",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 30562000,
+    "fixedAllowance": 396000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 1490000,
+    "performanceBonus": 17769000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 30958000,
+    "totalStartingSalary": 50217000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

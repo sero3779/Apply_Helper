@@ -1,0 +1,171 @@
+{
+  "id": 60,
+  "organizationId": 336,
+  "organizationName": "한국해양수산개발원",
+  "orgType": "PUBLIC",
+  "title": "2027년 제1차 정규직 연구직(박사) 공개채용",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308136",
+  "applicationUrl": "https://kmi.recruiter.co.kr",
+  "linkUrl": "https://kmi.recruiter.co.kr",
+  "publishedDate": "2026-12-16",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY",
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "GRADUATE"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY",
+    "REGIONAL"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 1,
+      "note": "일반공채"
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": "취업지원대상자 우대"
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": null,
+      "note": "장애인 우대"
+    },
+    {
+      "code": "REGIONAL",
+      "label": "지역인재",
+      "recruitmentCount": null,
+      "note": "이전 지역인재(부산) 서류 5% 가점 우대"
+    }
+  ],
+  "workRegions": [
+    "부산"
+  ],
+  "summary": null,
+  "totalRecruitmentCount": 1,
+  "jobFamilyCodes": [
+    "RESEARCH_RND"
+  ],
+  "jobRoles": [
+    {
+      "id": 224,
+      "name": "연구직(박사·글로벌 해양수산 정책연구)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 370,
+      "eventType": "APPLICATION",
+      "stageName": "원서접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-16",
+      "startTime": null,
+      "endDate": "2027-01-07",
+      "endTime": "13:00",
+      "scheduleText": null
+    },
+    {
+      "id": 371,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-02-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 372,
+      "eventType": "INTERVIEW",
+      "stageName": "1차 면접전형(연구·역량 인터뷰)",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-03-16",
+      "startTime": null,
+      "endDate": "2027-03-19",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 373,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 면접 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-03-25",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 374,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 면접전형(논문발표/심층면접)",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-04-08",
+      "startTime": null,
+      "endDate": "2027-04-09",
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 375,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-04-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": null
+    },
+    {
+      "id": 376,
+      "eventType": "ONBOARDING",
+      "stageName": "임용 예정",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-04-20",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027년 4월 중"
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 27054000,
+    "fixedAllowance": 4080000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 740000,
+    "performanceBonus": 7845000,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 31134000,
+    "totalStartingSalary": 39719000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}
