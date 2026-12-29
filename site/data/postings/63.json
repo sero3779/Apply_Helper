@@ -1,0 +1,176 @@
+{
+  "id": 63,
+  "organizationId": 286,
+  "organizationName": "한국원자력통제기술원",
+  "orgType": "PUBLIC",
+  "title": "2027년도 한국원자력통제기술원 정규직 채용 공고(연구직)",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308316",
+  "applicationUrl": "https://kinac.recruiter.co.kr",
+  "linkUrl": "https://kinac.recruiter.co.kr",
+  "publishedDate": "2026-12-23",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR",
+    "GRADUATE"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 4,
+      "note": "연구직 원자력통제 (이공계열 학사·석사)"
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": "취업지원대상자 전 전형 5% 또는 10% 가점"
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": null,
+      "note": "장애인 전 전형 5% 가점"
+    }
+  ],
+  "workRegions": [
+    "대전"
+  ],
+  "summary": "원자력안전위원회 산하 한국원자력통제기술원(KINAC) 2027년도 정규직(연구직 원자력통제분야 4명) 신입 공개채용. 대전 본원 근무, 서류-인성검사/토론면접-심층면접 전형.",
+  "totalRecruitmentCount": 4,
+  "jobFamilyCodes": [
+    "ENV_ENERGY_SAFETY"
+  ],
+  "jobRoles": [
+    {
+      "id": 227,
+      "name": "연구직(원자력통제)",
+      "jobFamilyCode": "ENV_ENERGY_SAFETY",
+      "jobFamilyName": "환경·에너지·안전",
+      "recruitmentCount": 4
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 393,
+      "eventType": "APPLICATION",
+      "stageName": "원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-23",
+      "startTime": null,
+      "endDate": "2027-01-06",
+      "endTime": "18:00:00",
+      "scheduleText": "2026.12.23(수) ~ 2027.01.06(수) 18:00 (온라인 채용 홈페이지)"
+    },
+    {
+      "id": 394,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "1차 서류심사 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-15",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.01.15(금) (예정) 10배수 선발"
+    },
+    {
+      "id": 395,
+      "eventType": "APTITUDE_TEST",
+      "stageName": "2차 인성검사(온라인)",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-20",
+      "startTime": "10:00:00",
+      "endDate": "2027-01-21",
+      "endTime": "22:00:00",
+      "scheduleText": "2027.01.20(수) 10:00 ~ 2027.01.21(목) 22:00 (온라인 응시)"
+    },
+    {
+      "id": 396,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 토론면접",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-22",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.01.22(금) (예정) 조별 주제토론"
+    },
+    {
+      "id": 397,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "2차 시험 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-01-27",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.01.27(수) (예정) 4배수 선발"
+    },
+    {
+      "id": 398,
+      "eventType": "INTERVIEW",
+      "stageName": "3차 심층면접(직무·종합면접)",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-02-04",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.02.04(목) PT발표 및 인바스켓 면접"
+    },
+    {
+      "id": 399,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "3차 시험 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-02-11",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.02.11(목) (예정) 1배수 선발"
+    },
+    {
+      "id": 400,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 8,
+      "startDate": "2027-02-24",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.02.24(수) (예정)"
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 48870000,
+    "fixedAllowance": 2400000,
+    "performanceAllowance": 0,
+    "welfareBenefit": 2350000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 51270000,
+    "totalStartingSalary": 53620000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

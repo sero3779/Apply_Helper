@@ -1,0 +1,152 @@
+{
+  "id": 65,
+  "organizationId": 53,
+  "organizationName": "국립중앙의료원",
+  "orgType": "HOSPITAL_RESEARCH",
+  "title": "제2026-491호 국립중앙의료원 사무행정직 직원 채용 공고",
+  "sourceType": "ALIO",
+  "sourceUrl": "https://job.alio.go.kr/recruitview.do?idx=308251",
+  "applicationUrl": "https://nmc.recruiter.co.kr",
+  "linkUrl": "https://nmc.recruiter.co.kr",
+  "publishedDate": "2026-12-22",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY",
+    "EXPERIENCED"
+  ],
+  "educationLevels": [
+    "ANY"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 5,
+      "note": "사무행정직 6급 행정(경영기획, 인사노무, 채용, 계약, 물류, 사업운영관리)"
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": "취업지원 대상자 법정 우대"
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": null,
+      "note": "장애인 우대(장애인 증명서 제출)"
+    }
+  ],
+  "workRegions": [
+    "서울"
+  ],
+  "summary": "보건복지부 산하 공공의료기관 국립중앙의료원 2026-491호 사무행정직 6급(행정 5명) 정규직 신규직원 채용. 서울 중구 본원 근무. 서류전형-오프라인 NCS 필기시험-온라인 역량검사-1차 면접-2차 면접 전형.",
+  "totalRecruitmentCount": 5,
+  "jobFamilyCodes": [
+    "BUSINESS_STRATEGY"
+  ],
+  "jobRoles": [
+    {
+      "id": 232,
+      "name": "사무행정직 6급(행정)",
+      "jobFamilyCode": "BUSINESS_STRATEGY",
+      "jobFamilyName": "경영·기획·사무",
+      "recruitmentCount": 5
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 409,
+      "eventType": "APPLICATION",
+      "stageName": "원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-22",
+      "startTime": null,
+      "endDate": "2027-01-05",
+      "endTime": "23:59:00",
+      "scheduleText": "2026.12.22(화) ~ 2027.01.05(화) 23:59 (온라인 지원 nmc.recruiter.co.kr)"
+    },
+    {
+      "id": 410,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "1차 서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-08",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.01.08(금) 응시자격 정량/적부 평가"
+    },
+    {
+      "id": 411,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "2차 필기시험",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-16",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.01.16(토) 오프라인 NCS 기반 직업기초능력평가(50문항)"
+    },
+    {
+      "id": 412,
+      "eventType": "APTITUDE_TEST",
+      "stageName": "3차 온라인 통합역량검사(인성검사)",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-23",
+      "startTime": null,
+      "endDate": "2027-01-29",
+      "endTime": null,
+      "scheduleText": "2027.01.23(토) ~ 2027.01.29(금) 온라인 인성/역량검사"
+    },
+    {
+      "id": 413,
+      "eventType": "INTERVIEW",
+      "stageName": "4차 1차면접",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-02-10",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.02.10(수) 직무수행 및 직업기초능력 평가 (구술면접)"
+    },
+    {
+      "id": 414,
+      "eventType": "FINAL_RESULT",
+      "stageName": "5차 2차면접 및 최종발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-02-23",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.02.23(화) 발전가능성 종합평가 후 최종합격자 선발"
+    }
+  ],
+  "salary": {
+    "salaryBaseYear": 2026,
+    "baseSalary": 26501000,
+    "fixedAllowance": 8834000,
+    "performanceAllowance": 2751000,
+    "welfareBenefit": 580000,
+    "performanceBonus": 0,
+    "managementEvaluationBonus": 0,
+    "realStartingSalary": 35335000,
+    "totalStartingSalary": 38666000
+  },
+  "stageStatistics": [],
+  "viewCount": 0
+}

@@ -1,0 +1,190 @@
+{
+  "id": 64,
+  "organizationId": 358,
+  "organizationName": "과학기술인공제회",
+  "orgType": "FINANCE",
+  "title": "2027년 과학기술인공제회 신입직원 채용공고",
+  "sourceType": "DIRECT_PDF",
+  "sourceUrl": "https://sema.career.co.kr/jobs/jobs_view.asp?ID=1003",
+  "applicationUrl": "https://sema.career.co.kr",
+  "linkUrl": "https://sema.career.co.kr",
+  "publishedDate": "2026-12-23",
+  "requiresCoverLetter": false,
+  "employmentTypes": [
+    "FULL_TIME"
+  ],
+  "careerLevels": [
+    "ENTRY"
+  ],
+  "educationLevels": [
+    "BACHELOR",
+    "GRADUATE"
+  ],
+  "specialTracks": [
+    "GENERAL",
+    "VETERAN",
+    "DISABILITY"
+  ],
+  "trackDetails": [
+    {
+      "code": "GENERAL",
+      "label": "일반",
+      "recruitmentCount": 6,
+      "note": "신입직(일반직 7급) 상경 3명, 법정 1명, 이공계 1명, 정보화 1명"
+    },
+    {
+      "code": "VETERAN",
+      "label": "보훈",
+      "recruitmentCount": null,
+      "note": "취업지원대상자 법정 우대"
+    },
+    {
+      "code": "DISABILITY",
+      "label": "장애인",
+      "recruitmentCount": null,
+      "note": "장애인 1·2차 면접 5% 가점 및 편의지원 제공"
+    }
+  ],
+  "workRegions": [
+    "서울"
+  ],
+  "summary": "과학기술정보통신부 산하 법정공제기관 과학기술인공제회 2027년 신입직원(일반직 7급 총 6명) 공개채용. 서울 강남구 본회 근무, 초임 연봉 약 4,600만 원. 상경(3명), 법정(1명), 이공계(1명), 정보화(1명).",
+  "totalRecruitmentCount": 6,
+  "jobFamilyCodes": [
+    "FINANCE_ACCOUNTING",
+    "LAW_ADMIN",
+    "RESEARCH_RND",
+    "IT_DEVELOPMENT"
+  ],
+  "jobRoles": [
+    {
+      "id": 228,
+      "name": "신입직(상경·경영·경제)",
+      "jobFamilyCode": "FINANCE_ACCOUNTING",
+      "jobFamilyName": "금융·재무·회계",
+      "recruitmentCount": 3
+    },
+    {
+      "id": 229,
+      "name": "신입직(법정·법·행정)",
+      "jobFamilyCode": "LAW_ADMIN",
+      "jobFamilyName": "법률·행정·인사",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 230,
+      "name": "신입직(이공계·수리·통계)",
+      "jobFamilyCode": "RESEARCH_RND",
+      "jobFamilyName": "연구·R&D",
+      "recruitmentCount": 1
+    },
+    {
+      "id": 231,
+      "name": "신입직(정보화·IT)",
+      "jobFamilyCode": "IT_DEVELOPMENT",
+      "jobFamilyName": "IT·개발·데이터",
+      "recruitmentCount": 1
+    }
+  ],
+  "recruitmentEvents": [
+    {
+      "id": 401,
+      "eventType": "APPLICATION",
+      "stageName": "입사지원서 접수",
+      "stageNumber": null,
+      "displayOrder": 1,
+      "startDate": "2026-12-23",
+      "startTime": null,
+      "endDate": "2027-01-07",
+      "endTime": null,
+      "scheduleText": "2026.12.23(수) ~ 2027.01.07(목) (온라인 채용 홈페이지 접수)"
+    },
+    {
+      "id": 402,
+      "eventType": "DOCUMENT_RESULT",
+      "stageName": "서류전형 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 2,
+      "startDate": "2027-01-13",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.01.13(수) 직렬별 선발(총 110배수 수준)"
+    },
+    {
+      "id": 403,
+      "eventType": "WRITTEN_EXAM",
+      "stageName": "필기시험(NCS+전공+인성검사)",
+      "stageNumber": null,
+      "displayOrder": 3,
+      "startDate": "2027-01-16",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.01.16(토) 직업기초 40문항 + 전공 40문항 + 인성검사"
+    },
+    {
+      "id": 404,
+      "eventType": "WRITTEN_RESULT",
+      "stageName": "필기시험 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 4,
+      "startDate": "2027-01-21",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027.01.21(목) 채용예정인원 8배수 선발"
+    },
+    {
+      "id": 405,
+      "eventType": "INTERVIEW",
+      "stageName": "1차 면접(실무)",
+      "stageNumber": null,
+      "displayOrder": 5,
+      "startDate": "2027-01-28",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027년 1월 말 (상황면접 50% + 발표면접 50%)"
+    },
+    {
+      "id": 406,
+      "eventType": "INTERVIEW_RESULT",
+      "stageName": "1차 면접 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 6,
+      "startDate": "2027-02-05",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027년 2월 초 (3배수 선발)"
+    },
+    {
+      "id": 407,
+      "eventType": "INTERVIEW",
+      "stageName": "2차 면접(인성)",
+      "stageNumber": null,
+      "displayOrder": 7,
+      "startDate": "2027-02-18",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027년 2월 중 (인성·가치관 종합평가)"
+    },
+    {
+      "id": 408,
+      "eventType": "FINAL_RESULT",
+      "stageName": "최종 합격자 발표",
+      "stageNumber": null,
+      "displayOrder": 8,
+      "startDate": "2027-02-27",
+      "startTime": null,
+      "endDate": null,
+      "endTime": null,
+      "scheduleText": "2027년 2월 말 ~ 3월 초 (인사위원회 의결 후 임용)"
+    }
+  ],
+  "salary": null,
+  "stageStatistics": [],
+  "viewCount": 0
+}
