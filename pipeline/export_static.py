@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
@@ -56,6 +57,80 @@ SPECIAL_TRACK_LABELS = {
     "REGIONAL": "지역인재",
     "TRANSFER": "이전지역",
 }
+
+
+def clean_role_name(name: str) -> str:
+    if not name:
+        return ""
+    s = str(name).strip()
+    s = re.sub(r"\s*\((?:일반|보훈|장애|고졸|청년|취업지원대상자|제한경쟁|지역인재|공개채용|업무전반)[^)]*\)", "", s)
+    s = re.sub(r"\s*\(\d+급[^)]*\)", "", s)
+    s = re.sub(r"\s*\((?:전문직|일반직|원무직)\s*\d+급\)", "", s)
+    s = re.sub(r"\s*6급\(행정\)", "", s)
+
+    deg_match = re.search(r"\((석사|박사|학사)[^)]*\)", s)
+    if deg_match:
+        deg = deg_match.group(1)
+        base = re.sub(r"\(.*?\)", "", s).strip().rstrip("직")
+        return f"{base}({deg})"
+
+    major_match = re.search(r"신입직\((상경|법정|이공계|정보화)[^)]*\)", s)
+    if major_match:
+        m = major_match.group(1)
+        return "IT·정보화" if m == "정보화" else m
+
+    if "정보보안" in s and "개인정보보호" in s:
+        return "정보보안"
+
+    s = re.sub(r"고졸\s*신입사원\((.*?)\)", r"\1", s)
+    s = re.sub(r"사무직\(법학·상경계열\)", "사무(법학·상경)", s)
+    s = re.sub(r"FTA이행지원\s*전담연구원\(경제\s*분야\)", "연구(경제)", s)
+    s = re.sub(r"부연구위원\((.*?)\s*분야\)", r"연구(\1)", s)
+    s = re.sub(r"연구원\((.*?)\s*분야\)", r"연구(\1)", s)
+    s = re.sub(r"전산직\(정보보안\)", "전산(보안)", s)
+    s = re.sub(r"전산직\(정보운영\)", "전산(운영)", s)
+    s = re.sub(r"의료기술직\(물리치료사\)", "물리치료", s)
+    s = re.sub(r"연구직\(원자력통제\)", "연구(원자력통제)", s)
+    s = re.sub(r"교사직\((.*?)\)", "교사직", s)
+    s = re.sub(r"사무행정직", "사무행정", s)
+    s = re.sub(r"행정·사무직", "행정·사무", s)
+    s = re.sub(r"발전·기술·경영\s*경력직", "발전·기술(경력)", s)
+    s = re.sub(r"연구직\(원자력·전기·화학·IT\)", "연구직", s)
+    s = re.sub(r"행정직\(경영관리\)", "행정직", s)
+    s = re.sub(r"토목일반", "토목", s)
+    s = re.sub(r"토목-일반", "토목", s)
+    s = re.sub(r"토목-교통", "토목(교통)", s)
+    s = re.sub(r"기술\(통신전자\)-전국", "통신전자", s)
+    s = re.sub(r"기술\(통신전자\)-제주", "통신전자(제주)", s)
+    s = re.sub(r"기술\(전기\)", "전기", s)
+    s = re.sub(r"시설\((.*?)\)", r"\1", s)
+    s = re.sub(r"행정\((.*?)\)", r"행정(\1)", s)
+    s = re.sub(r"IT 개발운영", "IT", s)
+
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def format_role_badge(roles: list[str]) -> str | None:
+    if not roles:
+        return None
+    cleaned = []
+    seen = set()
+    for r in roles:
+        c = clean_role_name(r)
+        if c and c not in seen:
+            seen.add(c)
+            cleaned.append(c)
+    if not cleaned:
+        return None
+    if len(cleaned) == 1:
+        return cleaned[0]
+    elif len(cleaned) == 2:
+        return f"{cleaned[0]}·{cleaned[1]}"
+    else:
+        first_two_len = len(cleaned[0]) + len(cleaned[1])
+        if first_two_len > 12:
+            return f"{cleaned[0]} 외 {len(cleaned) - 1}"
+        return f"{cleaned[0]}·{cleaned[1]} 외 {len(cleaned) - 2}"
 
 
 def compute_real_salary(row: sqlite3.Row) -> int | None:
@@ -303,6 +378,7 @@ def export_static(db_path: Path, out_dir: Path) -> None:
                 "workRegions": work_regions,
                 "jobFamilyCodes": family_codes,
                 "roleNames": [r["name"] for r in roles],
+                "roleBadge": format_role_badge([r["name"] for r in roles]),
                 "topRoles": [
                     {"name": r["name"], "count": r["recruitmentCount"]}
                     for r in roles[:4]

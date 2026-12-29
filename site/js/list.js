@@ -186,10 +186,92 @@
         return null;
     }
 
+    function cleanCardRoleName(name) {
+        if (!name) return "";
+        let s = String(name).trim();
+        s = s.replace(/\s*\((?:일반|보훈|장애|고졸|청년|취업지원대상자|제한경쟁|지역인재|공개채용|업무전반)[^)]*\)/g, "");
+        s = s.replace(/\s*\(\d+급[^)]*\)/g, "");
+        s = s.replace(/\s*\((?:전문직|일반직|원무직)\s*\d+급\)/g, "");
+        s = s.replace(/\s*6급\(행정\)/g, "");
+
+        const degMatch = s.match(/\((석사|박사|학사)[^)]*\)/);
+        if (degMatch) {
+            const deg = degMatch[1];
+            const base = s.replace(/\(.*?\)/g, "").trim().replace(/직$/, "");
+            return `${base}(${deg})`;
+        }
+
+        const majorMatch = s.match(/신입직\((상경|법정|이공계|정보화)[^)]*\)/);
+        if (majorMatch) {
+            return majorMatch[1] === "정보화" ? "IT·정보화" : majorMatch[1];
+        }
+
+        if (s.includes("정보보안") && s.includes("개인정보보호")) {
+            return "정보보안";
+        }
+        s = s.replace(/고졸\s*신입사원\((.*?)\)/, "$1");
+        s = s.replace(/사무직\(법학·상경계열\)/, "사무(법학·상경)");
+        s = s.replace(/FTA이행지원\s*전담연구원\(경제\s*분야\)/, "연구(경제)");
+        s = s.replace(/부연구위원\((.*?)\s*분야\)/, "연구($1)");
+        s = s.replace(/연구원\((.*?)\s*분야\)/, "연구($1)");
+        s = s.replace(/전산직\(정보보안\)/, "전산(보안)");
+        s = s.replace(/전산직\(정보운영\)/, "전산(운영)");
+        s = s.replace(/의료기술직\(물리치료사\)/, "물리치료");
+        s = s.replace(/연구직\(원자력통제\)/, "연구(원자력통제)");
+        s = s.replace(/교사직\((.*?)\)/, "교사직");
+        s = s.replace(/사무행정직/, "사무행정");
+        s = s.replace(/행정·사무직/, "행정·사무");
+        s = s.replace(/발전·기술·경영\s*경력직/, "발전·기술(경력)");
+        s = s.replace(/연구직\(원자력·전기·화학·IT\)/, "연구직");
+        s = s.replace(/행정직\(경영관리\)/, "행정직");
+        s = s.replace(/토목일반/, "토목");
+        s = s.replace(/토목-일반/, "토목");
+        s = s.replace(/토목-교통/, "토목(교통)");
+        s = s.replace(/기술\(통신전자\)-전국/, "통신전자");
+        s = s.replace(/기술\(통신전자\)-제주/, "통신전자(제주)");
+        s = s.replace(/기술\(전기\)/, "전기");
+        s = s.replace(/시설\((.*?)\)/, "$1");
+        s = s.replace(/행정\((.*?)\)/, "행정($1)");
+        s = s.replace(/IT 개발운영/, "IT");
+
+        return s.replace(/\s+/g, " ").trim();
+    }
+
+    function formatCardRoleLabel(item) {
+        if (item.roleBadge) return item.roleBadge;
+        const roles = item.roleNames || [];
+        if (!roles || roles.length === 0) return null;
+
+        const cleaned = [];
+        const seen = new Set();
+        for (const r of roles) {
+            const c = cleanCardRoleName(r);
+            if (c && !seen.has(c)) {
+                seen.add(c);
+                cleaned.push(c);
+            }
+        }
+
+        if (cleaned.length === 0) return null;
+
+        if (cleaned.length === 1) {
+            return cleaned[0];
+        } else if (cleaned.length === 2) {
+            return `${cleaned[0]}·${cleaned[1]}`;
+        } else {
+            const firstTwoLen = cleaned[0].length + cleaned[1].length;
+            if (firstTwoLen > 12) {
+                return `${cleaned[0]} 외 ${cleaned.length - 1}`;
+            }
+            return `${cleaned[0]}·${cleaned[1]} 외 ${cleaned.length - 2}`;
+        }
+    }
+
     function renderJobCard(item) {
         const status = store.computePostingStatus(item);
         const orgDisplay = store.cleanOrgName(item.organizationName);
         const cycleLabel = store.extractCycleBadge(item);
+        const roleLabel = formatCardRoleLabel(item);
         const trackInfo = formatCardTrackLabel(item);
         const logoHtml = store.renderOrgLogoHtml(item.organizationId, item.organizationName);
 
@@ -206,6 +288,9 @@
                 ? " is-upcoming-card"
                 : " is-closed-card";
 
+        const roleTagHtml = roleLabel
+            ? `<span class="role-mini-tag" title="${store.escapeHtml((item.roleNames || []).join(', '))}">${store.escapeHtml(roleLabel)}</span>`
+            : "";
         const trackTagHtml = trackInfo
             ? `<span class="track-mini-tag${trackInfo.exclusive ? " is-exclusive" : ""}">${store.escapeHtml(trackInfo.text)}</span>`
             : "";
@@ -220,6 +305,7 @@
                     <div class="job-card-title-group">
                         <h3 class="job-card-org-title">${store.escapeHtml(orgDisplay)}</h3>
                         <span class="cycle-tag">${store.escapeHtml(cycleLabel)}</span>
+                        ${roleTagHtml}
                         ${trackTagHtml}
                     </div>
                     <svg class="job-card-arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
